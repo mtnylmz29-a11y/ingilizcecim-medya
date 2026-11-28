@@ -1,8 +1,13 @@
 # ingilizcecim — İzinli stil listesi (Metin, 24 Kasım 2026)
 
-**Kural:** Videolar YALNIZCA bu listedeki stillerden üretilir. Listede olmayan stil kullanılmaz; Denetmen listede olmayan stili DUZELT der.
-Metin bir stili beğenmezse "Liste dışı"na taşınır, beğendiği yeni stil "İzinli"ye eklenir. Bu dosyayı yalnızca Metin'in isteğiyle değiştir.
-Art arda iki gün aynı stil olmaz. Kuyruk kaydının `stil` alanına aşağıdaki adı aynen yaz.
+**Kural:** Videolar bu listedeki stillerden ya da aşağıdaki "Yeni stil" kuralına uyan yeni stillerden üretilir.
+Metin bir stili beğenmezse "Liste dışı"na taşınır, beğendiği yeni stil "İzinli"ye eklenir. Kuyruk kaydının `stil` alanına aşağıdaki adı aynen yaz.
+
+**GÜNCELLEME 28 Kasım 2026 — Metin: "Aynı stilleri tekrar edip durma."**
+- **Tekrar yasağı:** Bir stil, son **8 videoda** (kuyruktaki son 8 üretim, ekstralar dahil) kullanıldıysa yeniden seçilmez. Önce hiç kullanılmamış ya da en uzun süredir kullanılmayan stili seç. (Son günlerde storybook, scifi-toon, buyuk-kafa-flat ve flat-vector üst üste döndü; bu olmayacak.)
+- **Yeni stil:** Metin'in zevki bu dosyadaki stillerden ve "Ortak beğeniler"den öğrenildi. Bu listede OLMAYAN yeni stiller de kullanılabilir; şartlar: (1) "Ortak beğeniler"e uyar (sıcak, sakin, nazik karakterler, barışçıl yüzler, karakter + hikâye, en az 5 sahne, okunaklı altyazı); (2) bulutta ücretsiz, kodla yapılabilir (görüntü üreteci yok); (3) telifli karakter/marka yok, 18 yaş altına uygun; (4) "Liste dışı"ndaki ve aşağıdaki "eski" stillerden biri değil. Yeni stilin `stil` adı `yeni-<kisa-ad>` olur ve aşağıdaki "Denenen yeni stiller" tablosuna bir satır eklenir (tarih, video, nasıl göründüğü). Metin beğenirse İzinli'ye, beğenmezse Liste dışı'na taşınır.
+- **Oran:** Yaklaşık her 3 videodan biri yeni bir stil olsun; diğerleri İzinli listeden, tekrar yasağına uyarak.
+- Denetmen, bu şartlara uyan `yeni-` stile "listede yok" diye DUZELT vermez; yalnızca tekrar yasağını ve şartları denetler.
 
 ## İzinli stiller
 
@@ -67,10 +72,16 @@ DecWI-OCc9l, DemYX-VNqAZ, DehIrWVIsvX, DdpEe5rT-4L, Df4q6pbB31W, DeXQU0HN73D, Df
 2. grup (24 Kasım 23:26): Df11_qwOXqN, DgClCzpMCdd, Df1lEufIZG9, DcwPzIBNy8G, DfuixhLq6uO, Df7YSl8sYxj, Df44pISih4Y (açılamadı), DfrmR9Aik8A
 3. grup (24 Kasım 23:41): DfQRSC3uxrN, DgAaJXIOLPu, DgFBYfpMeIs, Dewb_g0N5bd, DfzwKiYIJPE, DgFp1S3HMZh, DgFWHwboa0y (açılamadı), DffjnCoRnd9, Dfz7Z_8Ctdz, DegcBfORc8K, Dfc_Jfwsmw7, DgDfQHrtf5V, DfMsXkmMHdS, DdHf97vu5Bu, DfhhGjpSkh8, DgHN1Z_ie1A, DfuuKwPqrSS, Dd_mKr0ILyX, DdumSG_IrZp, DgIUw2AI8t1, DfMvspQlW4Z, Dfz4RVFqjMM, DfbCSkqAZta
 
+## Denenen yeni stiller
+
+| Tarih | Video | Stil adı | Nasıl görünür | Metin'in kararı |
+|---|---|---|---|---|
+| — | — | — | — | — |
+
 ## Liste dışı (kullanılmaz)
 
 | Stil | Neden |
 |---|---|
 | — | (Metin beğenmediklerini buraya ekletecek) |
 
-Bu listede adı olmayan eski stiller (watercolor, woodcut, silent-film, midcentury-toon, pixel-rpg, whiteboard, chalkboard vb.) artık kullanılmaz.
+Eski stiller (watercolor, woodcut, silent-film, midcentury-toon, pixel-rpg, whiteboard, chalkboard vb.) artık kullanılmaz; "Yeni stil" kuralı bunlara uygulanmaz.
