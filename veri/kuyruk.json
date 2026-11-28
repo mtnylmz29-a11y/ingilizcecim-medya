@@ -869,7 +869,8 @@
    "sonuc": "GECTI",
    "notlar": "1080x1920, 24 fps, H.264+AAC, 59,6 sn, 22,7 MB. ses_kontrol.py: temiz (11 satır), seviye ortalama -17 dB / tepe -2,8 dB; Gemini Kore (ticari). 13 kare incelendi: silent-film sahne stili, 12+ farklı sahne (robot odası, Prag 1920 daktilo, Josef'in tuvali, robota tarlası, kökün yolculuğu rabŭ→robota→robot, R.U.R. afişi, sahnede yapay işçiler, ayaklanma, Londra 1923 gazetesi, fabrika, kapanış ingilizcecim.com); karakterler ve mimik var, kanca ilk 3 sn'de. Altyazı kelime kelime, yazım doğru, İngilizce örnek cümle + Türkçe çevirisi doğru. Bilgi doğrulandı (etymonline, wordorigins, NPR, Science Friday): Čapek R.U.R. 1920, Josef'in önerisi roboti, Çekçe robota 'angarya', Eski Slavca rabŭ 'köle', İngilizcede 1923; ilk robotlar insansı yapay işçiler. Kapak: ayaklanan robotlar sahnesi, 'KELİMELERİN TARİHÇESİ / Robot' başlığı okunaklı ve 1080x1350 orta alanda. Küçük not: 'Kökün yolculuğu' sahnesi açılışta seyrek, sorun değil.",
    "zaman": "2026-11-21T12:25:00+03:00"
-  }
+  },
+  "yedek_sira": 3
  },
  {
   "id": "2026-11-21-gonderi",
@@ -1072,7 +1073,8 @@
     "yapilan": "Harita sahnesi 34. sn karede temiz (karakter yok, etiket ve yol açık); toga yazısı 60 px yukarı alındı; stil alanı storybook; asama=video ile yeniden render edildi (ses değişmedi), yeni sha 6c7ce3f."
    }
   ],
-  "onay": "otomatik (Denetmen, 2026-11-26 13:10)"
+  "onay": "otomatik (Denetmen, 2026-11-26 13:10)",
+  "yedek_sira": 2
  },
  {
   "id": "2026-11-24-gonderi",
@@ -1114,7 +1116,8 @@
     "yapilan": "Damgalar 'Öğrenci'/'Öğretmen'; s08 okunuşu düzeltildi (Whisper 'çocukken' duyuyor); Lemo render hepsi (bcca223)."
    }
   ],
-  "onay": "otomatik (Denetmen, 2026-11-25 21:04)"
+  "onay": "otomatik (Denetmen, 2026-11-25 21:04)",
+  "yayin_plani": "2026-11-29"
  },
  {
   "id": "2026-11-26-gonderi",
@@ -1211,14 +1214,16 @@
    "https://www.grammarbook.com/blog/numbers/tackling-more-tricky-word-choices-another-look-at-number-is-and-number-are/"
   ],
   "onerilen_dilim": "20:30",
-  "durum": "onaylandi",
+  "durum": "duzeltme_bekliyor",
   "onay": "otomatik (Denetmen, 2026-11-27 12:31 (TR))",
   "denetim": {
    "denetci": "Denetmen",
    "sonuc": "GECTI",
    "notlar": "1080x1920, 52,94 sn, 9,4 MB, h264+aac; ses_kontrol temiz (11 satır), ses seviyesi normal (ort. -18 dB, tepe -1,3 dB). Stil buyuk-kafa-flat (izinli; önceki gün storybook, art arda değil). Dilbilgisi doğru: few = çok az/olumsuz, a few = az ama var/olumlu; few/a few sayılabilen, little/a little sayılamayan; the number of + tekil fiil, a number of + çoğul fiil (British Council LearnEnglish, EF, Chicago Manual of Style, GrammarBook). Altyazı ve Türkçe/İngilizce yazım doğru. 14 kare incelendi: iki öğrenci karakteri, mimik değişiyor, 6+ sahne (gökyüzü açılış, 10 öğrenci sınav tablosu, ikiye bölünmüş sayılabilen/sayılamayan, pembe tuzak sahnesi masa/kâğıt, mor 'sıra sende' sahnesi, kapanış). Kapak ikiye bölünmüş few/a few karşılaştırması, başlık okunaklı ve ortadaki 1080×1350 alanda. Küçük not (DUZELT gerektirmez): kapak sahnesi biraz sade (nesne yok) ama konuyu net anlatıyor.",
    "zaman": "2026-11-27 12:31 (TR)"
-  }
+  },
+  "yedek_sira": 4,
+  "bekleyen_duzeltme": "[Metin, 28 Kasım] Few / a few konusundan sonra a number of / the number of konusuna atlanmış; tek konu kuralı. Videodan number of bölümünü çıkar, yalnızca few / a few anlatılsın. Salı (1 Aralık) düzeltilecek; düzelince yedek_sira 4 ile yedekte kalır."
  },
  {
   "id": "2026-11-29-reels",
@@ -1249,6 +1254,7 @@
    "sonuc": "GECTI",
    "notlar": "12 kare incelendi: flat-vector (izinli), karakter+hikâye, 7 sahne (şehir, Japonya 1850ler, yolculuk haritası, Amerika 1860lar, New York 1920ler, bugünkü kullanım, kapanış). Etimoloji (taikun = büyük efendi, Çince kökenli; 1857; Lincoln \"the Tycoon\"; sonradan iş patronu anlamı) Wikipedia, Merriam-Webster, Dictionary.com, NPR ile tutarlı. 1080x1920, 54.1 sn, 8.3 MB, h264+aac; ses_kontrol temiz (10 satır); altyazı/yazım doğru. Kapak dolu, başlık okunaklı ve orta 1080x1350 alanda.",
    "zaman": "2026-11-28 12:59 (TSİ)"
-  }
+  },
+  "yedek_sira": 1
  }
 ]
