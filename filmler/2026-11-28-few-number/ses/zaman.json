@@ -1,5 +1,5 @@
 {
- "dur": 58.261,
+ "dur": 58.661,
  "satirlar": [
   {
    "id": "s01",
@@ -594,37 +594,37 @@
   {
    "id": "s12",
    "dil": "tr",
-   "metin": "Sıra sende: few mi, a few mi?",
+   "metin": "Sıra sende. Few mi, a few mi?",
    "t0": 52.091,
-   "t1": 55.461,
+   "t1": 55.861,
    "kelimeler": [
     {
      "w": "Sıra",
      "t0": 52.091,
-     "t1": 53.111
+     "t1": 53.011
     },
     {
-     "w": "sende.",
-     "t0": 53.111,
-     "t1": 53.871
+     "w": "sende,",
+     "t0": 53.011,
+     "t1": 54.21
     },
     {
-     "w": "Film,",
-     "t0": 54.131,
-     "t1": 54.791
+     "w": "filmi",
+     "t0": 54.271,
+     "t1": 55.53
     },
     {
-     "w": "iyi",
-     "t0": 55.311,
-     "t1": 55.831
+     "w": "e",
+     "t0": 55.53,
+     "t1": 56.371
     },
     {
-     "w": "film.",
-     "t0": 55.831,
-     "t1": 56.291
+     "w": "filmi.",
+     "t0": 56.371,
+     "t1": 57.271
     }
    ],
-   "duyulan": "Sıra sende. Film, iyi film."
+   "duyulan": "Sıra sende, filmi e filmi."
   }
  ],
  "uyarilar": []
