@@ -15,61 +15,77 @@ anlamı değiştirir.
 Few students passed the exam.
 
 5
-00:00:10,162 --> 00:00:14,491
-Few, a'sız: çok az, yetersiz. Olumsuz
+00:00:10,162 --> 00:00:13,769
+Few, yani a yok: çok az,
 
 6
-00:00:14,491 --> 00:00:15,213
-anlam.
+00:00:13,769 --> 00:00:15,573
+yetersiz. Olumsuz anlam.
 
 7
-00:00:15,563 --> 00:00:18,294
+00:00:15,923 --> 00:00:18,654
 A few students passed the exam.
 
 8
-00:00:18,644 --> 00:00:21,705
+00:00:19,004 --> 00:00:23,402
 A few: az ama var. Olumlu
 
 9
-00:00:21,705 --> 00:00:22,215
+00:00:23,402 --> 00:00:24,135
 anlam.
 
 10
-00:00:22,565 --> 00:00:26,796
+00:00:24,485 --> 00:00:28,716
 Sayılabilen isimle few, sayılamayanla little. Para
 
 11
-00:00:26,796 --> 00:00:29,616
+00:00:28,716 --> 00:00:31,536
 sayılamaz: a little money.
 
 12
-00:00:29,966 --> 00:00:32,187
+00:00:31,886 --> 00:00:34,107
 We have a little money and
 
 13
-00:00:32,187 --> 00:00:33,297
+00:00:34,107 --> 00:00:35,217
 a few ideas.
 
 14
-00:00:33,647 --> 00:00:36,153
-Tuzak: the number of tekil fiil
+00:00:35,567 --> 00:00:37,868
+Bir de quite a few var:
 
 15
-00:00:36,153 --> 00:00:38,658
-alır, a number of çoğul fiil.
+00:00:37,868 --> 00:00:39,018
+epey çok demektir.
 
 16
-00:00:39,008 --> 00:00:42,019
-The number of applicants has increased.
+00:00:39,368 --> 00:00:41,846
+Quite a few students passed the
 
 17
-00:00:42,369 --> 00:00:44,859
-A number of applicants have complained.
+00:00:41,846 --> 00:00:42,259
+exam.
 
 18
-00:00:45,209 --> 00:00:48,048
-Sıra sende: a number of students,
+00:00:42,609 --> 00:00:45,544
+Only a few ise yalnızca birkaç
 
 19
-00:00:48,048 --> 00:00:49,940
-is mi, are mı?
+00:00:45,544 --> 00:00:47,500
+demektir. O da olumlu.
+
+20
+00:00:47,850 --> 00:00:50,768
+I have ___ friends, so I'm
+
+21
+00:00:50,768 --> 00:00:51,741
+not lonely.
+
+22
+00:00:52,091 --> 00:00:54,980
+Sıra sende: few mi, a few
+
+23
+00:00:54,980 --> 00:00:55,461
+mi?
