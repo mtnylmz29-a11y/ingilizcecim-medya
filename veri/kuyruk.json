@@ -1268,5 +1268,27 @@
   "media_id": "18113683286620273",
   "permalink": "https://www.instagram.com/reel/DgSyuGAh8I6/",
   "yayin_saati": "2026-11-28T20:29:32+03:00"
+ },
+ {
+  "id": "2026-12-01-gonderi",
+  "tarih": "2026-12-01",
+  "kademe": "ydt+yds",
+  "sinif": "YDT · YDS",
+  "bicim": "animasyon",
+  "uretim": "bulut (lemo-opuscar, stickman; ses Gemini Kore)",
+  "film": "filmler/2026-12-01-had-inversion",
+  "stil": "stickman",
+  "baslik": "Had I Known… (If'siz Koşul Cümlesi)",
+  "aciklama": "If yok ama koşul var! YDT ve YDS'nin sevdiği bir yapı: Had I known, I would have called you. Kural basit: If I had known cümlesinde if'i at, had'i özneden önce getir. Olumsuzda not özneden sonra gelir: Had he not hurried, he would have missed the bus. Bu yapı daha çok resmî ve yazılı dilde kullanılır. Sınavda boşluktan sonra özne ve üçüncü hâl fiil görürsen cevap büyük ihtimalle Had. Sen bu yapıyı daha önce görmüş müydün?\n\ningilizcecim.com\n\n#ingilizce #ydt #yds #ingilizcecim #dilbilgisi #devrikyapı #conditionals #ingilizcegramer #yks #ingilizceöğreniyorum",
+  "mp4": "https://raw.githubusercontent.com/mtnylmz29-a11y/ingilizcecim-medya/08a273462dbb30c2f351dfdb2802710856cd8e13/gunler/2026-12-01/had_inversion.mp4",
+  "kareler": "https://github.com/mtnylmz29-a11y/ingilizcecim-medya/blob/08a273462dbb30c2f351dfdb2802710856cd8e13/gunler/2026-12-01/had_inversion_kareler.jpg",
+  "kapak": "https://raw.githubusercontent.com/mtnylmz29-a11y/ingilizcecim-medya/08a273462dbb30c2f351dfdb2802710856cd8e13/gunler/2026-12-01/had_inversion_kapak.jpg",
+  "sure_sn": 58.9,
+  "kaynaklar": [
+   "https://learnenglish.britishcouncil.org/grammar/c1-grammar/inversion-conditionals",
+   "https://www.grammarly.com/blog/sentences/conditional-sentences/"
+  ],
+  "onerilen_dilim": "20:30",
+  "durum": "denetimde"
  }
 ]
