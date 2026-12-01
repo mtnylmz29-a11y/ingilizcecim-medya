@@ -1,5 +1,5 @@
 {
- "dur": 58.661,
+ "dur": 57.821,
  "satirlar": [
   {
    "id": "s01",
@@ -594,37 +594,37 @@
   {
    "id": "s12",
    "dil": "tr",
-   "metin": "Sıra sende. Few mi, a few mi?",
+   "metin": "Sıra sende: boşluğa hangisi gelir?",
    "t0": 52.091,
-   "t1": 55.861,
+   "t1": 55.021,
    "kelimeler": [
     {
      "w": "Sıra",
      "t0": 52.091,
-     "t1": 53.011
+     "t1": 52.89
     },
     {
-     "w": "sende,",
-     "t0": 53.011,
-     "t1": 54.21
+     "w": "sende.",
+     "t0": 52.89,
+     "t1": 53.791
     },
     {
-     "w": "filmi",
-     "t0": 54.271,
+     "w": "Boşluğa",
+     "t0": 53.971,
+     "t1": 54.831
+    },
+    {
+     "w": "hangisi",
+     "t0": 54.831,
      "t1": 55.53
     },
     {
-     "w": "e",
+     "w": "gelir?",
      "t0": 55.53,
-     "t1": 56.371
-    },
-    {
-     "w": "filmi.",
-     "t0": 56.371,
-     "t1": 57.271
+     "t1": 55.851
     }
    ],
-   "duyulan": "Sıra sende, filmi e filmi."
+   "duyulan": "Sıra sende. Boşluğa hangisi gelir?"
   }
  ],
  "uyarilar": []
