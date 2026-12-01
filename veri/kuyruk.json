@@ -1203,16 +1203,16 @@
   "stil": "buyuk-kafa-flat",
   "baslik": "Few mi, A Few mi?",
   "aciklama": "Tek bir 'a' anlamı değiştirir! Few students passed = çok az, yetersiz (olumsuz). A few students passed = az ama var (olumlu). Quite a few = epey çok, only a few = yalnızca birkaç. Sayılabilen isimle few / a few, sayılamayan isimle little / a little: We have a little money and a few ideas. Sıra sende: I have ___ friends, so I'm not lonely. Few mi, a few mi? Yorumlara yaz 👇\n\ningilizcecim.com\n\n#ingilizce #ydt #yds #ingilizcecim #dilbilgisi #few #afew #englishgrammar #ingilizcedilbilgisi #ydtingilizce",
-  "mp4": "https://raw.githubusercontent.com/mtnylmz29-a11y/ingilizcecim-medya/b5e1317e34684ef38261f541afd60d064fa28a93/gunler/2026-11-28/few_afew.mp4",
-  "kareler": "https://github.com/mtnylmz29-a11y/ingilizcecim-medya/blob/b5e1317e34684ef38261f541afd60d064fa28a93/gunler/2026-11-28/few_afew_kareler.jpg",
-  "kapak": "https://raw.githubusercontent.com/mtnylmz29-a11y/ingilizcecim-medya/b5e1317e34684ef38261f541afd60d064fa28a93/gunler/2026-11-28/few_afew_kapak.jpg",
+  "mp4": "https://raw.githubusercontent.com/mtnylmz29-a11y/ingilizcecim-medya/4a3d539d3a724a8dfc3a7d68cd6fb29aac6d58c2/gunler/2026-11-28/few_afew.mp4",
+  "kareler": "https://github.com/mtnylmz29-a11y/ingilizcecim-medya/blob/4a3d539d3a724a8dfc3a7d68cd6fb29aac6d58c2/gunler/2026-11-28/few_afew_kareler.jpg",
+  "kapak": "https://raw.githubusercontent.com/mtnylmz29-a11y/ingilizcecim-medya/4a3d539d3a724a8dfc3a7d68cd6fb29aac6d58c2/gunler/2026-11-28/few_afew_kapak.jpg",
   "sure_sn": 58.04,
   "kaynaklar": [
    "https://learnenglish.britishcouncil.org/free-resources/grammar/a1-a2-grammar/quantifiers-few-a-few-little-a-bit",
    "https://www.oxfordlearnersdictionaries.com/grammar/online-grammar/quantifiers-a-few-a-little-a-lot-lots"
   ],
   "onerilen_dilim": "20:30",
-  "durum": "duzeltme_istendi",
+  "durum": "denetimde",
   "onay": "otomatik (Denetmen, 2026-11-27 12:31 (TR))",
   "denetim": {
    "denetci": "Denetmen",
@@ -1226,9 +1226,13 @@
     "tarih": "2026-12-01",
     "istek": "[Metin, 28 Kasım] Few / a few konusundan sonra a number of / the number of konusuna atlanmış; tek konu kuralı. Videodan number of bölümünü çıkar, yalnızca few / a few anlatılsın. Salı (1 Aralık) düzeltilecek; düzelince yedek_sira 4 ile yedekte kalır.",
     "yapilan": "number of bölümü çıkarıldı; video yalnızca few / a few (+ quite a few, only a few) anlatıyor; 12 satır, s03/s05/s08-s12 yeniden seslendirildi"
+   },
+   {
+    "tarih": "2026-12-01",
+    "istek": "[Denetmen] 1) YANLIŞ BİLGİ — s10 ve sahnesi: 'Only a few ... O da olumlu' denmiş, sahnede 'az ama var → olumlu' etiketi ve yeşil 'olumlu' damgası var. Doğrusu: only a few sayının azlığını VURGULAR, anlamı olumsuz few'a yakındır ('not many'; Scribbr: 'roughly equivalent to few'; Swan PEU: informal 'only a few' = few). s10'u ör. 'Only a few ise yalnızca birkaç demektir; azlığı vurgular, anlamı few'a yakındır.' yap; sahnedeki 'az ama var → olumlu' ve 'olumlu' damgasını 'çok az → vurgu (few'a yakın)' gibi değiştir (pembe/olumsuz renk). Sadece s10 yeniden seslendirilir, asama=hepsi ile render. Geri kalan her şey (few/a few, little/a little, quite a few, kareler, ses, kapak, süre 58 sn, 1080×1920, 10,2 MB) temiz; ses_kontrol temiz.",
+    "yapilan": "s10 'only a few' anlamı vurgu / few'a yakın olarak düzeltildi; sahne etiketi ve damga (vurgu, pembe) değişti; yalnızca s10 yeniden seslendirildi"
    }
   ],
-  "duzeltme_notu": "[Denetmen] 1) YANLIŞ BİLGİ — s10 ve sahnesi: 'Only a few ... O da olumlu' denmiş, sahnede 'az ama var → olumlu' etiketi ve yeşil 'olumlu' damgası var. Doğrusu: only a few sayının azlığını VURGULAR, anlamı olumsuz few'a yakındır ('not many'; Scribbr: 'roughly equivalent to few'; Swan PEU: informal 'only a few' = few). s10'u ör. 'Only a few ise yalnızca birkaç demektir; azlığı vurgular, anlamı few'a yakındır.' yap; sahnedeki 'az ama var → olumlu' ve 'olumlu' damgasını 'çok az → vurgu (few'a yakın)' gibi değiştir (pembe/olumsuz renk). Sadece s10 yeniden seslendirilir, asama=hepsi ile render. Geri kalan her şey (few/a few, little/a little, quite a few, kareler, ses, kapak, süre 58 sn, 1080×1920, 10,2 MB) temiz; ses_kontrol temiz.",
   "denetim_turu": 1
  },
  {
