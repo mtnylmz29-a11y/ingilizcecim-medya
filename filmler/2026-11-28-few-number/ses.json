@@ -14,8 +14,8 @@
   {
    "id": "s03",
    "dil": "tr",
-   "metin": "Few, a'sız: çok az, yetersiz. Olumsuz anlam.",
-   "okunus": "Fyu, a'sız: çok az, yetersiz. Olumsuz anlam."
+   "metin": "Few, yani a yok: çok az, yetersiz. Olumsuz anlam.",
+   "okunus": "Fyu, yani ey yok: çok az, yetersiz. Olumsuz anlam."
   },
   {
    "id": "s04",
@@ -26,7 +26,7 @@
    "id": "s05",
    "dil": "tr",
    "metin": "A few: az ama var. Olumlu anlam.",
-   "okunus": "Ey fyu: az ama var. Olumlu anlam."
+   "okunus": "Ey fyu, yani birkaç: az ama var. Olumlu anlam."
   },
   {
    "id": "s06",
@@ -42,24 +42,31 @@
   {
    "id": "s08",
    "dil": "tr",
-   "metin": "Tuzak: the number of tekil fiil alır, a number of çoğul fiil.",
-   "okunus": "Tuzak: dı nambır ov tekil fiil alır, ey nambır ov çoğul fiil."
+   "metin": "Bir de quite a few var: epey çok demektir.",
+   "okunus": "Bir de kuayt ey fyu var: epey çok demektir."
   },
   {
    "id": "s09",
    "dil": "en",
-   "metin": "The number of applicants has increased."
+   "metin": "Quite a few students passed the exam."
   },
   {
    "id": "s10",
-   "dil": "en",
-   "metin": "A number of applicants have complained."
+   "dil": "tr",
+   "metin": "Only a few ise yalnızca birkaç demektir. O da olumlu.",
+   "okunus": "Onli ey fyu ise yalnızca birkaç demektir. O da olumlu."
   },
   {
    "id": "s11",
+   "dil": "en",
+   "metin": "I have ___ friends, so I'm not lonely.",
+   "okunus": "I have blank friends, so I am not lonely."
+  },
+  {
+   "id": "s12",
    "dil": "tr",
-   "metin": "Sıra sende: a number of students, is mi, are mı?",
-   "okunus": "Sıra sende: ey nambır ov stüdınts, iz mi, ar mı?"
+   "metin": "Sıra sende: few mi, a few mi?",
+   "okunus": "Sıra sende: fyu mü, ey fyu mü?"
   }
  ],
  "bas": 0.6,

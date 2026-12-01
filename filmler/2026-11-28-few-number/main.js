@@ -136,7 +136,7 @@ function bar(y, t, k, mode) {
 }
 
 // ---------- subtitles ----------
-const KEY = new Set(['few','little','number','has','have','is','are','a']);
+const KEY = new Set(['few','little','quite','only','a']);
 function caption(t) {
   let c = null; for (const l of Z.satirlar) if (t >= l.t0 - .05 && t <= l.t1 + .45) c = l;
   if (!c) return;
@@ -221,34 +221,34 @@ function sCompare(t, s0) {
   if (hot > 0) stamp('money: a little', 810, 735, hot, '#ff4d5e', 42);
   if (t > T0('s07') - .1) sent([[['We have ', P.white], ['a little', P.acc], [' money', P.white]], [['and ', P.white], ['a few', P.acc], [' ideas.', P.white]]], 790, 50, seg(t, T0('s07') - .1, T0('s07') + .25));
 }
-function sNum(t, s0) {
+function sMore(t, s0) {
+  const ph = t < T0('s10') - .1 ? 1 : 2, pass = ph === 1 ? 8 : 3, tp = ph === 1 ? T0('s09') + .6 : T0('s10') + .8;
   push(); cam(540, 960, 1.0);
   backdrop(WORLD.dusk, () => { cloud(170, 560, 1); cloud(930, 520, .9); });
   pop();
-  person(200, GY, .7, t, DEN, { look: [.5, -.2], op: talk(t, ['s08', 's09']) * .6, armL: 'down', armR: 'point', brow: -.3 });
-  person(880, GY, .7, t, MIR, { look: [-.5, -.2], op: talk(t, ['s10']) * .6, face: -1, armL: 'up', armR: 'down', brow: .3 });
-  desk(540, .7); paper(540, GY - 150, 130, 90, 1);
-  chips([{ s: 'the number of', c: P.acc }, { s: 'tekil fiil', c: P.blue }], 330, T0('s08') + 1.1, t);
-  const a = seg(t, T0('s09') - .1, T0('s09') + .25);
-  sent([[['The number of', P.acc], [' applicants', P.white]], [['has', P.acc], [' increased.', P.white]]], 430, 50, a, seg(t, T0('s09') + 1.4, T0('s09') + 1.7) > 0 ? 'ok' : null);
-  if (t > T0('s10') - .4) chips([{ s: 'a number of', c: P.coral }, { s: 'çoğul fiil', c: P.ok }], 700, T0('s10') - .4, t);
-  sent([[['A number of', P.coral], [' applicants', P.white]], [['have', P.coral], [' complained.', P.white]]], 790, 50, seg(t, T0('s10') - .1, T0('s10') + .25), seg(t, T0('s10') + 1.4, T0('s10') + 1.7) > 0 ? 'ok' : null);
+  kids(780, 10, pass, t, tp);
+  txt(`10 öğrenciden ${pass}'${ph === 1 ? 'i' : 'ü'} geçti`, 540, 860, 44, P.white, { ow: 11 });
+  person(250, GY, .72, t, DEN, { look: [.5, .3], op: talk(t, ['s08', 's09']) * .6, armL: 'down', armR: 'point', brow: -.2 });
+  person(830, GY, .72, t, MIR, { look: [-.5, .2], op: talk(t, ['s10']) * .6, face: -1, armL: 'up', armR: 'down', happy: ph === 2 });
+  chips([{ s: ph === 1 ? 'quite a few' : 'only a few', c: ph === 1 ? P.acc : P.ok }, { s: ph === 1 ? 'epey çok' : 'yalnızca birkaç', c: P.blue }], 330, ph === 1 ? T0('s08') + 1.2 : T0('s10') + .3, t);
+  if (ph === 1) sent([[['Quite a few', P.acc], [' students', P.white]], [['passed the exam.', P.white]]], 430, 54, seg(t, T0('s09') - .1, T0('s09') + .25), seg(t, T0('s09') + 1.4, T0('s09') + 1.7) > 0 ? 'ok' : null);
+  else { note('az ama var → olumlu', 945, '#d6f7de', seg(t, T0('s10') + 1.6, T0('s10') + 1.9), 48); stamp('olumlu', 540, 1090, seg(t, T0('s10') + 2.2, T0('s10') + 2.5), P.ok, 54); }
 }
 function sEnd(t, s0) {
   push(); cam(540, 960, 1.0);
   backdrop(WORLD.night, () => { for (let i = 0; i < 9; i++) { const sx = 90 + hash(i) * 900, sy = 420 + hash(i + 9) * 600; fillOnly(ell(sx, sy, 7, 7, 8), P.acc, { boil: 0 }); } });
-  person(240, GY, .95, t, DEN, { look: [.5, -.5], op: talk(t, ['s11']), brow: -.5, armL: 'think', armR: 'down' });
+  person(240, GY, .95, t, DEN, { look: [.5, -.5], op: talk(t, ['s11', 's12']), brow: -.5, armL: 'think', armR: 'down' });
   person(840, GY, .95, t, MIR, { look: [-.5, -.5], brow: -.5, armL: 'down', armR: 'think', face: -1 });
   pop();
-  sent([[['A number of students', P.white]], [['___ absent today.', P.white]]], 300, 56, seg(t, s0 + .1, s0 + .5));
-  const k1 = seg(t, T0('s11') + 2.2, T0('s11') + 2.5), k2 = seg(t, T0('s11') + 3.0, T0('s11') + 3.3);
-  if (k1 > 0) { panel(150, 640, 300, 110, P.blue, k1); if (k1 > .6) txt('is', 300, 696, 64, INK); }
-  if (k2 > 0) { panel(630, 640, 300, 110, P.ok, k2); if (k2 > .6) txt('are', 780, 696, 64, INK); }
-  const e = seg(t, T1('s11') + .2, T1('s11') + .6);
+  sent([[['I have ___ friends,', P.white]], [['so I\'m not lonely.', P.white]]], 300, 56, seg(t, s0 + .1, s0 + .5));
+  const k1 = seg(t, T0('s12') + .9, T0('s12') + 1.2), k2 = seg(t, T0('s12') + 1.5, T0('s12') + 1.8);
+  if (k1 > 0) { panel(150, 640, 300, 110, P.blue, k1); if (k1 > .6) txt('few', 300, 696, 64, INK); }
+  if (k2 > 0) { panel(630, 640, 300, 110, P.ok, k2); if (k2 > .6) txt('a few', 780, 696, 64, INK); }
+  const e = seg(t, T1('s12') + .2, T1('s12') + .6);
   if (e > 0) { panel(130, 1385, 780, 130, '#1d1430', e); if (e > .6) txt('ingilizcecim.com', 520, 1455, 80, P.acc); }
 }
 let SC = [];
-function buildScenes() { SC = [[sHook, 0], [sFew, T0('s02') - .25], [sCompare, T0('s06') - .3], [sNum, T0('s08') - .3], [sEnd, T0('s11') - .25]]; }
+function buildScenes() { SC = [[sHook, 0], [sFew, T0('s02') - .25], [sCompare, T0('s06') - .3], [sMore, T0('s08') - .3], [sEnd, T0('s11') - .25]]; }
 function sceneAt(t) { let i = 0; for (let j = 0; j < SC.length; j++) if (t >= SC[j][1]) i = j; return i; }
 function wipe(k) {
   g.setTransform(1, 0, 0, 1, 0, 0);
@@ -285,11 +285,11 @@ function coverScene(t) {
   await Promise.all([document.fonts.load(`700 64px ${F}`, 'ğşİıçüöÜÇŞĞ'), document.fonts.load(`600 46px ${F}`, 'ğşİıçüöÜÇŞĞ')]);
   await document.fonts.ready;
   buildScenes();
-  const endT = T1('s11') + .8;
+  const endT = T1('s12') + .8;
   window.DUR = Math.max(Z.dur, endT + 2.2);
   const e = [{ t: .2, type: 'pop' }, { t: 1.2, type: 'pop' }, { t: 2.6, type: 'pop' }];
   for (let i = 1; i < SC.length; i++) e.push({ t: SC[i][1], type: 'whoosh' });
-  e.push({ t: T0('s03') + .3, type: 'pop' }, { t: T0('s03') + 1.4, type: 'thump' }, { t: T0('s05') + .3, type: 'pop' }, { t: T0('s05') + 1.2, type: 'ding' }, { t: T0('s06') + 2.6, type: 'click' }, { t: T0('s08') + 1.1, type: 'pop' }, { t: T0('s09') + 1.4, type: 'ding' }, { t: T0('s10') - .4, type: 'pop' }, { t: T0('s10') + 1.4, type: 'ding' }, { t: T0('s11') + 2.2, type: 'pop' }, { t: T0('s11') + 3.0, type: 'pop' }, { t: endT - .4, type: 'pop' });
+  e.push({ t: T0('s03') + .3, type: 'pop' }, { t: T0('s03') + 1.4, type: 'thump' }, { t: T0('s05') + .3, type: 'pop' }, { t: T0('s05') + 1.2, type: 'ding' }, { t: T0('s06') + 2.6, type: 'click' }, { t: T0('s08') + 1.2, type: 'pop' }, { t: T0('s09') + 1.4, type: 'ding' }, { t: T0('s10') + .3, type: 'pop' }, { t: T0('s10') + 2.2, type: 'ding' }, { t: T0('s12') + .9, type: 'pop' }, { t: T0('s12') + 1.5, type: 'pop' }, { t: endT - .4, type: 'pop' });
   window.EV = e.filter(x => x.t > 0).sort((a, b) => a.t - b.t);
   window.READY = true;
 })();
