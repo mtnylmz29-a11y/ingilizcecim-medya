@@ -1201,20 +1201,18 @@
   "uretim": "bulut (lemo-opuscar, buyuk-kafa-flat; ses Gemini Kore)",
   "film": "filmler/2026-11-28-few-number",
   "stil": "buyuk-kafa-flat",
-  "baslik": "Few mi, A Few mi? (+ the number of / a number of)",
-  "aciklama": "Tek bir 'a' anlamı değiştirir! Few students passed = çok az, yetersiz (olumsuz). A few students passed = az ama var (olumlu). Sayılabilen isimle few / a few, sayılamayan isimle little / a little: We have a little money and a few ideas. Tuzak: The number of applicants has increased (tekil fiil), A number of applicants have complained (çoğul fiil). Sıra sende: A number of students ___ absent today. Is mi, are mı? Yorumlara yaz 👇\n\ningilizcecim.com\n\n#ingilizce #ydt #yds #ingilizcecim #dilbilgisi #few #afew #englishgrammar #ingilizcedilbilgisi #ydtingilizce",
-  "mp4": "https://raw.githubusercontent.com/mtnylmz29-a11y/ingilizcecim-medya/e33197f7d9f4e2bcd4db2c390c7137bcfd440232/gunler/2026-11-28/few_number.mp4",
-  "kareler": "https://github.com/mtnylmz29-a11y/ingilizcecim-medya/blob/e33197f7d9f4e2bcd4db2c390c7137bcfd440232/gunler/2026-11-28/few_number_kareler.jpg",
-  "kapak": "https://raw.githubusercontent.com/mtnylmz29-a11y/ingilizcecim-medya/e33197f7d9f4e2bcd4db2c390c7137bcfd440232/gunler/2026-11-28/few_number_kapak.jpg",
-  "sure_sn": 52.94,
+  "baslik": "Few mi, A Few mi?",
+  "aciklama": "Tek bir 'a' anlamı değiştirir! Few students passed = çok az, yetersiz (olumsuz). A few students passed = az ama var (olumlu). Quite a few = epey çok, only a few = yalnızca birkaç. Sayılabilen isimle few / a few, sayılamayan isimle little / a little: We have a little money and a few ideas. Sıra sende: I have ___ friends, so I'm not lonely. Few mi, a few mi? Yorumlara yaz 👇\n\ningilizcecim.com\n\n#ingilizce #ydt #yds #ingilizcecim #dilbilgisi #few #afew #englishgrammar #ingilizcedilbilgisi #ydtingilizce",
+  "mp4": "https://raw.githubusercontent.com/mtnylmz29-a11y/ingilizcecim-medya/b5e1317e34684ef38261f541afd60d064fa28a93/gunler/2026-11-28/few_afew.mp4",
+  "kareler": "https://github.com/mtnylmz29-a11y/ingilizcecim-medya/blob/b5e1317e34684ef38261f541afd60d064fa28a93/gunler/2026-11-28/few_afew_kareler.jpg",
+  "kapak": "https://raw.githubusercontent.com/mtnylmz29-a11y/ingilizcecim-medya/b5e1317e34684ef38261f541afd60d064fa28a93/gunler/2026-11-28/few_afew_kapak.jpg",
+  "sure_sn": 58.04,
   "kaynaklar": [
    "https://learnenglish.britishcouncil.org/free-resources/grammar/a1-a2-grammar/quantifiers-few-a-few-little-a-bit",
-   "https://www.oxfordlearnersdictionaries.com/grammar/online-grammar/quantifiers-a-few-a-little-a-lot-lots",
-   "https://www.oxfordlearnersdictionaries.com/definition/english/number_1",
-   "https://www.grammarbook.com/blog/numbers/tackling-more-tricky-word-choices-another-look-at-number-is-and-number-are/"
+   "https://www.oxfordlearnersdictionaries.com/grammar/online-grammar/quantifiers-a-few-a-little-a-lot-lots"
   ],
   "onerilen_dilim": "20:30",
-  "durum": "duzeltme_bekliyor",
+  "durum": "denetimde",
   "onay": "otomatik (Denetmen, 2026-11-27 12:31 (TR))",
   "denetim": {
    "denetci": "Denetmen",
@@ -1223,7 +1221,13 @@
    "zaman": "2026-11-27 12:31 (TR)"
   },
   "yedek_sira": 4,
-  "bekleyen_duzeltme": "[Metin, 28 Kasım] Few / a few konusundan sonra a number of / the number of konusuna atlanmış; tek konu kuralı. Videodan number of bölümünü çıkar, yalnızca few / a few anlatılsın. Salı (1 Aralık) düzeltilecek; düzelince yedek_sira 4 ile yedekte kalır."
+  "duzeltme_gecmisi": [
+   {
+    "tarih": "2026-12-01",
+    "istek": "[Metin, 28 Kasım] Few / a few konusundan sonra a number of / the number of konusuna atlanmış; tek konu kuralı. Videodan number of bölümünü çıkar, yalnızca few / a few anlatılsın. Salı (1 Aralık) düzeltilecek; düzelince yedek_sira 4 ile yedekte kalır.",
+    "yapilan": "number of bölümü çıkarıldı; video yalnızca few / a few (+ quite a few, only a few) anlatıyor; 12 satır, s03/s05/s08-s12 yeniden seslendirildi"
+   }
+  ]
  },
  {
   "id": "2026-11-29-reels",
