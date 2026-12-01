@@ -65,8 +65,8 @@
   {
    "id": "s12",
    "dil": "tr",
-   "metin": "Sıra sende: few mi, a few mi?",
-   "okunus": "Sıra sende: fyu mü, ey fyu mü?"
+   "metin": "Sıra sende. Few mi, a few mi?",
+   "okunus": "Sıra sende. Fyu mi, ey fyu mi?"
   }
  ],
  "bas": 0.6,
