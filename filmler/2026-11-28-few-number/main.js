@@ -230,9 +230,9 @@ function sMore(t, s0) {
   txt(`10 öğrenciden ${pass}'${ph === 1 ? 'i' : 'ü'} geçti`, 540, 860, 44, P.white, { ow: 11 });
   person(250, GY, .72, t, DEN, { look: [.5, .3], op: talk(t, ['s08', 's09']) * .6, armL: 'down', armR: 'point', brow: -.2 });
   person(830, GY, .72, t, MIR, { look: [-.5, .2], op: talk(t, ['s10']) * .6, face: -1, armL: 'up', armR: 'down', happy: ph === 2 });
-  chips([{ s: ph === 1 ? 'quite a few' : 'only a few', c: ph === 1 ? P.acc : P.ok }, { s: ph === 1 ? 'epey çok' : 'yalnızca birkaç', c: P.blue }], 330, ph === 1 ? T0('s08') + 1.2 : T0('s10') + .3, t);
+  chips([{ s: ph === 1 ? 'quite a few' : 'only a few', c: ph === 1 ? P.acc : P.bad }, { s: ph === 1 ? 'epey çok' : 'yalnızca birkaç', c: P.blue }], 330, ph === 1 ? T0('s08') + 1.2 : T0('s10') + .3, t);
   if (ph === 1) sent([[['Quite a few', P.acc], [' students', P.white]], [['passed the exam.', P.white]]], 430, 54, seg(t, T0('s09') - .1, T0('s09') + .25), seg(t, T0('s09') + 1.4, T0('s09') + 1.7) > 0 ? 'ok' : null);
-  else { note('az ama var → olumlu', 945, '#d6f7de', seg(t, T0('s10') + 1.6, T0('s10') + 1.9), 48); stamp('olumlu', 540, 1090, seg(t, T0('s10') + 2.2, T0('s10') + 2.5), P.ok, 54); }
+  else { note('çok az → vurgu (few\'a yakın)', 945, '#ffd0d6', seg(t, T0('s10') + 1.6, T0('s10') + 1.9), 48); stamp('vurgu', 540, 1090, seg(t, T0('s10') + 2.2, T0('s10') + 2.5), P.bad, 54); }
 }
 function sEnd(t, s0) {
   push(); cam(540, 960, 1.0);

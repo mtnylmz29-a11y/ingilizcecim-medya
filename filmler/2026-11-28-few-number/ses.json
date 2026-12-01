@@ -53,8 +53,8 @@
   {
    "id": "s10",
    "dil": "tr",
-   "metin": "Only a few ise yalnızca birkaç demektir. O da olumlu.",
-   "okunus": "Onli ey fyu ise yalnızca birkaç demektir. O da olumlu."
+   "metin": "Only a few ise yalnızca birkaç demektir; azlığı vurgular, anlamı few'a yakındır.",
+   "okunus": "Onli ey fyu ise yalnızca birkaç demektir; azlığı vurgular, anlamı fyu'ya yakındır."
   },
   {
    "id": "s11",
