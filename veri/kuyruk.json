@@ -1212,13 +1212,13 @@
    "https://www.oxfordlearnersdictionaries.com/grammar/online-grammar/quantifiers-a-few-a-little-a-lot-lots"
   ],
   "onerilen_dilim": "20:30",
-  "durum": "denetimde",
-  "onay": "otomatik (Denetmen, 2026-11-27 12:31 (TR))",
+  "durum": "onaylandi",
+  "onay": "otomatik (Denetmen, 2026-12-01 11:25 (TR))",
   "denetim": {
    "denetci": "Denetmen",
-   "sonuc": "DUZELT",
-   "notlar": "Düzeltilmiş sürüm (b5e1317) denetlendi: tek konu kuralı artık sağlanıyor (number of çıkarılmış). Kalan tek gerçek sorun: only a few 'olumlu' diye öğretiliyor (yanlış). 12 kare incelendi; 1080×1920, 58,04 sn, 10,2 MB, h264+aac, ort. -17,9 dB / tepe -1,7 dB; ses_kontrol temiz (12 satır). Kapak dolu, başlık okunaklı ve ortadaki alanda. Stil buyuk-kafa-flat: video 28 Kasım tekrar kuralından önce üretilmiş, düzeltme kapsamında stil değişikliği istenmedi.",
-   "zaman": "2026-12-01 10:57 (TR)"
+   "sonuc": "GECTI",
+   "notlar": "Tur 2: s10 düzeltmesi (4a3d539) doğrulandı — only a few artık 'yalnızca birkaç; azlığı vurgular, anlamı few'a yakın', sahnede 'çok az → vurgu (few'a yakın)' etiketi ve pembe 'vurgu' damgası var (Scribbr/QuillBot ile uyumlu). Tek konu (few/a few) sağlanıyor; 16+ kare incelendi; 1080×1920, 59,3 sn, 10,5 MB, h264+aac; ses_kontrol temiz (12 satır); altyazı ve yazım temiz. Kapak dolu, başlık okunaklı ve ortadaki alanda. Stil buyuk-kafa-flat: 28 Kasım tekrar kuralından önce üretilmiş, değiştirilmesi istenmedi.",
+   "zaman": "2026-12-01 11:25 (TR)"
   },
   "yedek_sira": 4,
   "duzeltme_gecmisi": [
