@@ -1,0 +1,95 @@
+1
+00:00:00,600 --> 00:00:03,046
+Bu cümlede if yok, ama koşul
+
+2
+00:00:03,046 --> 00:00:05,491
+var. YDT'nin sevdiği bir yapı bu.
+
+3
+00:00:05,841 --> 00:00:07,829
+Had I known, I would have
+
+4
+00:00:07,829 --> 00:00:08,492
+called you.
+
+5
+00:00:08,842 --> 00:00:10,893
+Normal hâli şöyleydi.
+
+6
+00:00:11,243 --> 00:00:13,170
+If I had known, I would
+
+7
+00:00:13,170 --> 00:00:14,134
+have called you.
+
+8
+00:00:14,834 --> 00:00:18,052
+Kural basit: if'i at, had'i özneden
+
+9
+00:00:18,052 --> 00:00:19,125
+önce getir.
+
+10
+00:00:19,475 --> 00:00:22,972
+Yani had, özne, fiilin üçüncü hâli:
+
+11
+00:00:22,972 --> 00:00:25,886
+geçmişte olmamış bir şeyi anlatır.
+
+12
+00:00:26,236 --> 00:00:28,524
+Had she studied harder, she would
+
+13
+00:00:28,524 --> 00:00:29,287
+have passed.
+
+14
+00:00:29,637 --> 00:00:33,191
+Olumsuzda not, özneden sonra gelir: had
+
+15
+00:00:33,191 --> 00:00:34,968
+I not known.
+
+16
+00:00:35,668 --> 00:00:37,667
+Had he not hurried, he would
+
+17
+00:00:37,667 --> 00:00:38,999
+have missed the bus.
+
+18
+00:00:39,349 --> 00:00:41,756
+Bu yapı daha çok resmî ve
+
+19
+00:00:41,756 --> 00:00:42,960
+yazılı dilde kullanılır.
+
+20
+00:00:43,310 --> 00:00:46,343
+Sınavda boşluktan sonra özne ve üçüncü
+
+21
+00:00:46,343 --> 00:00:49,376
+hâl fiil görürsen, cevap büyük ihtimalle
+
+22
+00:00:49,376 --> 00:00:49,881
+had.
+
+23
+00:00:50,231 --> 00:00:54,025
+Özetle: had I known, yani if
+
+24
+00:00:54,025 --> 00:00:55,922
+I had known.
