@@ -1,0 +1,20 @@
+{
+ "satirlar": [
+  {"id": "s01", "dil": "tr", "metin": "Bu cümlede if yok, ama koşul var. YDT'nin sevdiği bir yapı bu.", "okunus": "Bu cümlede if yok, ama koşul var. Ye de te'nin sevdiği bir yapı bu."},
+  {"id": "s02", "dil": "en", "metin": "Had I known, I would have called you."},
+  {"id": "s03", "dil": "tr", "metin": "Normal hâli şöyleydi."},
+  {"id": "s04", "dil": "en", "metin": "If I had known, I would have called you."},
+  {"id": "s05", "dil": "tr", "metin": "Kural basit: if'i at, had'i özneden önce getir.", "okunus": "Kural basit: if'i at, hed'i özneden önce getir."},
+  {"id": "s06", "dil": "tr", "metin": "Yani had, özne, fiilin üçüncü hâli: geçmişte olmamış bir şeyi anlatır.", "okunus": "Yani hed, özne, fiilin üçüncü hâli: geçmişte olmamış bir şeyi anlatır."},
+  {"id": "s07", "dil": "en", "metin": "Had she studied harder, she would have passed."},
+  {"id": "s08", "dil": "tr", "metin": "Olumsuzda not, özneden sonra gelir: had I not known.", "okunus": "Olumsuzda not, özneden sonra gelir: hed ay not noun."},
+  {"id": "s09", "dil": "en", "metin": "Had he not hurried, he would have missed the bus."},
+  {"id": "s10", "dil": "tr", "metin": "Bu yapı daha çok resmî ve yazılı dilde kullanılır."},
+  {"id": "s11", "dil": "tr", "metin": "Sınavda boşluktan sonra özne ve üçüncü hâl fiil görürsen, cevap büyük ihtimalle had.", "okunus": "Sınavda boşluktan sonra özne ve üçüncü hâl fiil görürsen, cevap büyük ihtimalle hed."},
+  {"id": "s12", "dil": "tr", "metin": "Özetle: had I known, yani if I had known.", "okunus": "Özetle: hed ay noun, yani if ay hed noun."}
+ ],
+ "bas": 0.6,
+ "ara": 0.35,
+ "son": 2.8,
+ "araliklar": {"s05": 0.7, "s09": 0.7}
+}
