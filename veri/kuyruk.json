@@ -1300,5 +1300,29 @@
     "media_id": "18135522826689018",
     "permalink": "https://www.instagram.com/reel/DgahKL_opcl/",
     "yayin_saati": "2026-12-01T20:29:58+03:00"
+  },
+  {
+    "id": "2026-12-02-reels",
+    "tarih": "2026-12-02",
+    "kademe": "ydt+yds",
+    "sinif": "YDT · YDS",
+    "bicim": "animasyon",
+    "uretim": "bulut (lemo-opuscar, eski-kagit-cizim; ses Gemini Kore)",
+    "film": "filmler/2026-12-02-sabotage",
+    "stil": "eski-kagit-cizim",
+    "seri": "kelimelerin-tarihcesi",
+    "baslik": "Kelimelerin Tarihçesi: Sabotage",
+    "aciklama": "Sabotage, yani baltalama. Bu kelime bir tahta ayakkabıdan geliyor! Fransa'da köylüler 'sabot' denen tahta ayakkabılar giyerdi; Fransızca 'saboter' önce gürültüyle yürümek, sonra işi baştan savma yapmak demekti. 1900'lerin başında kelime, işçi anlaşmazlıklarında işi bilerek aksatmak anlamını aldı. İşçilerin tahta ayakkabılarını makinelere fırlattığı hikâyesi yaygın bir rivayet; sözlükler bunun kanıtı olmadığını söylüyor. Örnek: Bad weather can sabotage even the best planned school picnic. Sen bu kelimeyi daha önce biliyor muydun?\n\ningilizcecim.com\n\n#ingilizce #ydt #yds #ingilizcecim #kelimelerintarihçesi #etimoloji #sabotage #ingilizcekelimeler #yks #ingilizceöğreniyorum",
+    "mp4": "https://raw.githubusercontent.com/mtnylmz29-a11y/ingilizcecim-medya/56a4b31a166009270927d2045041cb9a4b81374c/gunler/2026-12-02/sabotage_etym.mp4",
+    "kareler": "https://github.com/mtnylmz29-a11y/ingilizcecim-medya/blob/56a4b31a166009270927d2045041cb9a4b81374c/gunler/2026-12-02/sabotage_etym_kareler.jpg",
+    "kapak": "https://raw.githubusercontent.com/mtnylmz29-a11y/ingilizcecim-medya/56a4b31a166009270927d2045041cb9a4b81374c/gunler/2026-12-02/sabotage_etym_kapak.jpg",
+    "sure_sn": 58.5,
+    "kaynaklar": [
+      "https://www.etymonline.com/word/sabotage",
+      "https://www.merriam-webster.com/dictionary/sabotage",
+      "https://www.wordorigins.org/big-list-entries/sabotage"
+    ],
+    "onerilen_dilim": "20:30",
+    "durum": "denetimde"
   }
 ]
