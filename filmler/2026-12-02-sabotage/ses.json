@@ -1,0 +1,18 @@
+{
+ "satirlar": [
+  {"id": "s01", "dil": "tr", "metin": "Sabotage, yani baltalama. Bu kelime bir tahta ayakkabıdan geliyor!", "okunus": "Sabotaj, yani baltalama. Bu kelime bir tahta ayakkabıdan geliyor!"},
+  {"id": "s02", "dil": "tr", "metin": "Fransa'da köylüler, sabo denen tahta ayakkabılar giyerdi."},
+  {"id": "s03", "dil": "tr", "metin": "Bu ayakkabılarla yürümek, takır takır gürültü çıkarırdı."},
+  {"id": "s04", "dil": "tr", "metin": "Fransızca saboter, önce gürültüyle yürümek, sonra da işi baştan savma yapmak demekti."},
+  {"id": "s05", "dil": "tr", "metin": "1900'lerin başında kelime, işçi anlaşmazlıklarında işi bilerek aksatmak anlamını aldı.", "okunus": "Bin dokuz yüz'lerin başında kelime, işçi anlaşmazlıklarında işi bilerek aksatmak anlamını aldı."},
+  {"id": "s06", "dil": "tr", "metin": "Rivayete göre işçiler, tahta ayakkabılarını makinelere fırlatırdı."},
+  {"id": "s07", "dil": "tr", "metin": "Ama sözlükler bunun kanıtı olmadığını söylüyor; kelime muhtemelen beceriksiz iş yapmaktan geliyor."},
+  {"id": "s08", "dil": "tr", "metin": "Kelime İngilizceye geçti ve bugün her türlü baltalama için kullanılıyor."},
+  {"id": "s09", "dil": "en", "metin": "Bad weather can sabotage even the best planned school picnic."},
+  {"id": "s10", "dil": "tr", "metin": "Sabotage'ı görünce, takırdayan tahta ayakkabıyı hatırla!", "okunus": "Sabotaj'ı görünce, takırdayan tahta ayakkabıyı hatırla!"},
+  {"id": "s11", "dil": "tr", "metin": "Daha fazlası için ingilizcecim.com.", "okunus": "Daha fazlası için ingilizce cim nokta com."}
+ ],
+ "bas": 0.6,
+ "ara": 0.35,
+ "son": 2.8
+}
