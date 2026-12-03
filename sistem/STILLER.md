@@ -76,7 +76,7 @@ DecWI-OCc9l, DemYX-VNqAZ, DehIrWVIsvX, DdpEe5rT-4L, Df4q6pbB31W, DeXQU0HN73D, Df
 
 | Tarih | Video | Stil adı | Nasıl görünür | Metin'in kararı |
 |---|---|---|---|---|
-| — | — | — | — | — |
+| 2026-12-03 | 2026-12-03-gonderi (Used To mı, Be Used To mu?) | `yeni-kece` | Keçe/kumaş aplike: kumaş dokulu sıcak pastel şekiller, kenarlarda krem dikiş izi, yumuşak gölge; keçe bebek karakterler (Selin, fırıncı dede), kumaş perde geçişi, dikişli altyazı kutusu | (bekliyor) |
 
 ## Liste dışı (kullanılmaz)
 
