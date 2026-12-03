@@ -1357,13 +1357,16 @@
    "https://www.merriam-webster.com/dictionary/used%20to"
   ],
   "onerilen_dilim": "20:30",
-  "durum": "onaylandi",
+  "durum": "yayinlandi",
   "onay": "otomatik (Denetmen, 2026-12-03 12:27 (TR))",
   "denetim": {
    "denetci": "Denetmen",
    "sonuc": "GECTI",
    "zaman": "2026-12-03 12:27 (TR)",
    "notlar": "1. tur. mp4 1080x1920, h264+aac, 57,8 sn, 12,2 MB. 12 kare incelendi: keçe stil (yeni-kece; son 8 videoda yok, STILLER tablosunda kayıtlı), Selin + fırıncı dede karakterleri, ev/fırın/gece yatak odası/sınav ipucu/özet olmak üzere 5+ sahne, dikişli altyazı kutusu okunaklı, yüz/yazı kapanması yok. Tek konu (used to ↔ be used to karşıtlığı, başlıkla aynı). Bilgi doğru: be used to + isim/V-ing = alışkın olmak; used to + V1 = geçmişte olup artık olmayan alışkanlık; örnek cümleler doğru (British Council 'Different uses of used to' ve 'used to infinitive and be or get used to -ing' sayfaları; Cambridge 'Grammar for English Language Teachers' 17. bölüm). Türkçe/İngilizce yazım temiz. ses_kontrol.py: temiz (12 satır); ses Gemini Kore (ticari). s11'de 'used to' okunuşu s05/s08/s12 ile aynı 'yuzt tu' metniyle üretilmiş; Whisper'ın 'yüz 2' duyması transkripsiyon kaynaklı, kusur sayılmadı. Kapak dolu (dede + Selin, saat), başlık 'USED TO mı, be used to mu?' ortadaki 1080x1350 alanda okunaklı."
-  }
+  },
+  "media_id": "18046919999637201",
+  "permalink": "https://www.instagram.com/reel/Dgfqvm5BWdh/",
+  "yayin_saati": "2026-12-03T20:30:00+03:00"
  }
 ]
