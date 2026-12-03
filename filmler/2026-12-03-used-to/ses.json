@@ -1,0 +1,20 @@
+{
+ "satirlar": [
+  {"id": "s01", "dil": "tr", "metin": "Bu cümlede küçük ama sınavda çok pahalı bir hata var.", "okunus": "Bu cümlede küçük ama sınavda çok pahalı bir hata var."},
+  {"id": "s02", "dil": "en", "metin": "I am used to wake up early."},
+  {"id": "s03", "dil": "tr", "metin": "Doğrusu şöyle olmalıydı."},
+  {"id": "s04", "dil": "en", "metin": "I am used to waking up early."},
+  {"id": "s05", "dil": "tr", "metin": "Çünkü be used to, bir şeye alışkın olmak demektir ve ardından isim ya da ing'li fiil gelir.", "okunus": "Çünkü bi yuzt tu, bir şeye alışkın olmak demektir ve ardından isim ya da ing'li fiil gelir."},
+  {"id": "s06", "dil": "tr", "metin": "Selin'in dedesi yıllarca bir fırında çalıştı."},
+  {"id": "s07", "dil": "en", "metin": "Grandpa used to work in a bakery."},
+  {"id": "s08", "dil": "tr", "metin": "Used to ise geçmişte olan ama artık olmayan bir alışkanlıktır ve ardından fiilin yalın hâli gelir.", "okunus": "Yuzt tu ise geçmişte olan ama artık olmayan bir alışkanlıktır ve ardından fiilin yalın hâli gelir."},
+  {"id": "s09", "dil": "tr", "metin": "Dede artık emekli, ama yine de her sabah beşte uyanıyor."},
+  {"id": "s10", "dil": "en", "metin": "He is used to waking up at five."},
+  {"id": "s11", "dil": "tr", "metin": "Sınav ipucu: used to'dan önce am, is, are ya da was varsa, fiil ing alır.", "okunus": "Sınav ipucu: yuzt tu'dan önce em, iz, ar ya da woz varsa, fiil ing alır."},
+  {"id": "s12", "dil": "tr", "metin": "Özetle: used to, eskiden demek; be used to ise alışkınım demek.", "okunus": "Özetle: yuzt tu, eskiden demek; bi yuzt tu ise alışkınım demek."}
+ ],
+ "bas": 0.6,
+ "ara": 0.35,
+ "son": 2.8,
+ "araliklar": {"s05": 0.7, "s10": 0.7}
+}
