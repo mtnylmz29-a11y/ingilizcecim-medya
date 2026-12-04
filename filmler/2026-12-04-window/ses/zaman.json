@@ -1,0 +1,676 @@
+{
+ "dur": 64.393,
+ "satirlar": [
+  {
+   "id": "s01",
+   "dil": "tr",
+   "metin": "Window, yani pencere. Bu kelime aslında rüzgârın gözü demek!",
+   "t0": 0.6,
+   "t1": 6.051,
+   "kelimeler": [
+    {
+     "w": "Windows",
+     "t0": 0.6,
+     "t1": 1.5
+    },
+    {
+     "w": "yani",
+     "t0": 1.5,
+     "t1": 2.42
+    },
+    {
+     "w": "pencere.",
+     "t0": 2.42,
+     "t1": 3.36
+    },
+    {
+     "w": "Bu",
+     "t0": 4.14,
+     "t1": 4.48
+    },
+    {
+     "w": "kelime",
+     "t0": 4.48,
+     "t1": 4.98
+    },
+    {
+     "w": "aslında",
+     "t0": 4.98,
+     "t1": 5.64
+    },
+    {
+     "w": "rüzgarın",
+     "t0": 5.64,
+     "t1": 7.3
+    },
+    {
+     "w": "gözü",
+     "t0": 7.3,
+     "t1": 7.78
+    },
+    {
+     "w": "demek.",
+     "t0": 7.78,
+     "t1": 8.1
+    }
+   ],
+   "duyulan": "Windows yani pencere. Bu kelime aslında rüzgarın gözü demek."
+  },
+  {
+   "id": "s02",
+   "dil": "tr",
+   "metin": "Bin yıl kadar önce, İskandinavya'daki ahşap evlerin camı yoktu.",
+   "t0": 6.301,
+   "t1": 10.792,
+   "kelimeler": [
+    {
+     "w": "1000",
+     "t0": 6.301,
+     "t1": 7.021
+    },
+    {
+     "w": "yıl",
+     "t0": 7.021,
+     "t1": 7.341
+    },
+    {
+     "w": "kadar",
+     "t0": 7.341,
+     "t1": 7.701
+    },
+    {
+     "w": "önce,",
+     "t0": 7.701,
+     "t1": 8.341
+    },
+    {
+     "w": "İskandinaviyadaki",
+     "t0": 8.801,
+     "t1": 10.161
+    },
+    {
+     "w": "ahşap",
+     "t0": 10.161,
+     "t1": 10.941
+    },
+    {
+     "w": "evlerin",
+     "t0": 10.941,
+     "t1": 11.541
+    },
+    {
+     "w": "camı",
+     "t0": 11.541,
+     "t1": 12.141
+    },
+    {
+     "w": "yoktu.",
+     "t0": 12.141,
+     "t1": 12.641
+    }
+   ],
+   "duyulan": "1000 yıl kadar önce, İskandinaviyadaki ahşap evlerin camı yoktu."
+  },
+  {
+   "id": "s03",
+   "dil": "tr",
+   "metin": "Evin ortasında ateş yanar, duman çatıdaki bir delikten çıkardı.",
+   "t0": 11.042,
+   "t1": 15.773,
+   "kelimeler": [
+    {
+     "w": "Evin",
+     "t0": 11.042,
+     "t1": 11.802
+    },
+    {
+     "w": "ortasında",
+     "t0": 11.802,
+     "t1": 12.742
+    },
+    {
+     "w": "ateş",
+     "t0": 12.742,
+     "t1": 13.542
+    },
+    {
+     "w": "yanar,",
+     "t0": 13.542,
+     "t1": 14.142
+    },
+    {
+     "w": "duman",
+     "t0": 14.582,
+     "t1": 15.042
+    },
+    {
+     "w": "çatıdaki",
+     "t0": 15.042,
+     "t1": 16.022
+    },
+    {
+     "w": "bir",
+     "t0": 16.022,
+     "t1": 16.202
+    },
+    {
+     "w": "delikten",
+     "t0": 16.202,
+     "t1": 16.902
+    },
+    {
+     "w": "çıkardı.",
+     "t0": 16.902,
+     "t1": 17.662
+    }
+   ],
+   "duyulan": "Evin ortasında ateş yanar, duman çatıdaki bir delikten çıkardı."
+  },
+  {
+   "id": "s04",
+   "dil": "tr",
+   "metin": "Rüzgâr da aynı delikten içeri eser, evi serinletirdi.",
+   "t0": 16.023,
+   "t1": 20.474,
+   "kelimeler": [
+    {
+     "w": "Rüzgar",
+     "t0": 16.023,
+     "t1": 17.203
+    },
+    {
+     "w": "dağ",
+     "t0": 17.203,
+     "t1": 17.883
+    },
+    {
+     "w": "aynı",
+     "t0": 17.883,
+     "t1": 18.303
+    },
+    {
+     "w": "delikten",
+     "t0": 18.303,
+     "t1": 19.043
+    },
+    {
+     "w": "içeriye",
+     "t0": 19.043,
+     "t1": 19.743
+    },
+    {
+     "w": "ser,",
+     "t0": 19.743,
+     "t1": 20.043
+    },
+    {
+     "w": "evi",
+     "t0": 20.683,
+     "t1": 21.023
+    },
+    {
+     "w": "serinletirdi.",
+     "t0": 21.023,
+     "t1": 22.123
+    }
+   ],
+   "duyulan": "Rüzgar dağ aynı delikten içeriye ser, evi serinletirdi."
+  },
+  {
+   "id": "s05",
+   "dil": "tr",
+   "metin": "Eski İskandinavcada bu deliğin adı vindauga idi.",
+   "t0": 20.724,
+   "t1": 25.055,
+   "kelimeler": [
+    {
+     "w": "Eski",
+     "t0": 20.724,
+     "t1": 21.684
+    },
+    {
+     "w": "İskandinavcada",
+     "t0": 21.684,
+     "t1": 23.184
+    },
+    {
+     "w": "bu",
+     "t0": 23.184,
+     "t1": 23.604
+    },
+    {
+     "w": "deliğin",
+     "t0": 23.604,
+     "t1": 24.284
+    },
+    {
+     "w": "adı",
+     "t0": 24.284,
+     "t1": 24.944
+    },
+    {
+     "w": "Vindalga",
+     "t0": 24.944,
+     "t1": 26.284
+    },
+    {
+     "w": "idi.",
+     "t0": 26.284,
+     "t1": 26.724
+    }
+   ],
+   "duyulan": "Eski İskandinavcada bu deliğin adı Vindalga idi."
+  },
+  {
+   "id": "s06",
+   "dil": "tr",
+   "metin": "Vindr rüzgâr, auga ise göz demekti: rüzgâr gözü!",
+   "t0": 25.305,
+   "t1": 30.836,
+   "kelimeler": [
+    {
+     "w": "Vindir,",
+     "t0": 25.305,
+     "t1": 26.745
+    },
+    {
+     "w": "Rüzgar,",
+     "t0": 27.325,
+     "t1": 28.005
+    },
+    {
+     "w": "avgaysa",
+     "t0": 28.745,
+     "t1": 29.925
+    },
+    {
+     "w": "gözdemekti.",
+     "t0": 29.925,
+     "t1": 31.305
+    },
+    {
+     "w": "Rüzgar",
+     "t0": 31.765,
+     "t1": 32.565
+    },
+    {
+     "w": "gözü.",
+     "t0": 32.565,
+     "t1": 33.145
+    }
+   ],
+   "duyulan": "Vindir, Rüzgar, avgaysa gözdemekti. Rüzgar gözü."
+  },
+  {
+   "id": "s07",
+   "dil": "tr",
+   "metin": "İskandinav denizciler İngiltere'ye yerleşince, kelime de onlarla gitti.",
+   "t0": 31.086,
+   "t1": 36.297,
+   "kelimeler": [
+    {
+     "w": "İskandinav",
+     "t0": 31.086,
+     "t1": 32.546
+    },
+    {
+     "w": "denizciler",
+     "t0": 32.546,
+     "t1": 33.606
+    },
+    {
+     "w": "İngiltere",
+     "t0": 33.606,
+     "t1": 34.506
+    },
+    {
+     "w": "'ye",
+     "t0": 34.506,
+     "t1": 34.726
+    },
+    {
+     "w": "yerleşince",
+     "t0": 34.726,
+     "t1": 35.826
+    },
+    {
+     "w": "kelime",
+     "t0": 35.826,
+     "t1": 36.926
+    },
+    {
+     "w": "de",
+     "t0": 36.926,
+     "t1": 37.146
+    },
+    {
+     "w": "onlarla",
+     "t0": 37.146,
+     "t1": 37.986
+    },
+    {
+     "w": "gitti.",
+     "t0": 37.986,
+     "t1": 38.306
+    }
+   ],
+   "duyulan": "İskandinav denizciler İngiltere 'ye yerleşince kelime de onlarla gitti."
+  },
+  {
+   "id": "s08",
+   "dil": "tr",
+   "metin": "1200'ler civarında İngilizcede windou olarak görüldü.",
+   "t0": 36.547,
+   "t1": 41.278,
+   "kelimeler": [
+    {
+     "w": "1200",
+     "t0": 36.547,
+     "t1": 37.607
+    },
+    {
+     "w": "'ler",
+     "t0": 37.607,
+     "t1": 38.447
+    },
+    {
+     "w": "civarında",
+     "t0": 38.447,
+     "t1": 39.447
+    },
+    {
+     "w": "İngilizce'de",
+     "t0": 39.447,
+     "t1": 41.047
+    },
+    {
+     "w": "window",
+     "t0": 41.047,
+     "t1": 41.647
+    },
+    {
+     "w": "olarak",
+     "t0": 41.647,
+     "t1": 42.367
+    },
+    {
+     "w": "görüldü.",
+     "t0": 42.367,
+     "t1": 43.247
+    }
+   ],
+   "duyulan": "1200 'ler civarında İngilizce'de window olarak görüldü."
+  },
+  {
+   "id": "s09",
+   "dil": "tr",
+   "metin": "Göz deliği anlamına gelen eski İngilizce kelimenin yerini aldı.",
+   "t0": 41.528,
+   "t1": 46.259,
+   "kelimeler": [
+    {
+     "w": "Göz",
+     "t0": 41.528,
+     "t1": 42.548
+    },
+    {
+     "w": "deliği",
+     "t0": 42.548,
+     "t1": 43.088
+    },
+    {
+     "w": "anlamına",
+     "t0": 43.088,
+     "t1": 43.948
+    },
+    {
+     "w": "gelen,",
+     "t0": 43.948,
+     "t1": 44.348
+    },
+    {
+     "w": "eski",
+     "t0": 45.008,
+     "t1": 45.508
+    },
+    {
+     "w": "İngilizce",
+     "t0": 45.508,
+     "t1": 46.308
+    },
+    {
+     "w": "kelime",
+     "t0": 46.308,
+     "t1": 46.868
+    },
+    {
+     "w": "'nin",
+     "t0": 46.868,
+     "t1": 47.108
+    },
+    {
+     "w": "yerini",
+     "t0": 47.108,
+     "t1": 47.668
+    },
+    {
+     "w": "aldı.",
+     "t0": 47.668,
+     "t1": 48.208
+    }
+   ],
+   "duyulan": "Göz deliği anlamına gelen, eski İngilizce kelime 'nin yerini aldı."
+  },
+  {
+   "id": "s10",
+   "dil": "tr",
+   "metin": "Zamanla deliğe cam takıldı, ama adı rüzgâr gözü olarak kaldı.",
+   "t0": 46.509,
+   "t1": 51.08,
+   "kelimeler": [
+    {
+     "w": "Zamanla",
+     "t0": 46.509,
+     "t1": 47.729
+    },
+    {
+     "w": "deliye",
+     "t0": 47.729,
+     "t1": 48.289
+    },
+    {
+     "w": "cam",
+     "t0": 48.289,
+     "t1": 48.729
+    },
+    {
+     "w": "takıldı",
+     "t0": 48.729,
+     "t1": 49.509
+    },
+    {
+     "w": "ama",
+     "t0": 49.509,
+     "t1": 50.249
+    },
+    {
+     "w": "adı",
+     "t0": 50.249,
+     "t1": 50.869
+    },
+    {
+     "w": "rüzgar",
+     "t0": 50.869,
+     "t1": 51.409
+    },
+    {
+     "w": "gözü",
+     "t0": 51.409,
+     "t1": 51.889
+    },
+    {
+     "w": "olarak",
+     "t0": 51.889,
+     "t1": 52.229
+    },
+    {
+     "w": "kaldı.",
+     "t0": 52.229,
+     "t1": 52.989
+    }
+   ],
+   "duyulan": "Zamanla deliye cam takıldı ama adı rüzgar gözü olarak kaldı."
+  },
+  {
+   "id": "s11",
+   "dil": "en",
+   "metin": "She opened the window to let some fresh air into the room.",
+   "t0": 51.33,
+   "t1": 55.141,
+   "kelimeler": [
+    {
+     "w": "She",
+     "t0": 51.33,
+     "t1": 52.05
+    },
+    {
+     "w": "opened",
+     "t0": 52.05,
+     "t1": 52.69
+    },
+    {
+     "w": "the",
+     "t0": 52.69,
+     "t1": 52.99
+    },
+    {
+     "w": "window",
+     "t0": 52.99,
+     "t1": 53.51
+    },
+    {
+     "w": "to",
+     "t0": 53.51,
+     "t1": 54.13
+    },
+    {
+     "w": "let",
+     "t0": 54.13,
+     "t1": 54.45
+    },
+    {
+     "w": "some",
+     "t0": 54.45,
+     "t1": 54.81
+    },
+    {
+     "w": "fresh",
+     "t0": 54.81,
+     "t1": 55.15
+    },
+    {
+     "w": "air",
+     "t0": 55.15,
+     "t1": 55.63
+    },
+    {
+     "w": "into",
+     "t0": 55.63,
+     "t1": 55.89
+    },
+    {
+     "w": "the",
+     "t0": 55.89,
+     "t1": 56.11
+    },
+    {
+     "w": "room.",
+     "t0": 56.11,
+     "t1": 56.47
+    }
+   ],
+   "duyulan": "She opened the window to let some fresh air into the room."
+  },
+  {
+   "id": "s12",
+   "dil": "tr",
+   "metin": "Window'u görünce, rüzgârın baktığı gözü hatırla!",
+   "t0": 55.391,
+   "t1": 59.352,
+   "kelimeler": [
+    {
+     "w": "Vindovu",
+     "t0": 55.391,
+     "t1": 56.271
+    },
+    {
+     "w": "görünce",
+     "t0": 56.271,
+     "t1": 57.031
+    },
+    {
+     "w": "Rüzgarın",
+     "t0": 57.031,
+     "t1": 58.511
+    },
+    {
+     "w": "baktığı",
+     "t0": 58.511,
+     "t1": 59.271
+    },
+    {
+     "w": "gözü",
+     "t0": 59.271,
+     "t1": 59.871
+    },
+    {
+     "w": "hatırla",
+     "t0": 59.871,
+     "t1": 60.571
+    }
+   ],
+   "duyulan": "Vindovu görünce Rüzgarın baktığı gözü hatırla"
+  },
+  {
+   "id": "s13",
+   "dil": "tr",
+   "metin": "Daha fazlası için ingilizcecim.com.",
+   "t0": 59.602,
+   "t1": 62.893,
+   "kelimeler": [
+    {
+     "w": "Daha",
+     "t0": 59.602,
+     "t1": 60.302
+    },
+    {
+     "w": "fazlası",
+     "t0": 60.302,
+     "t1": 61.222
+    },
+    {
+     "w": "için",
+     "t0": 61.222,
+     "t1": 61.582
+    },
+    {
+     "w": "ingilizce",
+     "t0": 61.582,
+     "t1": 62.782
+    },
+    {
+     "w": "cim",
+     "t0": 62.782,
+     "t1": 63.182
+    },
+    {
+     "w": ".com",
+     "t0": 63.182,
+     "t1": 63.982
+    }
+   ],
+   "duyulan": "Daha fazlası için ingilizce cim .com"
+  }
+ ],
+ "uyarilar": []
+}
