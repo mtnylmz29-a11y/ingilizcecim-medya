@@ -1,0 +1,20 @@
+{
+ "satirlar": [
+  {"id": "s01", "dil": "tr", "metin": "Window, yani pencere. Bu kelime aslında rüzgârın gözü demek!", "okunus": "Uindov, yani pencere. Bu kelime aslında rüzgârın gözü demek!"},
+  {"id": "s02", "dil": "tr", "metin": "Bin yıl kadar önce, İskandinavya'daki ahşap evlerin camı yoktu."},
+  {"id": "s03", "dil": "tr", "metin": "Evin ortasında ateş yanar, duman çatıdaki bir delikten çıkardı."},
+  {"id": "s04", "dil": "tr", "metin": "Rüzgâr da aynı delikten içeri eser, evi serinletirdi."},
+  {"id": "s05", "dil": "tr", "metin": "Eski İskandinavcada bu deliğin adı vindauga idi.", "okunus": "Eski İskandinavcada bu deliğin adı vind-auga idi."},
+  {"id": "s06", "dil": "tr", "metin": "Vindr rüzgâr, auga ise göz demekti: rüzgâr gözü!", "okunus": "Vindır rüzgâr, auga ise göz demekti: rüzgâr gözü!"},
+  {"id": "s07", "dil": "tr", "metin": "İskandinav denizciler İngiltere'ye yerleşince, kelime de onlarla gitti."},
+  {"id": "s08", "dil": "tr", "metin": "1200'ler civarında İngilizcede windou olarak görüldü.", "okunus": "Bin iki yüzler civarında İngilizcede vindou olarak görüldü."},
+  {"id": "s09", "dil": "tr", "metin": "Göz deliği anlamına gelen eski İngilizce kelimenin yerini aldı."},
+  {"id": "s10", "dil": "tr", "metin": "Zamanla deliğe cam takıldı, ama adı rüzgâr gözü olarak kaldı."},
+  {"id": "s11", "dil": "en", "metin": "She opened the window to let some fresh air into the room."},
+  {"id": "s12", "dil": "tr", "metin": "Window'u görünce, rüzgârın baktığı gözü hatırla!", "okunus": "Uindov'u görünce, rüzgârın baktığı gözü hatırla!"},
+  {"id": "s13", "dil": "tr", "metin": "Daha fazlası için ingilizcecim.com.", "okunus": "Daha fazlası için ingilizce cim nokta com."}
+ ],
+ "bas": 0.6,
+ "ara": 0.25,
+ "son": 1.5
+}
