@@ -1368,5 +1368,28 @@
   "media_id": "18046919999637201",
   "permalink": "https://www.instagram.com/reel/Dgfqvm5BWdh/",
   "yayin_saati": "2026-12-03T20:30:00+03:00"
+ },
+ {
+  "id": "2026-12-04-reels",
+  "tarih": "2026-12-04",
+  "kademe": "ydt+yds",
+  "sinif": "YDT · YDS",
+  "bicim": "animasyon",
+  "uretim": "bulut (lemo-opuscar, silhouette-hikaye; ses Gemini Kore)",
+  "film": "filmler/2026-12-04-window",
+  "stil": "silhouette-hikaye",
+  "seri": "kelimelerin-tarihcesi",
+  "baslik": "Kelimelerin Tarihçesi: Window",
+  "aciklama": "Window kelimesi aslında 'rüzgâr gözü' demek! Bin yıl kadar önce İskandinavya'daki ahşap evlerin camı yoktu; çatıdaki delikten duman çıkar, rüzgâr içeri eserdi. Eski İskandinavcada bu deliğin adı vindauga idi: vindr 'rüzgâr' + auga 'göz'. Kelime 1200'ler civarında İngilizceye geçti; delikler zamanla cam oldu ama ad kaldı. Sence Türkçedeki 'pencere' kelimesi nereden geliyor?\n\ningilizcecim.com\n\n#ingilizce #ydt #yds #ingilizcecim #kelimelerintarihçesi #etimoloji #window #ingilizcekelime #yks",
+  "mp4": "https://raw.githubusercontent.com/mtnylmz29-a11y/ingilizcecim-medya/a9da63e507702315ccf8cc72c79c908d9154ac5f/gunler/2026-12-04/window_etym.mp4",
+  "kareler": "https://github.com/mtnylmz29-a11y/ingilizcecim-medya/blob/a9da63e507702315ccf8cc72c79c908d9154ac5f/gunler/2026-12-04/window_etym_kareler.jpg",
+  "kapak": "https://raw.githubusercontent.com/mtnylmz29-a11y/ingilizcecim-medya/a9da63e507702315ccf8cc72c79c908d9154ac5f/gunler/2026-12-04/window_etym_kapak.jpg",
+  "sure_sn": 56.5,
+  "kaynaklar": [
+   "https://www.etymonline.com/word/window",
+   "https://en.wiktionary.org/wiki/window"
+  ],
+  "onerilen_dilim": "20:30",
+  "durum": "denetimde"
  }
 ]
