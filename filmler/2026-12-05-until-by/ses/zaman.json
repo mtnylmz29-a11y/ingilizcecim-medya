@@ -1,0 +1,651 @@
+{
+ "dur": 56.146,
+ "satirlar": [
+  {
+   "id": "s01",
+   "dil": "tr",
+   "metin": "Deniz'in cümlesinde küçük ama sınavda çok pahalı bir hata var.",
+   "t0": 0.6,
+   "t1": 5.371,
+   "kelimeler": [
+    {
+     "w": "Denizin",
+     "t0": 0.6,
+     "t1": 1.62
+    },
+    {
+     "w": "cümlesinde",
+     "t0": 1.62,
+     "t1": 2.72
+    },
+    {
+     "w": "küçük",
+     "t0": 2.72,
+     "t1": 3.36
+    },
+    {
+     "w": "ama",
+     "t0": 3.36,
+     "t1": 4.2
+    },
+    {
+     "w": "sınavda",
+     "t0": 4.2,
+     "t1": 5.2
+    },
+    {
+     "w": "çok",
+     "t0": 5.2,
+     "t1": 5.62
+    },
+    {
+     "w": "pahalı",
+     "t0": 5.62,
+     "t1": 6.32
+    },
+    {
+     "w": "bir",
+     "t0": 6.32,
+     "t1": 6.46
+    },
+    {
+     "w": "hata",
+     "t0": 6.46,
+     "t1": 7.04
+    },
+    {
+     "w": "var.",
+     "t0": 7.04,
+     "t1": 7.26
+    }
+   ],
+   "duyulan": "Denizin cümlesinde küçük ama sınavda çok pahalı bir hata var."
+  },
+  {
+   "id": "s02",
+   "dil": "en",
+   "metin": "I will finish my project until Friday.",
+   "t0": 5.671,
+   "t1": 8.882,
+   "kelimeler": [
+    {
+     "w": "I",
+     "t0": 5.671,
+     "t1": 6.311
+    },
+    {
+     "w": "will",
+     "t0": 6.311,
+     "t1": 6.631
+    },
+    {
+     "w": "finish",
+     "t0": 6.631,
+     "t1": 7.091
+    },
+    {
+     "w": "my",
+     "t0": 7.091,
+     "t1": 7.491
+    },
+    {
+     "w": "project",
+     "t0": 7.491,
+     "t1": 8.231
+    },
+    {
+     "w": "until",
+     "t0": 8.231,
+     "t1": 8.951
+    },
+    {
+     "w": "Friday.",
+     "t0": 8.951,
+     "t1": 9.551
+    }
+   ],
+   "duyulan": "I will finish my project until Friday."
+  },
+  {
+   "id": "s03",
+   "dil": "tr",
+   "metin": "Doğrusu şöyle olmalıydı.",
+   "t0": 9.182,
+   "t1": 11.873,
+   "kelimeler": [
+    {
+     "w": "Doğrusu",
+     "t0": 9.182,
+     "t1": 10.762
+    },
+    {
+     "w": "şöyle",
+     "t0": 10.762,
+     "t1": 11.482
+    },
+    {
+     "w": "olmalıydı.",
+     "t0": 11.482,
+     "t1": 12.842
+    }
+   ],
+   "duyulan": "Doğrusu şöyle olmalıydı."
+  },
+  {
+   "id": "s04",
+   "dil": "en",
+   "metin": "I will finish my project by Friday.",
+   "t0": 12.173,
+   "t1": 14.944,
+   "kelimeler": [
+    {
+     "w": "I",
+     "t0": 12.173,
+     "t1": 12.913
+    },
+    {
+     "w": "will",
+     "t0": 12.913,
+     "t1": 13.193
+    },
+    {
+     "w": "finish",
+     "t0": 13.193,
+     "t1": 13.633
+    },
+    {
+     "w": "my",
+     "t0": 13.633,
+     "t1": 14.073
+    },
+    {
+     "w": "project",
+     "t0": 14.073,
+     "t1": 14.693
+    },
+    {
+     "w": "by",
+     "t0": 14.693,
+     "t1": 15.153
+    },
+    {
+     "w": "Friday.",
+     "t0": 15.153,
+     "t1": 15.593
+    }
+   ],
+   "duyulan": "I will finish my project by Friday."
+  },
+  {
+   "id": "s05",
+   "dil": "tr",
+   "metin": "By, en geç o zamana kadar demektir; iş o ana kadar biter.",
+   "t0": 15.444,
+   "t1": 20.735,
+   "kelimeler": [
+    {
+     "w": "Bay,",
+     "t0": 15.444,
+     "t1": 16.284
+    },
+    {
+     "w": "en",
+     "t0": 16.744,
+     "t1": 17.304
+    },
+    {
+     "w": "geç",
+     "t0": 17.304,
+     "t1": 17.584
+    },
+    {
+     "w": "o",
+     "t0": 17.584,
+     "t1": 17.944
+    },
+    {
+     "w": "zamana",
+     "t0": 17.944,
+     "t1": 18.424
+    },
+    {
+     "w": "kadar",
+     "t0": 18.424,
+     "t1": 18.864
+    },
+    {
+     "w": "demektir,",
+     "t0": 18.864,
+     "t1": 19.884
+    },
+    {
+     "w": "iş",
+     "t0": 20.484,
+     "t1": 20.904
+    },
+    {
+     "w": "o",
+     "t0": 20.904,
+     "t1": 21.484
+    },
+    {
+     "w": "ana",
+     "t0": 21.484,
+     "t1": 21.784
+    },
+    {
+     "w": "kadar",
+     "t0": 21.784,
+     "t1": 22.344
+    },
+    {
+     "w": "biter.",
+     "t0": 22.344,
+     "t1": 22.944
+    }
+   ],
+   "duyulan": "Bay, en geç o zamana kadar demektir, iş o ana kadar biter."
+  },
+  {
+   "id": "s06",
+   "dil": "tr",
+   "metin": "O akşam Deniz kütüphaneye gidiyor.",
+   "t0": 21.035,
+   "t1": 23.766,
+   "kelimeler": [
+    {
+     "w": "O",
+     "t0": 21.035,
+     "t1": 21.655
+    },
+    {
+     "w": "akşam",
+     "t0": 21.655,
+     "t1": 22.335
+    },
+    {
+     "w": "Deniz",
+     "t0": 22.335,
+     "t1": 23.055
+    },
+    {
+     "w": "Kütüphane",
+     "t0": 23.055,
+     "t1": 23.935
+    },
+    {
+     "w": "'ye",
+     "t0": 23.935,
+     "t1": 24.135
+    },
+    {
+     "w": "gidiyor.",
+     "t0": 24.135,
+     "t1": 24.635
+    }
+   ],
+   "duyulan": "O akşam Deniz Kütüphane 'ye gidiyor."
+  },
+  {
+   "id": "s07",
+   "dil": "en",
+   "metin": "The library is open until eight.",
+   "t0": 24.066,
+   "t1": 26.397,
+   "kelimeler": [
+    {
+     "w": "The",
+     "t0": 24.066,
+     "t1": 24.566
+    },
+    {
+     "w": "library",
+     "t0": 24.566,
+     "t1": 25.126
+    },
+    {
+     "w": "is",
+     "t0": 25.126,
+     "t1": 25.726
+    },
+    {
+     "w": "open",
+     "t0": 25.726,
+     "t1": 26.086
+    },
+    {
+     "w": "until",
+     "t0": 26.086,
+     "t1": 26.606
+    },
+    {
+     "w": "8.",
+     "t0": 26.606,
+     "t1": 26.946
+    }
+   ],
+   "duyulan": "The library is open until 8."
+  },
+  {
+   "id": "s08",
+   "dil": "tr",
+   "metin": "Until ise bir durumun o ana kadar sürdüğünü anlatır.",
+   "t0": 26.697,
+   "t1": 30.748,
+   "kelimeler": [
+    {
+     "w": "Antil",
+     "t0": 26.697,
+     "t1": 27.817
+    },
+    {
+     "w": "ise",
+     "t0": 27.817,
+     "t1": 28.237
+    },
+    {
+     "w": "bir",
+     "t0": 28.237,
+     "t1": 28.817
+    },
+    {
+     "w": "durumun",
+     "t0": 28.817,
+     "t1": 29.617
+    },
+    {
+     "w": "o",
+     "t0": 29.617,
+     "t1": 30.017
+    },
+    {
+     "w": "ana",
+     "t0": 30.017,
+     "t1": 30.337
+    },
+    {
+     "w": "kadar",
+     "t0": 30.337,
+     "t1": 30.857
+    },
+    {
+     "w": "sürdüğünü",
+     "t0": 30.857,
+     "t1": 31.777
+    },
+    {
+     "w": "anlatır.",
+     "t0": 31.777,
+     "t1": 32.477
+    }
+   ],
+   "duyulan": "Antil ise bir durumun o ana kadar sürdüğünü anlatır."
+  },
+  {
+   "id": "s09",
+   "dil": "tr",
+   "metin": "Deniz de saat sekize kadar durmadan çalışıyor.",
+   "t0": 31.048,
+   "t1": 34.659,
+   "kelimeler": [
+    {
+     "w": "Denizde",
+     "t0": 31.048,
+     "t1": 32.288
+    },
+    {
+     "w": "saat",
+     "t0": 32.288,
+     "t1": 32.828
+    },
+    {
+     "w": "sekize",
+     "t0": 32.828,
+     "t1": 33.588
+    },
+    {
+     "w": "kadar",
+     "t0": 33.588,
+     "t1": 34.028
+    },
+    {
+     "w": "durmadan",
+     "t0": 34.028,
+     "t1": 34.988
+    },
+    {
+     "w": "çalışıyor.",
+     "t0": 34.988,
+     "t1": 35.868
+    }
+   ],
+   "duyulan": "Denizde saat sekize kadar durmadan çalışıyor."
+  },
+  {
+   "id": "s10",
+   "dil": "en",
+   "metin": "She studied until eight.",
+   "t0": 34.959,
+   "t1": 37.169,
+   "kelimeler": [
+    {
+     "w": "She",
+     "t0": 34.959,
+     "t1": 35.659
+    },
+    {
+     "w": "studied",
+     "t0": 35.659,
+     "t1": 36.439
+    },
+    {
+     "w": "until",
+     "t0": 36.439,
+     "t1": 37.039
+    },
+    {
+     "w": "Eid.",
+     "t0": 37.039,
+     "t1": 37.879
+    }
+   ],
+   "duyulan": "She studied until Eid."
+  },
+  {
+   "id": "s11",
+   "dil": "tr",
+   "metin": "Sınav ipucu: eylem sürüyorsa until, bir son tarihte bitiyorsa by.",
+   "t0": 37.669,
+   "t1": 43.531,
+   "kelimeler": [
+    {
+     "w": "Sınavip",
+     "t0": 37.669,
+     "t1": 38.409
+    },
+    {
+     "w": "ucu",
+     "t0": 38.409,
+     "t1": 38.849
+    },
+    {
+     "w": "eylem",
+     "t0": 39.609,
+     "t1": 40.309
+    },
+    {
+     "w": "sürüyorsa",
+     "t0": 40.309,
+     "t1": 41.429
+    },
+    {
+     "w": "until",
+     "t0": 41.429,
+     "t1": 42.229
+    },
+    {
+     "w": "bir",
+     "t0": 42.229,
+     "t1": 43.189
+    },
+    {
+     "w": "son",
+     "t0": 43.189,
+     "t1": 43.649
+    },
+    {
+     "w": "tarihte",
+     "t0": 43.649,
+     "t1": 44.369
+    },
+    {
+     "w": "bitiyorsa",
+     "t0": 44.369,
+     "t1": 45.289
+    },
+    {
+     "w": "bye",
+     "t0": 45.289,
+     "t1": 45.769
+    }
+   ],
+   "duyulan": "Sınavip ucu eylem sürüyorsa until bir son tarihte bitiyorsa bye"
+  },
+  {
+   "id": "s12",
+   "dil": "tr",
+   "metin": "Cuma geldiğinde proje hazırdı.",
+   "t0": 43.831,
+   "t1": 46.273,
+   "kelimeler": [
+    {
+     "w": "Cuma",
+     "t0": 43.831,
+     "t1": 44.271
+    },
+    {
+     "w": "geldiğinde",
+     "t0": 44.271,
+     "t1": 45.331
+    },
+    {
+     "w": "proje",
+     "t0": 45.331,
+     "t1": 45.971
+    },
+    {
+     "w": "hazırdı.",
+     "t0": 45.971,
+     "t1": 46.731
+    }
+   ],
+   "duyulan": "Cuma geldiğinde proje hazırdı."
+  },
+  {
+   "id": "s13",
+   "dil": "en",
+   "metin": "She finished it by Friday.",
+   "t0": 46.573,
+   "t1": 48.494,
+   "kelimeler": [
+    {
+     "w": "She",
+     "t0": 46.573,
+     "t1": 46.873
+    },
+    {
+     "w": "finished",
+     "t0": 46.873,
+     "t1": 47.333
+    },
+    {
+     "w": "it",
+     "t0": 47.333,
+     "t1": 47.793
+    },
+    {
+     "w": "by",
+     "t0": 47.793,
+     "t1": 47.993
+    },
+    {
+     "w": "Friday",
+     "t0": 47.993,
+     "t1": 48.553
+    }
+   ],
+   "duyulan": "She finished it by Friday"
+  },
+  {
+   "id": "s14",
+   "dil": "tr",
+   "metin": "Özetle: until, o ana kadar sürer; by ise en geç o anda biter.",
+   "t0": 48.794,
+   "t1": 54.546,
+   "kelimeler": [
+    {
+     "w": "Özetle,",
+     "t0": 48.794,
+     "t1": 49.734
+    },
+    {
+     "w": "Antil",
+     "t0": 49.734,
+     "t1": 50.834
+    },
+    {
+     "w": "o",
+     "t0": 50.834,
+     "t1": 51.394
+    },
+    {
+     "w": "ana",
+     "t0": 51.394,
+     "t1": 51.694
+    },
+    {
+     "w": "kadar",
+     "t0": 51.694,
+     "t1": 52.174
+    },
+    {
+     "w": "sürer",
+     "t0": 52.174,
+     "t1": 53.054
+    },
+    {
+     "w": "baysa",
+     "t0": 53.054,
+     "t1": 54.414
+    },
+    {
+     "w": "en",
+     "t0": 54.414,
+     "t1": 54.994
+    },
+    {
+     "w": "geç",
+     "t0": 54.994,
+     "t1": 55.314
+    },
+    {
+     "w": "o",
+     "t0": 55.314,
+     "t1": 55.754
+    },
+    {
+     "w": "anda",
+     "t0": 55.754,
+     "t1": 56.054
+    },
+    {
+     "w": "biter.",
+     "t0": 56.054,
+     "t1": 56.714
+    }
+   ],
+   "duyulan": "Özetle, Antil o ana kadar sürer baysa en geç o anda biter."
+  }
+ ],
+ "uyarilar": []
+}
