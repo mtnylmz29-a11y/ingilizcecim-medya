@@ -1,0 +1,196 @@
+{
+  "hafta": "2026-12-07",
+  "konular": [
+    {
+      "tur": "ayrim",
+      "baslik": "since / for / ago — present perfect mi, past simple mı?",
+      "hedef": "ikisi",
+      "ozet": "since + başlangıç noktası (2015, I was a child), for + süre (three years); ikisi de genelde present perfect ister. ago geçmişte bir anı gösterir ve past simple ister. Sık hata: 'I have seen him two days ago' (yanlış) → 'I saw him two days ago'. 'since' + cümle: since-cümlesi past simple, ana cümle present perfect.",
+      "ornekler": [
+        "She has worked here since 2019. / She has worked here for seven years.",
+        "I met him three years ago. (NOT: have met … ago)",
+        "It has been ten years since they last met.",
+        "Sık hata: 'I live here for five years' → 'I have lived here for five years.'"
+      ],
+      "kaynak": ""
+    },
+    {
+      "tur": "ayrim",
+      "baslik": "will / be going to / present continuous (gelecek)",
+      "hedef": "ydt",
+      "ozet": "will: konuşma anında karar, tahmin (kanıtsız), söz/teklif. be going to: önceden verilmiş niyet ya da eldeki kanıta dayalı tahmin. Present continuous: ayarlanmış, takvime bağlanmış plan. Sık hata: önceden planlanmış işte will kullanmak.",
+      "ornekler": [
+        "The phone is ringing — I'll get it. (anlık karar)",
+        "Look at those clouds! It's going to rain. (kanıt)",
+        "I'm meeting the dentist at 4 tomorrow. (ayarlanmış plan)",
+        "Sık hata: 'I will visit my aunt this weekend; I bought the tickets' → 'I'm going to visit / I'm visiting'"
+      ],
+      "kaynak": ""
+    },
+    {
+      "tur": "ayrim",
+      "baslik": "until / by / by the time",
+      "hedef": "ikisi",
+      "ozet": "until: eylem o ana kadar SÜRER (süreklilik). by: eylem en geç o ana kadar BİTER (son tarih). by the time + cümle: ana cümlede genelde perfect zaman (geçmişte past perfect, gelecekte future perfect). Sık hata: 'by' ile süreklilik anlatmak.",
+      "ornekler": [
+        "I'll wait until 6. (6'ya kadar bekleme sürer)",
+        "Submit the report by Friday. (en geç cuma)",
+        "By the time we arrived, the film had started.",
+        "By the time you graduate, the city will have built the new line."
+      ],
+      "kaynak": ""
+    },
+    {
+      "tur": "grammar",
+      "baslik": "Vurgulu cümleler (cleft): It is/was … that · What … is",
+      "hedef": "ydt",
+      "ozet": "Bir öğeyi öne çıkarmak için 'It + be + vurgulanan öğe + that/who' ya da 'What + cümle + be + öğe' kullanılır. YDT cümle tamamlama ve çeviride sık çıkar. Sık hata: it-cleft'te that yerine which/what kullanmak; what-cleft'te fiil uyumunu kaçırmak.",
+      "ornekler": [
+        "It was the price that surprised us, not the quality.",
+        "It is only recently that scientists have understood this process.",
+        "What we need is more reliable data.",
+        "Sık hata: 'It was in 1990 which the law changed' → 'It was in 1990 that the law changed.'"
+      ],
+      "kaynak": ""
+    },
+    {
+      "tur": "grammar",
+      "baslik": "Karşılaştırma yapıları: the more…the more · as…as · twice as…as · far/much + comparative",
+      "hedef": "ikisi",
+      "ozet": "'The + comparative …, the + comparative …' iki şeyin birlikte değiştiğini anlatır. 'as + sıfat + as' eşitlik; 'twice/three times as … as' kat ifadesi. Comparative'i güçlendirmek için much/far/considerably, 'very' değil. Sık hata: 'very more', 'the more … more' (ikinci 'the' eksik).",
+      "ornekler": [
+        "The more you read, the wider your vocabulary becomes.",
+        "The new model is twice as fast as the old one.",
+        "This method is far more effective than the previous one.",
+        "Sık hata: 'It is very cheaper' → 'It is much cheaper.'"
+      ],
+      "kaynak": ""
+    },
+    {
+      "tur": "tuzak",
+      "baslik": "Sayılamayan akademik isimler: information · evidence · research · advice · equipment · knowledge",
+      "hedef": "ikisi",
+      "ozet": "Bu isimler çoğul -s almaz ve 'a/an' ile kullanılmaz; tekil fiil alır. Sayı belirtmek için 'a piece of / an item of' ya da 'some/much/little'. YDS/YDT boşluk doldurmada 'many evidence' ya da 'a research' gibi şıklar tuzaktır.",
+      "ornekler": [
+        "There is little evidence to support this claim. (NOT: few evidences)",
+        "Much research has been conducted on sleep.",
+        "She gave me a useful piece of advice.",
+        "Sık hata: 'The informations are correct' → 'The information is correct.'"
+      ],
+      "kaynak": ""
+    },
+    {
+      "tur": "tuzak",
+      "baslik": "Fiil + edat kalıpları: depend on · consist of · contribute to · prevent … from · refer to · comply with",
+      "hedef": "ikisi",
+      "ozet": "Edat fiile bağlıdır, anlamdan tahmin edilmez; şıklarda yakın edatlar (on/of/to/with) yan yana verilir. 'to' edat olduğunda ardından -ing gelir (contribute to reducing). Sık hata: 'contribute to reduce'.",
+      "ornekler": [
+        "The team consists of five researchers.",
+        "Exercise contributes to reducing stress.",
+        "The rain prevented us from finishing the match.",
+        "Companies must comply with the new regulations."
+      ],
+      "kaynak": ""
+    },
+    {
+      "tur": "tuzak",
+      "baslik": "Gönderim sözcükleri: it / this / they / such / the former – the latter",
+      "hedef": "ydt",
+      "ozet": "Paragraf tamamlama ve anlam bütünlüğü sorularında boşluğa gelecek cümlenin 'this/these/such' ile önceki cümledeki bir fikre ya da isme gönderme yapıp yapmadığına bakılır. Tekil-çoğul uyumu (this approach / these findings) yanlış şıkları eler. the former = ilk söz edilen, the latter = ikinci.",
+      "ornekler": [
+        "Many cities banned plastic bags. This policy reduced waste by a large margin.",
+        "Such changes are rarely welcomed at first.",
+        "Tea and coffee both contain caffeine, but the latter has more.",
+        "İpucu: önceki cümle çoğul isimle bitiyorsa 'These…' ile başlayan şık güçlü adaydır."
+      ],
+      "kaynak": ""
+    },
+    {
+      "tur": "kok",
+      "baslik": "Latince kökler: struct · tract · ject · fer · pel/puls",
+      "hedef": "ikisi",
+      "ozet": "struct = inşa etmek (construct, structure, obstruct); tract = çekmek (attract, extract, distract); ject = atmak (reject, inject, project); fer = taşımak (transfer, infer, refer); pel/puls = itmek (compel, expel, impulse). Kökü tanımak bilinmeyen kelimenin anlamını tahmin ettirir.",
+      "ornekler": [
+        "obstruct: önüne yapı koymak → engellemek",
+        "extract: dışarı çekmek → çıkarmak, özünü almak",
+        "eject: dışarı atmak → fırlatmak",
+        "compel: birlikte itmek → zorlamak"
+      ],
+      "kaynak": ""
+    },
+    {
+      "tur": "kok",
+      "baslik": "Sayı önekleri: mono- · uni- · bi-/di- · tri- · multi-/poly-",
+      "hedef": "ikisi",
+      "ozet": "mono-/uni- = bir (monopoly, uniform, unilateral); bi-/di- = iki (bilateral, bilingual, dioxide); tri- = üç (triple, trilogy); multi-/poly- = çok (multinational, polygon). bilateral/unilateral/multilateral YDS okuma parçalarında (siyaset, ekonomi) sık geçer.",
+      "ornekler": [
+        "unilateral decision: tek taraflı karar",
+        "bilateral agreement: iki taraflı anlaşma",
+        "multilingual: çok dilli",
+        "monotonous: tek düze"
+      ],
+      "kaynak": ""
+    },
+    {
+      "tur": "kelime",
+      "baslik": "Düzensiz çoğullu akademik isimler: phenomenon · criterion · hypothesis · analysis · datum",
+      "hedef": "ikisi",
+      "ozet": "Yunanca/Latince kökenli isimler çoğulda biçim değiştirir: phenomenon→phenomena, criterion→criteria, hypothesis→hypotheses, analysis→analyses, crisis→crises, datum→data. Fiil uyumu sorularında tuzaktır (The criteria are…).",
+      "ornekler": [
+        "These phenomena are hard to explain.",
+        "The main criterion is cost; other criteria are less important.",
+        "Two hypotheses were tested.",
+        "Recent analyses show a clear trend."
+      ],
+      "kaynak": ""
+    },
+    {
+      "tur": "kelime",
+      "baslik": "Zarf + sıfat/fiil collocation'ları: highly likely · widely accepted · deeply concerned · strongly recommend · closely related",
+      "hedef": "ikisi",
+      "ozet": "Akademik metinlerde belirli zarflar belirli sıfat/fiillerle kalıplaşır; şıklarda anlamca yakın ama kalıba uymayan zarflar verilir (very likely olur ama 'highly' daha akademik; 'strongly' recommend/oppose ile, 'widely' accepted/used/believed ile).",
+      "ornekler": [
+        "It is highly likely that prices will rise.",
+        "This theory is widely accepted among scientists.",
+        "Experts strongly recommend regular check-ups.",
+        "The two problems are closely related."
+      ],
+      "kaynak": ""
+    },
+    {
+      "tur": "kelime",
+      "baslik": "Phrasal verb'ler 3: point out · set out · take over · run out of · break down · bring up",
+      "hedef": "ikisi",
+      "ozet": "point out = dikkat çekmek, belirtmek; set out = yola çıkmak / (to do) amaçlamak; take over = devralmak; run out of = tükenmek; break down = bozulmak, çökmek (görüşmeler de); bring up = (konu) açmak, (çocuk) yetiştirmek. Önceki haftalarda geçmeyenler seçildi.",
+      "ornekler": [
+        "The author points out that the data is limited.",
+        "The study set out to measure the effects of noise.",
+        "A larger company took over the firm in 2020.",
+        "The talks broke down after two days."
+      ],
+      "kaynak": ""
+    },
+    {
+      "tur": "istatistik",
+      "baslik": "2026-YDS/2 sonuçları 10 Aralık 2026 Perşembe",
+      "hedef": "yds",
+      "ozet": "22 Kasım 2026'da yapılan 2026-YDS/2'nin sonuçları ÖSYM takvimine göre 10 Aralık 2026 Perşembe açıklanacak; sonuçlar sonuc.osym.gov.tr adresinden sorgulanır, basılı belge gönderilmez. Sınav 80 soru, 180 dakika. Sınava 137.331 aday başvurdu (haber kaynağı).",
+      "ornekler": [
+        "Sonuç: 10 Aralık 2026 · sonuc.osym.gov.tr",
+        "80 soru / 180 dakika"
+      ],
+      "kaynak": "ÖSYM 2026 sınav takvimi (osym.gov.tr); politikam.com ve milligazete.com.tr haberleri, Kasım 2026"
+    },
+    {
+      "tur": "istatistik",
+      "baslik": "2027 İngilizce e-YDS: 8 oturum; ilk başvuru 4–7 Ocak, sınav 16 Ocak",
+      "hedef": "yds",
+      "ozet": "ÖSYM'nin 2027 takviminde 12 e-YDS oturumu var, 8'i İngilizce. e-YDS 2027/1: başvuru 4–7 Ocak, sınav ve sonuç 16 Ocak. e-YDS 2027/2: başvuru 20–28 Ocak, sınav 6 Şubat. Kontenjan dolarsa başvurular erken kapanabilir; e-YDS'de geç başvuru günü yok.",
+      "ornekler": [
+        "e-YDS 2027/1: 4–7 Ocak başvuru → 16 Ocak sınav",
+        "e-YDS 2027/2: 20–28 Ocak başvuru → 6 Şubat sınav"
+      ],
+      "kaynak": "ÖSYM 2027 sınav takvimi, egitim.net.tr haberi (2027 e-YDS takvimi)"
+    }
+  ]
+}
