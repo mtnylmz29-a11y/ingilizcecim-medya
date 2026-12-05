@@ -1,0 +1,91 @@
+1
+00:00:00,600 --> 00:00:03,463
+Deniz'in cümlesinde küçük ama sınavda çok
+
+2
+00:00:03,463 --> 00:00:05,371
+pahalı bir hata var.
+
+3
+00:00:05,671 --> 00:00:08,423
+I will finish my project until
+
+4
+00:00:08,423 --> 00:00:08,882
+Friday.
+
+5
+00:00:09,182 --> 00:00:11,873
+Doğrusu şöyle olmalıydı.
+
+6
+00:00:12,173 --> 00:00:14,548
+I will finish my project by
+
+7
+00:00:14,548 --> 00:00:14,944
+Friday.
+
+8
+00:00:15,444 --> 00:00:18,090
+By, en geç o zamana kadar
+
+9
+00:00:18,090 --> 00:00:20,735
+demektir; iş o ana kadar biter.
+
+10
+00:00:21,035 --> 00:00:23,766
+O akşam Deniz kütüphaneye gidiyor.
+
+11
+00:00:24,066 --> 00:00:26,397
+The library is open until eight.
+
+12
+00:00:26,697 --> 00:00:29,398
+Until ise bir durumun o ana
+
+13
+00:00:29,398 --> 00:00:30,748
+kadar sürdüğünü anlatır.
+
+14
+00:00:31,048 --> 00:00:34,143
+Deniz de saat sekize kadar durmadan
+
+15
+00:00:34,143 --> 00:00:34,659
+çalışıyor.
+
+16
+00:00:34,959 --> 00:00:37,169
+She studied until eight.
+
+17
+00:00:37,669 --> 00:00:41,186
+Sınav ipucu: eylem sürüyorsa until, bir
+
+18
+00:00:41,186 --> 00:00:43,531
+son tarihte bitiyorsa by.
+
+19
+00:00:43,831 --> 00:00:46,273
+Cuma geldiğinde proje hazırdı.
+
+20
+00:00:46,573 --> 00:00:48,494
+She finished it by Friday.
+
+21
+00:00:48,794 --> 00:00:51,449
+Özetle: until, o ana kadar sürer;
+
+22
+00:00:51,449 --> 00:00:54,104
+by ise en geç o anda
+
+23
+00:00:54,104 --> 00:00:54,546
+biter.
