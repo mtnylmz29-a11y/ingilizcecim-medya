@@ -1,0 +1,20 @@
+{
+ "satirlar": [
+  {"id": "s01", "dil": "tr", "metin": "Deniz'in cümlesinde küçük ama sınavda çok pahalı bir hata var."},
+  {"id": "s02", "dil": "en", "metin": "I will finish my project until Friday."},
+  {"id": "s03", "dil": "tr", "metin": "Doğrusu şöyle olmalıydı."},
+  {"id": "s04", "dil": "en", "metin": "I will finish my project by Friday."},
+  {"id": "s05", "dil": "tr", "metin": "By, en geç o zamana kadar demektir; iş o ana kadar biter.", "okunus": "Bay, en geç o zamana kadar demektir; iş o ana kadar biter."},
+  {"id": "s06", "dil": "tr", "metin": "O akşam Deniz kütüphaneye gidiyor."},
+  {"id": "s07", "dil": "en", "metin": "The library is open until eight."},
+  {"id": "s08", "dil": "tr", "metin": "Until ise bir durumun o ana kadar sürdüğünü anlatır.", "okunus": "Antil ise bir durumun o ana kadar sürdüğünü anlatır."},
+  {"id": "s09", "dil": "tr", "metin": "Deniz de saat sekize kadar durmadan çalışıyor."},
+  {"id": "s10", "dil": "en", "metin": "She studied until eight."},
+  {"id": "s11", "dil": "tr", "metin": "Sınav ipucu: eylem sürüyorsa until, bir son tarihte bitiyorsa by.", "okunus": "Sınav ipucu: eylem sürüyorsa antil, bir son tarihte bitiyorsa bay."},
+  {"id": "s12", "dil": "tr", "metin": "Cuma geldiğinde proje hazırdı."},
+  {"id": "s13", "dil": "en", "metin": "She finished it by Friday."},
+  {"id": "s14", "dil": "tr", "metin": "Özetle: until, o ana kadar sürer; by ise en geç o anda biter.", "okunus": "Özetle: antil, o ana kadar sürer; bay ise en geç o anda biter."}
+ ],
+ "bas": 0.6, "ara": 0.3, "son": 1.6,
+ "araliklar": {"s05": 0.5, "s11": 0.5}
+}
