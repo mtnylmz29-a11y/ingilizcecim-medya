@@ -145,7 +145,7 @@ function sHook(t, s0) {
 function sFix(t, s0) {
   room(t, 1); rug();
   const t4 = T0('s04'), t5 = T0('s05'), t6 = T0('s06');
-  narr('DOĞRUSU', 540, 300, seg(t, s0 + .1, s0 + .5), { col: '#9fe3b6', size: 56 });
+  narr('Doğrusu', 540, 300, seg(t, s0 + .1, s0 + .5), { col: '#9fe3b6', size: 56 });
   balloon([['I need some ', INKT], ['information', MINT, 'ok'], [' and ', INKT], ['advice', MINT, 'ok'], ['.', INKT]], 540, 430, seg(t, t4 - .2, t4 + .2), 780, 840, 40);
   const k5 = seg(t, t5 + .3, t5 + .7);
   if (k5 > 0) { card(300, 630, 480, 190, k5, -.03); txt('informations', 300, 630, 54, INKT, { a: k5 }); chipS('s YOK', 300, 755, CORAL, seg(t, t5 + 1.6, t5 + 2.0), 44);
@@ -159,7 +159,7 @@ function sFix(t, s0) {
 function sPiece(t, s0) {
   room(t, 2); rug();
   const t7 = T0('s07'), t8 = T0('s08');
-  narr('BİR PARÇA DEMEK İSTERSEN', 540, 290, seg(t, s0 + .1, s0 + .5), { col: GOLD, size: 46 });
+  narr('Bir parça demek istersen', 540, 290, seg(t, s0 + .1, s0 + .5), { col: GOLD, size: 46 });
   slips(540, 550, seg(t, t7 + .3, t7 + .8), t > t8 - .3);
   balloon([['She gave me ', INKT], ['a piece of advice', MINT, 'ok'], ['.', INKT]], 540, 790, seg(t, t8 - .1, t8 + .3), 300, 880, 38);
   sparkles(t, 540, 760, 8, 430, seg(t, t8, t8 + .4) * .9);
@@ -170,8 +170,8 @@ function sPiece(t, s0) {
 function sVerb(t, s0) {
   room(t, 3); rug();
   const t9 = T0('s09'), t10 = T0('s10');
-  narr('FİİL DE TEKİL', 540, 290, seg(t, s0 + .1, s0 + .5), { col: '#c7b6f2', size: 54 });
-  pop(640, 640, seg(t, t9 + .4, t9 + .9), () => { soft(rr(-290, -120, 580, 240, 40), '#fffdf6', 6); txt('information', 0, -30, 80, PLUM, { font: D }); chipS('TEK BÜTÜN', 0, 56, GOLD, 1, 38, INKT); });
+  narr('Fiil de tekil', 540, 290, seg(t, s0 + .1, s0 + .5), { col: '#c7b6f2', size: 54 });
+  pop(640, 640, seg(t, t9 + .4, t9 + .9), () => { soft(rr(-290, -120, 580, 240, 40), '#fffdf6', 6); txt('information', 0, -30, 80, PLUM, { font: D }); chipS('Tek bütün', 0, 56, GOLD, 1, 38, INKT); });
   chipS('is', 540, 900, MINT, seg(t, t10 + 1.6, t10 + 2.0), 56);
   chipS('are', 400, 1000, '#d9c9c0', seg(t, t10 + 1.6, t10 + 2.0), 44, '#fff');
   if (t > t10 + 2.0) cross(400 + 100, 1000, seg(t, t10 + 2.0, t10 + 2.3));
@@ -183,7 +183,7 @@ function sVerb(t, s0) {
 function sTip(t, s0) {
   room(t, 0); rug();
   const t11 = T0('s11');
-  narr('SINAV İPUCU', 540, 290, seg(t, s0 + .1, s0 + .5), { col: '#ffb067', size: 56 });
+  narr('Sınav ipucu', 540, 290, seg(t, s0 + .1, s0 + .5), { col: '#ffb067', size: 56 });
   pop(540, 640, seg(t, t11 + .1, t11 + .6), () => { soft(rr(-440, -160, 880, 340, 30), '#fffdf6', 7); txt('I need some ___ about the course.', 0, -90, 48, INKT);
     const op = ['informations', 'information']; op.forEach((o, i) => { const sel = i === 1 && t > T1('s11') - 1.2, bad = i === 0 && t > T1('s11') - 2.4; const cx = i ? 190 : -190; soft(rr(cx - 170, -10, 340, 100, 30), sel ? GOLD : '#f4ece0', 6); txt(o, cx, 42, 44, bad ? '#b9a79a' : INKT, { font: D });
       if (bad) { g.lineWidth = 8; g.strokeStyle = CORAL; g.beginPath(); g.moveTo(cx - 140, 48); g.lineTo(cx + 140, 38); g.stroke(); } if (sel) check(cx + 130, 14); }); });
@@ -197,7 +197,7 @@ function sEnd(t, s0) {
   const t12 = T0('s12'), t13 = T0('s13'), t14 = T0('s14');
   if (t < t14 - .3) {
     room(t, 2); rug();
-    narr('BİR HAFTA SONRA', 540, 290, seg(t, s0 + .1, s0 + .5), { col: GOLD, size: 54 });
+    narr('Bir hafta sonra', 540, 290, seg(t, s0 + .1, s0 + .5), { col: GOLD, size: 54 });
     burst(850, 360, 95, MINT, 'BRAVO!', seg(t, t12 + .8, t12 + 1.1), 44);
     balloon([['Here is some useful ', INKT], ['information', MINT, 'ok'], [' for you.', INKT]], 540, 560, seg(t, t13 - .2, t13 + .2), 400, 860, 40);
     const note = () => { soft(rr(-50, -90, 100, 120, 10), '#fffdf6', 5); txt('some', 0, -50, 26, PLUM, { font: D }); txt('info', 0, -14, 26, INKT, { font: D }); };
@@ -247,7 +247,7 @@ function cover(t) {
   bilge(830, GY, .95, 0.3, { flip: -1, brow: .5, armL: 1.6 });
   boncuk(290, GY, 1.0, 0.2, { armR: 2.3, brow: .4 });
   burst(560, 950, 80, CORAL, '?!', 1, 50);
-  soft(rr(70, 330, 940, 90, 30), '#4a2f26', 6); txt('DİLBİLGİSİ · YDT / YDS', 540, 378, 46, GOLD, { font: D });
+  soft(rr(70, 330, 940, 90, 30), '#4a2f26', 6); txt('Dilbilgisi · YDT / YDS', 540, 378, 46, GOLD, { font: D });
   soft(rr(70, 440, 940, 330, 40), '#fffdf6', 8);
   txt('informations', 540, 560, 112, INKT, { font: D });
   g.save(); g.lineWidth = 14; g.strokeStyle = CORAL; g.lineCap = 'round'; const w = tw('informations', 112, D) / 2; g.beginPath(); g.moveTo(540 + w - 72, 520); g.lineTo(540 + w + 6, 608); g.stroke(); g.restore();
