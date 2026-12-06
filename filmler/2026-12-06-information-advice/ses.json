@@ -8,9 +8,9 @@
   {"id": "s06", "dil": "tr", "metin": "Önlerine tanımlık da konmaz."},
   {"id": "s07", "dil": "tr", "metin": "Tek bir parça demek istersen şu kalıbı kullanırız."},
   {"id": "s08", "dil": "en", "metin": "She gave me a piece of advice."},
-  {"id": "s09", "dil": "tr", "metin": "Fiil de tekil gelir, çünkü information tek bir bütündür.", "okunus": "Fiil de tekil gelir, çünkü enfermeyşın tek bir bütündür."},
+  {"id": "s09", "dil": "tr", "metin": "Yüklem de tekil gelir, çünkü information tek bir bütündür.", "okunus": "Yüklem de tekil gelir, çünkü enfermeyşın tek bir bütündür."},
   {"id": "s10", "dil": "en", "metin": "The information is very useful."},
-  {"id": "s11", "dil": "tr", "metin": "Sınav ipucu: informations ya da an advice görürsen ele.", "okunus": "Sınav ipucu: enfermeyşınz ya da en edvays görürsen ele."},
+  {"id": "s11", "dil": "tr", "metin": "Sınav ipucu: seçenekte informations ya da an advice varsa ele.", "okunus": "Sınav ipucu: seçenekte enfermeyşınz ya da en edvays varsa ele."},
   {"id": "s12", "dil": "tr", "metin": "Bir hafta sonra Boncuk, Baykuş Hoca'ya bile yardım ediyor."},
   {"id": "s13", "dil": "en", "metin": "Here is some useful information for you."},
   {"id": "s14", "dil": "tr", "metin": "Özetle: çoğul eki yok, tanımlık yok, yanında some var.", "okunus": "Özetle: çoğul eki yok, tanımlık yok, yanında sam var."}
