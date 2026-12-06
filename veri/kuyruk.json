@@ -1456,13 +1456,13 @@
       "https://dictionaryblog.cambridge.org/2014/11/26/countability-grammar-codes"
     ],
     "onerilen_dilim": "20:30",
-    "durum": "denetimde",
+    "durum": "onaylandi",
     "denetim_turu": 2,
     "denetim": {
       "denetci": "Denetmen",
-      "sonuc": "DUZELT",
-      "notlar": "[Denetmen] 2. tur: İ'ler düzeldi (küçük harf), kapak temiz; ama 'Doğrusu' etiketindeki ğ hâlâ yedek ince serif yazı tipiyle çıkıyor (iki ayrı sahnede ~10–18. sn), kalın yuvarlak harflerin arasında belirgin şekilde uyumsuz. Çözüm: başlık yazı tipine latin-ext (ğ/ş/İ) içeren bir font yükle (ör. Baloo 2 latin-ext) YA DA etiketi Türkçe özel harfsiz yaz (ör. 'Olması gereken'). Diğer etiketler (Fiil de tekil, Bir parça demek istersen, Sınav ipucu, Bir hafta sonra, Tek bütün) ve kapak (Dilbilgisi · YDT / YDS) temiz. Yalnızca asama=video yeniden render; kapak değişmez. Başka sorun yok.",
-      "zaman": "2026-12-06 13:12"
+      "sonuc": "GECTI",
+      "notlar": "[Denetmen] 3. tur: 'Doğrusu' etiketi 'Olması gereken' olarak düzelmiş (~9–19. sn kareleri kontrol edildi), yazı tipi uyumlu. mp4 sha değişmiş (yeni render uygulanmış), 1080×1920, 56,7 sn, 12,2 MB. Önceki turlarda bilgi/ses/kapak temiz bulunmuştu. Yayına hazır.",
+      "zaman": "2026-12-06 13:23"
     },
     "duzeltme_gecmisi": [
       {
@@ -1480,6 +1480,7 @@
         "not": "[Denetmen] 2. tur: İ'ler düzeldi (küçük harf), kapak temiz; ama 'Doğrusu' etiketindeki ğ hâlâ yedek ince serif yazı tipiyle çıkıyor (iki ayrı sahnede ~10–18. sn), kalın yuvarlak harflerin arasında belirgin şekilde uyumsuz. Çözüm: başlık yazı tipine latin-ext (ğ/ş/İ) içeren bir font yükle (ör. Baloo 2 latin-ext) YA DA etiketi Türkçe özel harfsiz yaz (ör. 'Olması gereken'). Diğer etiketler (Fiil de tekil, Bir parça demek istersen, Sınav ipucu, Bir hafta sonra, Tek bütün) ve kapak (Dilbilgisi · YDT / YDS) temiz. Yalnızca asama=video yeniden render; kapak değişmez. Başka sorun yok.",
         "uygulama": "'Doğrusu' etiketi 'Olması gereken' yapıldı (ğ'siz); yeniden render, yeni mp4 sha 4448bec; kareler tarandı, ses_kontrol temiz, 56,7 sn"
       }
-    ]
+    ],
+    "onay": "otomatik (Denetmen, 2026-12-06 13:23)"
   }
 ]
