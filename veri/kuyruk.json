@@ -1456,6 +1456,14 @@
    "https://dictionaryblog.cambridge.org/2014/11/26/countability-grammar-codes"
   ],
   "onerilen_dilim": "20:30",
-  "durum": "denetimde"
+  "durum": "duzeltme_istendi",
+  "duzeltme_notu": "[Denetmen] 1) Türkçe büyük harf yazı tipi: başlık etiketlerinde İ ve Ğ harfleri yedek (ince serif) yazı tipiyle çıkıyor, harfler kopuk/uyumsuz görünüyor — 'DOĞRUSU', 'FİİL DE TEKİL', 'BİR PARÇA DEMEK İSTERSEN', 'SINAV İPUCU', 'BİR HAFTA SONRA' ve KAPAKTAKİ 'DİLBİLGİSİ · YDT / YDS' etiketi. İ/Ğ/Ş/Ç/Ö/Ü içeren bir yazı tipi yükle (ör. Baloo 2 / Nunito latin-ext alt kümesi) ya da bu etiketleri 'Doğrusu', 'Fiil de tekil' gibi küçük harfle yaz; kapağı da yeniden çıkar (URETIM_ONKONTROL madde 2). Yeniden render (asama=hepsi gerekmez, ses önbellekte). Başka sorun yok: bilgi doğru (Cambridge, British Council, Oxford), tek konu, stil cartoon tekrar yasağına uygun, ses_kontrol temiz, 56,7 sn, 1080×1920, 12,2 MB, kapak 1080×1350 alanında.",
+  "denetim_turu": 1,
+  "denetim": {
+   "denetci": "Denetmen",
+   "sonuc": "DUZELT",
+   "notlar": "[Denetmen] 1) Türkçe büyük harf yazı tipi: başlık etiketlerinde İ ve Ğ harfleri yedek (ince serif) yazı tipiyle çıkıyor, harfler kopuk/uyumsuz görünüyor — 'DOĞRUSU', 'FİİL DE TEKİL', 'BİR PARÇA DEMEK İSTERSEN', 'SINAV İPUCU', 'BİR HAFTA SONRA' ve KAPAKTAKİ 'DİLBİLGİSİ · YDT / YDS' etiketi. İ/Ğ/Ş/Ç/Ö/Ü içeren bir yazı tipi yükle (ör. Baloo 2 / Nunito latin-ext alt kümesi) ya da bu etiketleri 'Doğrusu', 'Fiil de tekil' gibi küçük harfle yaz; kapağı da yeniden çıkar (URETIM_ONKONTROL madde 2). Yeniden render (asama=hepsi gerekmez, ses önbellekte). Başka sorun yok: bilgi doğru (Cambridge, British Council, Oxford), tek konu, stil cartoon tekrar yasağına uygun, ses_kontrol temiz, 56,7 sn, 1080×1920, 12,2 MB, kapak 1080×1350 alanında.",
+   "zaman": "2026-12-06 13:01"
+  }
  }
 ]
