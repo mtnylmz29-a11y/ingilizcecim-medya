@@ -1,19 +1,19 @@
 {
  "satirlar": [
-  {"id": "s01", "dil": "tr", "metin": "Boncuk ayıcık sınava hazırlanıyor ama cümlesinde küçük bir tuzak var."},
+  {"id": "s01", "dil": "tr", "metin": "Ayı Boncuk'un cümlesinde küçük bir tuzak var."},
   {"id": "s02", "dil": "en", "metin": "I need some informations and advices."},
   {"id": "s03", "dil": "tr", "metin": "Bilge Baykuş nazikçe düzeltiyor."},
   {"id": "s04", "dil": "en", "metin": "I need some information and advice."},
-  {"id": "s05", "dil": "tr", "metin": "Information ve advice sayılamaz isimlerdir; sonlarına s gelmez.", "okunus": "Enfermeyşın ve edvays sayılamaz isimlerdir; sonlarına es gelmez."},
-  {"id": "s06", "dil": "tr", "metin": "Önlerine a ya da an de gelmez.", "okunus": "Önlerine ey ya da en de gelmez."},
-  {"id": "s07", "dil": "tr", "metin": "Tek bir parça demek istersen, a piece of kalıbı var.", "okunus": "Tek bir parça demek istersen, ey pis of kalıbı var."},
+  {"id": "s05", "dil": "tr", "metin": "Information ve advice sayılamaz; sonlarına s gelmez.", "okunus": "Enfermeyşın ve edvays sayılamaz; sonlarına es gelmez."},
+  {"id": "s06", "dil": "tr", "metin": "Önlerine tanımlık da gelmez."},
+  {"id": "s07", "dil": "tr", "metin": "Tek bir parça demek istersen şu kalıbı kullanırız."},
   {"id": "s08", "dil": "en", "metin": "She gave me a piece of advice."},
-  {"id": "s09", "dil": "tr", "metin": "Fiil de tekil gelir, çünkü information tek bir bütün gibi davranır.", "okunus": "Fiil de tekil gelir, çünkü enfermeyşın tek bir bütün gibi davranır."},
+  {"id": "s09", "dil": "tr", "metin": "Fiil de tekil gelir; information tek bir bütündür.", "okunus": "Fiil de tekil gelir; enfermeyşın tek bir bütündür."},
   {"id": "s10", "dil": "en", "metin": "The information is very useful."},
-  {"id": "s11", "dil": "tr", "metin": "Sınav ipucu: seçeneklerde informations ya da an advice görürsen hemen ele.", "okunus": "Sınav ipucu: seçeneklerde enfermeyşınz ya da en edvays görürsen hemen ele."},
+  {"id": "s11", "dil": "tr", "metin": "Sınav ipucu: informations ya da an advice görürsen ele.", "okunus": "Sınav ipucu: enfermeyşınz ya da en edvays görürsen ele."},
   {"id": "s12", "dil": "tr", "metin": "Bir hafta sonra Boncuk, Baykuş Hoca'ya bile yardım ediyor."},
   {"id": "s13", "dil": "en", "metin": "Here is some useful information for you."},
-  {"id": "s14", "dil": "tr", "metin": "Özetle: information ve advice sayılamaz; s yok, a yok, yanlarında some var.", "okunus": "Özetle: enfermeyşın ve edvays sayılamaz; es yok, ey yok, yanlarında sam var."}
+  {"id": "s14", "dil": "tr", "metin": "Özetle: çoğul eki yok, tanımlık yok, yanında some var.", "okunus": "Özetle: çoğul eki yok, tanımlık yok, yanında sam var."}
  ],
  "bas": 0.6, "ara": 0.3, "son": 1.6,
  "araliklar": {"s05": 0.5, "s11": 0.5}
