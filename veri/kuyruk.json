@@ -1456,13 +1456,13 @@
    "https://dictionaryblog.cambridge.org/2014/11/26/countability-grammar-codes"
   ],
   "onerilen_dilim": "20:30",
-  "durum": "denetimde",
-  "denetim_turu": 1,
+  "durum": "duzeltme_istendi",
+  "denetim_turu": 2,
   "denetim": {
    "denetci": "Denetmen",
    "sonuc": "DUZELT",
-   "notlar": "[Denetmen] 1) Türkçe büyük harf yazı tipi: başlık etiketlerinde İ ve Ğ harfleri yedek (ince serif) yazı tipiyle çıkıyor, harfler kopuk/uyumsuz görünüyor — 'DOĞRUSU', 'FİİL DE TEKİL', 'BİR PARÇA DEMEK İSTERSEN', 'SINAV İPUCU', 'BİR HAFTA SONRA' ve KAPAKTAKİ 'DİLBİLGİSİ · YDT / YDS' etiketi. İ/Ğ/Ş/Ç/Ö/Ü içeren bir yazı tipi yükle (ör. Baloo 2 / Nunito latin-ext alt kümesi) ya da bu etiketleri 'Doğrusu', 'Fiil de tekil' gibi küçük harfle yaz; kapağı da yeniden çıkar (URETIM_ONKONTROL madde 2). Yeniden render (asama=hepsi gerekmez, ses önbellekte). Başka sorun yok: bilgi doğru (Cambridge, British Council, Oxford), tek konu, stil cartoon tekrar yasağına uygun, ses_kontrol temiz, 56,7 sn, 1080×1920, 12,2 MB, kapak 1080×1350 alanında.",
-   "zaman": "2026-12-06 13:01"
+   "notlar": "[Denetmen] 2. tur: İ'ler düzeldi (küçük harf), kapak temiz; ama 'Doğrusu' etiketindeki ğ hâlâ yedek ince serif yazı tipiyle çıkıyor (iki ayrı sahnede ~10–18. sn), kalın yuvarlak harflerin arasında belirgin şekilde uyumsuz. Çözüm: başlık yazı tipine latin-ext (ğ/ş/İ) içeren bir font yükle (ör. Baloo 2 latin-ext) YA DA etiketi Türkçe özel harfsiz yaz (ör. 'Olması gereken'). Diğer etiketler (Fiil de tekil, Bir parça demek istersen, Sınav ipucu, Bir hafta sonra, Tek bütün) ve kapak (Dilbilgisi · YDT / YDS) temiz. Yalnızca asama=video yeniden render; kapak değişmez. Başka sorun yok.",
+   "zaman": "2026-12-06 13:12"
   },
   "duzeltme_gecmisi": [
    {
@@ -1470,7 +1470,12 @@
     "not": "[Denetmen] 1) Türkçe büyük harf yazı tipi: başlık etiketlerinde İ ve Ğ harfleri yedek (ince serif) yazı tipiyle çıkıyor, harfler kopuk/uyumsuz görünüyor — 'DOĞRUSU', 'FİİL DE TEKİL', 'BİR PARÇA DEMEK İSTERSEN', 'SINAV İPUCU', 'BİR HAFTA SONRA' ve KAPAKTAKİ 'DİLBİLGİSİ · YDT / YDS' etiketi. İ/Ğ/Ş/Ç/Ö/Ü içeren bir yazı tipi yükle (ör. Baloo 2 / Nunito latin-ext alt kümesi) ya da bu etiketleri 'Doğrusu', 'Fiil de tekil' gibi küçük harfle yaz; kapağı da yeniden çıkar (URETIM_ONKONTROL madde 2). Yeniden render (asama=hepsi gerekmez, ses önbellekte). Başka sorun yok: bilgi doğru (Cambridge, British Council, Oxford), tek konu, stil cartoon tekrar yasağına uygun, ses_kontrol temiz, 56,7 sn, 1080×1920, 12,2 MB, kapak 1080×1350 alanında.",
     "uygulandi": "2026-12-06 13:10",
     "sonuc": "Başlık etiketleri küçük harfe çevrildi (Doğrusu, Fiil de tekil, Bir parça demek istersen, Sınav ipucu, Bir hafta sonra, Tek bütün, kapakta Dilbilgisi · YDT / YDS); asama=video ile yeniden render + kapak, yeni mp4 sha 4f11b14"
+   },
+   {
+    "tur": 2,
+    "not": "[Denetmen] 2. tur: İ'ler düzeldi (küçük harf), kapak temiz; ama 'Doğrusu' etiketindeki ğ hâlâ yedek ince serif yazı tipiyle çıkıyor (iki ayrı sahnede ~10–18. sn), kalın yuvarlak harflerin arasında belirgin şekilde uyumsuz. Çözüm: başlık yazı tipine latin-ext (ğ/ş/İ) içeren bir font yükle (ör. Baloo 2 latin-ext) YA DA etiketi Türkçe özel harfsiz yaz (ör. 'Olması gereken'). Diğer etiketler (Fiil de tekil, Bir parça demek istersen, Sınav ipucu, Bir hafta sonra, Tek bütün) ve kapak (Dilbilgisi · YDT / YDS) temiz. Yalnızca asama=video yeniden render; kapak değişmez. Başka sorun yok."
    }
-  ]
+  ],
+  "duzeltme_notu": "[Denetmen] 2. tur: İ'ler düzeldi (küçük harf), kapak temiz; ama 'Doğrusu' etiketindeki ğ hâlâ yedek ince serif yazı tipiyle çıkıyor (iki ayrı sahnede ~10–18. sn), kalın yuvarlak harflerin arasında belirgin şekilde uyumsuz. Çözüm: başlık yazı tipine latin-ext (ğ/ş/İ) içeren bir font yükle (ör. Baloo 2 latin-ext) YA DA etiketi Türkçe özel harfsiz yaz (ör. 'Olması gereken'). Diğer etiketler (Fiil de tekil, Bir parça demek istersen, Sınav ipucu, Bir hafta sonra, Tek bütün) ve kapak (Dilbilgisi · YDT / YDS) temiz. Yalnızca asama=video yeniden render; kapak değişmez. Başka sorun yok."
  }
 ]
