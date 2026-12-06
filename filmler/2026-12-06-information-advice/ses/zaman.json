@@ -1,102 +1,87 @@
 {
- "dur": 63.826,
+ "dur": 55.567,
  "satirlar": [
   {
    "id": "s01",
    "dil": "tr",
-   "metin": "Boncuk ayıcık sınava hazırlanıyor ama cümlesinde küçük bir tuzak var.",
+   "metin": "Ayı Boncuk'un cümlesinde küçük bir tuzak var.",
    "t0": 0.6,
-   "t1": 5.931,
+   "t1": 3.731,
    "kelimeler": [
     {
-     "w": "Boncu",
+     "w": "Ayı",
      "t0": 0.6,
-     "t1": 1.74
+     "t1": 1.4
     },
     {
-     "w": "kayıcık",
-     "t0": 1.74,
-     "t1": 2.42
-    },
-    {
-     "w": "sınava",
-     "t0": 2.42,
-     "t1": 3.12
-    },
-    {
-     "w": "hazırlanıyor",
-     "t0": 3.12,
-     "t1": 4.22
-    },
-    {
-     "w": "ama",
-     "t0": 4.22,
-     "t1": 5.16
+     "w": "boğuncuğun",
+     "t0": 1.4,
+     "t1": 2.16
     },
     {
      "w": "cümlesinde",
-     "t0": 5.16,
-     "t1": 6.36
+     "t0": 2.16,
+     "t1": 3.04
     },
     {
      "w": "küçük",
-     "t0": 6.36,
-     "t1": 6.82
+     "t0": 3.04,
+     "t1": 3.56
     },
     {
      "w": "bir",
-     "t0": 6.82,
-     "t1": 7.28
+     "t0": 3.56,
+     "t1": 3.92
     },
     {
      "w": "tuzak",
-     "t0": 7.28,
-     "t1": 7.96
+     "t0": 3.92,
+     "t1": 4.44
     },
     {
      "w": "var.",
-     "t0": 7.96,
-     "t1": 8.24
+     "t0": 4.44,
+     "t1": 4.7
     }
    ],
-   "duyulan": "Boncu kayıcık sınava hazırlanıyor ama cümlesinde küçük bir tuzak var."
+   "duyulan": "Ayı boğuncuğun cümlesinde küçük bir tuzak var."
   },
   {
    "id": "s02",
    "dil": "en",
    "metin": "I need some informations and advices.",
-   "t0": 6.231,
-   "t1": 9.402,
+   "t0": 4.031,
+   "t1": 7.202,
    "kelimeler": [
     {
      "w": "I",
-     "t0": 6.231,
-     "t1": 6.911
+     "t0": 4.031,
+     "t1": 4.711
     },
     {
      "w": "need",
-     "t0": 6.911,
-     "t1": 7.331
+     "t0": 4.711,
+     "t1": 5.131
     },
     {
      "w": "some",
-     "t0": 7.331,
-     "t1": 7.691
+     "t0": 5.131,
+     "t1": 5.491
     },
     {
      "w": "informations",
-     "t0": 7.691,
-     "t1": 8.671
+     "t0": 5.491,
+     "t1": 6.471
     },
     {
      "w": "and",
-     "t0": 8.671,
-     "t1": 9.451
+     "t0": 6.471,
+     "t1": 7.251
     },
     {
      "w": "advices.",
-     "t0": 9.451,
-     "t1": 10.211
+     "t0": 7.251,
+     "t1": 8.011
     }
    ],
    "duyulan": "I need some informations and advices."
@@ -105,28 +90,28 @@
    "id": "s03",
    "dil": "tr",
    "metin": "Bilge Baykuş nazikçe düzeltiyor.",
-   "t0": 9.702,
-   "t1": 12.913,
+   "t0": 7.502,
+   "t1": 10.713,
    "kelimeler": [
     {
      "w": "Bilge",
-     "t0": 9.702,
-     "t1": 10.722
+     "t0": 7.502,
+     "t1": 8.522
     },
     {
      "w": "baykuş",
-     "t0": 10.722,
-     "t1": 11.762
+     "t0": 8.522,
+     "t1": 9.562
     },
     {
      "w": "nazikçe",
-     "t0": 11.762,
-     "t1": 12.962
+     "t0": 9.562,
+     "t1": 10.762
     },
     {
      "w": "dizeltiyor.",
-     "t0": 12.962,
-     "t1": 13.902
+     "t0": 10.762,
+     "t1": 11.702
     }
    ],
    "duyulan": "Bilge baykuş nazikçe dizeltiyor."
@@ -135,38 +120,38 @@
    "id": "s04",
    "dil": "en",
    "metin": "I need some information and advice.",
-   "t0": 13.213,
-   "t1": 16.224,
+   "t0": 11.013,
+   "t1": 14.024,
    "kelimeler": [
     {
      "w": "I",
-     "t0": 13.213,
-     "t1": 13.813
+     "t0": 11.013,
+     "t1": 11.613
     },
     {
      "w": "need",
-     "t0": 13.813,
-     "t1": 14.173
+     "t0": 11.613,
+     "t1": 11.973
     },
     {
      "w": "some",
-     "t0": 14.173,
-     "t1": 14.533
+     "t0": 11.973,
+     "t1": 12.333
     },
     {
      "w": "information",
-     "t0": 14.533,
-     "t1": 15.573
+     "t0": 12.333,
+     "t1": 13.373
     },
     {
      "w": "and",
-     "t0": 15.573,
-     "t1": 16.433
+     "t0": 13.373,
+     "t1": 14.233
     },
     {
      "w": "advice.",
-     "t0": 16.433,
-     "t1": 16.973
+     "t0": 14.233,
+     "t1": 14.773
     }
    ],
    "duyulan": "I need some information and advice."
@@ -174,184 +159,164 @@
   {
    "id": "s05",
    "dil": "tr",
-   "metin": "Information ve advice sayılamaz isimlerdir; sonlarına s gelmez.",
-   "t0": 16.724,
-   "t1": 22.015,
+   "metin": "Information ve advice sayılamaz; sonlarına s gelmez.",
+   "t0": 14.524,
+   "t1": 19.215,
    "kelimeler": [
     {
      "w": "Information",
-     "t0": 16.724,
-     "t1": 18.004
+     "t0": 14.524,
+     "t1": 15.804
     },
     {
      "w": "ve",
-     "t0": 18.004,
-     "t1": 18.644
+     "t0": 15.804,
+     "t1": 16.504
     },
     {
      "w": "Advice",
-     "t0": 18.644,
-     "t1": 19.484
+     "t0": 16.504,
+     "t1": 17.384
     },
     {
-     "w": "sayılamaz",
-     "t0": 19.484,
-     "t1": 20.464
-    },
-    {
-     "w": "isimlerdir.",
-     "t0": 20.464,
-     "t1": 21.464
+     "w": "sayılamaz.",
+     "t0": 17.384,
+     "t1": 18.284
     },
     {
      "w": "Sonlarına",
-     "t0": 21.824,
-     "t1": 22.784
+     "t0": 18.824,
+     "t1": 19.824
     },
     {
-     "w": "es",
-     "t0": 22.784,
-     "t1": 23.224
-    },
-    {
-     "w": "gelmez.",
-     "t0": 23.224,
-     "t1": 23.944
+     "w": "eskelmez.",
+     "t0": 19.824,
+     "t1": 21.004
     }
    ],
-   "duyulan": "Information ve Advice sayılamaz isimlerdir. Sonlarına es gelmez."
+   "duyulan": "Information ve Advice sayılamaz. Sonlarına eskelmez."
   },
   {
    "id": "s06",
    "dil": "tr",
-   "metin": "Önlerine a ya da an de gelmez.",
-   "t0": 22.315,
-   "t1": 25.246,
+   "metin": "Önlerine tanımlık da gelmez.",
+   "t0": 19.515,
+   "t1": 21.966,
    "kelimeler": [
     {
      "w": "Önlerine",
-     "t0": 22.315,
-     "t1": 23.535
+     "t0": 19.515,
+     "t1": 20.695
     },
     {
-     "w": "E",
-     "t0": 23.535,
-     "t1": 24.075
-    },
-    {
-     "w": "ya",
-     "t0": 24.075,
-     "t1": 24.375
+     "w": "tanımlık",
+     "t0": 20.695,
+     "t1": 21.535
     },
     {
      "w": "da",
-     "t0": 24.375,
-     "t1": 24.675
+     "t0": 21.535,
+     "t1": 21.815
     },
     {
-     "w": "N'de",
-     "t0": 24.675,
-     "t1": 25.435
-    },
-    {
-     "w": "gelmez.",
-     "t0": 25.435,
-     "t1": 25.975
+     "w": "gelmiş.",
+     "t0": 21.815,
+     "t1": 22.295
     }
    ],
-   "duyulan": "Önlerine E ya da N'de gelmez."
+   "duyulan": "Önlerine tanımlık da gelmiş."
   },
   {
    "id": "s07",
    "dil": "tr",
-   "metin": "Tek bir parça demek istersen, a piece of kalıbı var.",
-   "t0": 25.546,
-   "t1": 29.477,
+   "metin": "Tek bir parça demek istersen şu kalıbı kullanırız.",
+   "t0": 22.266,
+   "t1": 25.837,
    "kelimeler": [
     {
      "w": "Tek",
-     "t0": 25.546,
-     "t1": 26.226
+     "t0": 22.266,
+     "t1": 22.906
     },
     {
      "w": "bir",
-     "t0": 26.226,
-     "t1": 26.586
+     "t0": 22.906,
+     "t1": 23.266
     },
     {
      "w": "parça",
-     "t0": 26.586,
-     "t1": 27.126
+     "t0": 23.266,
+     "t1": 23.886
     },
     {
      "w": "demek",
-     "t0": 27.126,
-     "t1": 27.406
+     "t0": 23.886,
+     "t1": 24.206
     },
     {
-     "w": "istersen,",
-     "t0": 27.406,
-     "t1": 28.566
+     "w": "istersen",
+     "t0": 24.206,
+     "t1": 25.366
     },
     {
-     "w": "Episof",
-     "t0": 28.906,
-     "t1": 29.806
+     "w": "şu",
+     "t0": 25.366,
+     "t1": 25.786
     },
     {
-     "w": "Kalıbı",
-     "t0": 29.806,
-     "t1": 30.446
+     "w": "kalıbı",
+     "t0": 25.786,
+     "t1": 26.406
     },
     {
-     "w": "var.",
-     "t0": 30.446,
-     "t1": 30.686
+     "w": "kullanırız.",
+     "t0": 26.406,
+     "t1": 27.286
     }
    ],
-   "duyulan": "Tek bir parça demek istersen, Episof Kalıbı var."
+   "duyulan": "Tek bir parça demek istersen şu kalıbı kullanırız."
   },
   {
    "id": "s08",
    "dil": "en",
    "metin": "She gave me a piece of advice.",
-   "t0": 29.777,
-   "t1": 32.508,
+   "t0": 26.137,
+   "t1": 28.868,
    "kelimeler": [
     {
      "w": "She",
-     "t0": 29.777,
-     "t1": 30.497
+     "t0": 26.137,
+     "t1": 26.857
     },
     {
      "w": "gave",
-     "t0": 30.497,
-     "t1": 30.897
+     "t0": 26.857,
+     "t1": 27.257
     },
     {
      "w": "me",
-     "t0": 30.897,
-     "t1": 31.337
+     "t0": 27.257,
+     "t1": 27.697
     },
     {
      "w": "a",
-     "t0": 31.337,
-     "t1": 31.697
+     "t0": 27.697,
+     "t1": 28.057
     },
     {
      "w": "piece",
-     "t0": 31.697,
-     "t1": 32.197
+     "t0": 28.057,
+     "t1": 28.557
     },
     {
      "w": "of",
-     "t0": 32.197,
-     "t1": 32.617
+     "t0": 28.557,
+     "t1": 28.977
     },
     {
      "w": "advice.",
-     "t0": 32.617,
-     "t1": 33.097
+     "t0": 28.977,
+     "t1": 29.457
     }
    ],
    "duyulan": "She gave me a piece of advice."
@@ -359,99 +324,69 @@
   {
    "id": "s09",
    "dil": "tr",
-   "metin": "Fiil de tekil gelir, çünkü information tek bir bütün gibi davranır.",
-   "t0": 32.808,
-   "t1": 38.179,
+   "metin": "Fiil de tekil gelir; information tek bir bütündür.",
+   "t0": 29.168,
+   "t1": 32.999,
    "kelimeler": [
     {
-     "w": "Fiil",
-     "t0": 32.808,
-     "t1": 33.988
+     "w": "Field",
+     "t0": 29.168,
+     "t1": 29.688
     },
     {
-     "w": "de",
-     "t0": 33.988,
-     "t1": 34.268
+     "w": "atakil",
+     "t0": 29.688,
+     "t1": 30.588
     },
     {
-     "w": "tekil",
-     "t0": 34.268,
-     "t1": 35.008
+     "w": "gelir",
+     "t0": 30.588,
+     "t1": 31.008
     },
     {
-     "w": "gelir.",
-     "t0": 35.008,
-     "t1": 35.408
+     "w": "Information",
+     "t0": 31.508,
+     "t1": 32.208
     },
     {
-     "w": "Çünkü",
-     "t0": 36.008,
-     "t1": 36.528
-    },
-    {
-     "w": "information",
-     "t0": 36.528,
-     "t1": 37.448
-    },
-    {
-     "w": "tek",
-     "t0": 37.448,
-     "t1": 38.468
-    },
-    {
-     "w": "bir",
-     "t0": 38.468,
-     "t1": 38.848
-    },
-    {
-     "w": "bütün",
-     "t0": 38.848,
-     "t1": 39.188
-    },
-    {
-     "w": "gibi",
-     "t0": 39.188,
-     "t1": 39.548
-    },
-    {
-     "w": "davranır.",
-     "t0": 39.548,
-     "t1": 40.408
+     "w": "tekbibütündür",
+     "t0": 32.208,
+     "t1": 34.408
     }
    ],
-   "duyulan": "Fiil de tekil gelir. Çünkü information tek bir bütün gibi davranır."
+   "duyulan": "Field atakil gelir Information tekbibütündür"
   },
   {
    "id": "s10",
    "dil": "en",
    "metin": "The information is very useful.",
-   "t0": 38.479,
-   "t1": 41.09,
+   "t0": 33.299,
+   "t1": 35.91,
    "kelimeler": [
     {
      "w": "The",
-     "t0": 38.479,
-     "t1": 39.119
+     "t0": 33.299,
+     "t1": 33.939
     },
     {
      "w": "information",
-     "t0": 39.119,
-     "t1": 39.739
+     "t0": 33.939,
+     "t1": 34.559
     },
     {
      "w": "is",
-     "t0": 39.739,
-     "t1": 40.539
+     "t0": 34.559,
+     "t1": 35.359
     },
     {
      "w": "very",
-     "t0": 40.539,
-     "t1": 40.959
+     "t0": 35.359,
+     "t1": 35.779
     },
     {
      "w": "useful.",
-     "t0": 40.959,
-     "t1": 41.539
+     "t0": 35.779,
+     "t1": 36.359
     }
    ],
    "duyulan": "The information is very useful."
@@ -459,119 +394,109 @@
   {
    "id": "s11",
    "dil": "tr",
-   "metin": "Sınav ipucu: seçeneklerde informations ya da an advice görürsen hemen ele.",
-   "t0": 41.59,
-   "t1": 47.841,
+   "metin": "Sınav ipucu: informations ya da an advice görürsen ele.",
+   "t0": 36.41,
+   "t1": 41.582,
    "kelimeler": [
     {
      "w": "Snavi",
-     "t0": 41.59,
-     "t1": 42.67
+     "t0": 36.41,
+     "t1": 37.03
     },
     {
-     "w": "Pucu,",
-     "t0": 42.67,
-     "t1": 43.37
+     "w": "Pucu",
+     "t0": 37.03,
+     "t1": 38.13
     },
     {
-     "w": "seçeneklerde",
-     "t0": 43.49,
-     "t1": 44.83
-    },
-    {
-     "w": "informations",
-     "t0": 44.83,
-     "t1": 45.99
+     "w": "Informasyons",
+     "t0": 38.13,
+     "t1": 39.71
     },
     {
      "w": "ya",
-     "t0": 45.99,
-     "t1": 46.89
+     "t0": 39.71,
+     "t1": 40.09
     },
     {
      "w": "da",
-     "t0": 46.89,
-     "t1": 47.19
+     "t0": 40.09,
+     "t1": 40.39
     },
     {
-     "w": "anadvice",
-     "t0": 47.19,
-     "t1": 48.35
+     "w": "anadviz",
+     "t0": 40.39,
+     "t1": 41.97
     },
     {
-     "w": "görürsen,",
-     "t0": 48.35,
-     "t1": 49.35
+     "w": "görürsen",
+     "t0": 41.97,
+     "t1": 42.75
     },
     {
-     "w": "hemen",
-     "t0": 49.77,
-     "t1": 50.11
-    },
-    {
-     "w": "hele.",
-     "t0": 50.11,
-     "t1": 50.47
+     "w": "ele",
+     "t0": 42.75,
+     "t1": 43.43
     }
    ],
-   "duyulan": "Snavi Pucu, seçeneklerde informations ya da anadvice görürsen, hemen hele."
+   "duyulan": "Snavi Pucu Informasyons ya da anadviz görürsen ele"
   },
   {
    "id": "s12",
    "dil": "tr",
    "metin": "Bir hafta sonra Boncuk, Baykuş Hoca'ya bile yardım ediyor.",
-   "t0": 48.141,
-   "t1": 51.702,
+   "t0": 41.882,
+   "t1": 45.444,
    "kelimeler": [
     {
      "w": "1",
-     "t0": 48.141,
-     "t1": 48.401
+     "t0": 41.882,
+     "t1": 42.142
     },
     {
      "w": "hafta",
-     "t0": 48.401,
-     "t1": 48.941
+     "t0": 42.142,
+     "t1": 42.682
     },
     {
      "w": "sonra",
-     "t0": 48.941,
-     "t1": 49.161
+     "t0": 42.682,
+     "t1": 42.902
     },
     {
      "w": "boncuk",
-     "t0": 49.161,
-     "t1": 50.141
+     "t0": 42.902,
+     "t1": 43.882
     },
     {
      "w": "bay",
-     "t0": 50.141,
-     "t1": 50.541
+     "t0": 43.882,
+     "t1": 44.282
     },
     {
      "w": "kuş",
-     "t0": 50.541,
-     "t1": 50.921
+     "t0": 44.282,
+     "t1": 44.662
     },
     {
      "w": "hocaya",
-     "t0": 50.921,
-     "t1": 51.401
+     "t0": 44.662,
+     "t1": 45.142
     },
     {
      "w": "bile",
-     "t0": 51.401,
-     "t1": 51.621
+     "t0": 45.142,
+     "t1": 45.362
     },
     {
      "w": "yardım",
-     "t0": 51.621,
-     "t1": 52.181
+     "t0": 45.362,
+     "t1": 45.922
     },
     {
      "w": "ediyor",
-     "t0": 52.181,
-     "t1": 52.681
+     "t0": 45.922,
+     "t1": 46.422
     }
    ],
    "duyulan": "1 hafta sonra boncuk bay kuş hocaya bile yardım ediyor"
@@ -580,43 +505,43 @@
    "id": "s13",
    "dil": "en",
    "metin": "Here is some useful information for you.",
-   "t0": 52.002,
-   "t1": 55.014,
+   "t0": 45.744,
+   "t1": 48.755,
    "kelimeler": [
     {
      "w": "Here",
-     "t0": 52.002,
-     "t1": 52.362
+     "t0": 45.744,
+     "t1": 46.104
     },
     {
      "w": "is",
-     "t0": 52.362,
-     "t1": 52.722
+     "t0": 46.104,
+     "t1": 46.464
     },
     {
      "w": "some",
-     "t0": 52.722,
-     "t1": 53.002
+     "t0": 46.464,
+     "t1": 46.744
     },
     {
      "w": "useful",
-     "t0": 53.002,
-     "t1": 53.742
+     "t0": 46.744,
+     "t1": 47.484
     },
     {
      "w": "information",
-     "t0": 53.742,
-     "t1": 54.602
+     "t0": 47.484,
+     "t1": 48.344
     },
     {
      "w": "for",
-     "t0": 54.602,
-     "t1": 55.382
+     "t0": 48.344,
+     "t1": 49.124
     },
     {
      "w": "you.",
-     "t0": 55.382,
-     "t1": 55.722
+     "t0": 49.124,
+     "t1": 49.464
     }
    ],
    "duyulan": "Here is some useful information for you."
@@ -624,72 +549,52 @@
   {
    "id": "s14",
    "dil": "tr",
-   "metin": "Özetle: information ve advice sayılamaz; s yok, a yok, yanlarında some var.",
-   "t0": 55.314,
-   "t1": 62.226,
+   "metin": "Özetle: çoğul eki yok, tanımlık yok, yanında some var.",
+   "t0": 49.055,
+   "t1": 53.967,
    "kelimeler": [
     {
-     "w": "Özetle,",
-     "t0": 55.314,
-     "t1": 56.574
+     "w": "Özetle",
+     "t0": 49.055,
+     "t1": 49.975
     },
     {
-     "w": "Information",
-     "t0": 56.674,
-     "t1": 57.274
-    },
-    {
-     "w": "ve",
-     "t0": 57.274,
-     "t1": 58.014
-    },
-    {
-     "w": "Advice",
-     "t0": 58.014,
-     "t1": 58.834
-    },
-    {
-     "w": "sayılamaz,",
-     "t0": 58.834,
-     "t1": 59.754
-    },
-    {
-     "w": "S",
-     "t0": 60.514,
-     "t1": 60.854
+     "w": "çoğulaki",
+     "t0": 49.975,
+     "t1": 51.195
     },
     {
      "w": "yok,",
-     "t0": 60.854,
-     "t1": 61.254
+     "t0": 51.195,
+     "t1": 51.675
     },
     {
-     "w": "E",
-     "t0": 62.154,
-     "t1": 62.334
+     "w": "tanımlık",
+     "t0": 52.235,
+     "t1": 52.995
     },
     {
      "w": "yok,",
-     "t0": 62.334,
-     "t1": 62.974
+     "t0": 52.995,
+     "t1": 53.415
     },
     {
-     "w": "yanlarında",
-     "t0": 63.374,
-     "t1": 64.234
+     "w": "yanında",
+     "t0": 53.995,
+     "t1": 54.675
     },
     {
      "w": "san",
-     "t0": 64.234,
-     "t1": 64.594
+     "t0": 54.675,
+     "t1": 55.095
     },
     {
      "w": "var.",
-     "t0": 64.594,
-     "t1": 65.034
+     "t0": 55.095,
+     "t1": 55.595
     }
    ],
-   "duyulan": "Özetle, Information ve Advice sayılamaz, S yok, E yok, yanlarında san var."
+   "duyulan": "Özetle çoğulaki yok, tanımlık yok, yanında san var."
   }
  ],
  "uyarilar": []
