@@ -1,0 +1,91 @@
+1
+00:00:00,600 --> 00:00:03,867
+Boncuk Ayı'nın cümlesinde küçük bir tuzak
+
+2
+00:00:03,867 --> 00:00:04,411
+var.
+
+3
+00:00:04,711 --> 00:00:07,882
+I need some informations and advices.
+
+4
+00:00:08,182 --> 00:00:11,393
+Bilge Baykuş nazikçe düzeltiyor.
+
+5
+00:00:11,693 --> 00:00:14,704
+I need some information and advice.
+
+6
+00:00:15,204 --> 00:00:18,602
+Information ve advice sayılamaz, sonlarına s
+
+7
+00:00:18,602 --> 00:00:19,735
+harfi gelmez.
+
+8
+00:00:20,035 --> 00:00:22,077
+Önlerine tanımlık da konmaz.
+
+9
+00:00:22,377 --> 00:00:25,055
+Tek bir parça demek istersen şu
+
+10
+00:00:25,055 --> 00:00:25,948
+kalıbı kullanırız.
+
+11
+00:00:26,248 --> 00:00:28,589
+She gave me a piece of
+
+12
+00:00:28,589 --> 00:00:28,979
+advice.
+
+13
+00:00:29,279 --> 00:00:32,273
+Yüklem de tekil gelir, çünkü information
+
+14
+00:00:32,273 --> 00:00:33,770
+tek bir bütündür.
+
+15
+00:00:34,070 --> 00:00:36,681
+The information is very useful.
+
+16
+00:00:37,181 --> 00:00:40,380
+Sınav ipucu: seçenekte informations ya da
+
+17
+00:00:40,380 --> 00:00:42,512
+an advice varsa ele.
+
+18
+00:00:42,812 --> 00:00:45,187
+Bir hafta sonra Boncuk, Baykuş Hoca'ya
+
+19
+00:00:45,187 --> 00:00:46,374
+bile yardım ediyor.
+
+20
+00:00:46,674 --> 00:00:49,255
+Here is some useful information for
+
+21
+00:00:49,255 --> 00:00:49,685
+you.
+
+22
+00:00:49,985 --> 00:00:53,260
+Özetle: çoğul eki yok, tanımlık yok,
+
+23
+00:00:53,260 --> 00:00:54,897
+yanında some var.
