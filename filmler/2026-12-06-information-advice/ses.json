@@ -1,14 +1,14 @@
 {
  "satirlar": [
-  {"id": "s01", "dil": "tr", "metin": "Ayı Boncuk'un cümlesinde küçük bir tuzak var."},
+  {"id": "s01", "dil": "tr", "metin": "Boncuk Ayı'nın cümlesinde küçük bir tuzak var."},
   {"id": "s02", "dil": "en", "metin": "I need some informations and advices."},
   {"id": "s03", "dil": "tr", "metin": "Bilge Baykuş nazikçe düzeltiyor."},
   {"id": "s04", "dil": "en", "metin": "I need some information and advice."},
-  {"id": "s05", "dil": "tr", "metin": "Information ve advice sayılamaz; sonlarına s gelmez.", "okunus": "Enfermeyşın ve edvays sayılamaz; sonlarına es gelmez."},
-  {"id": "s06", "dil": "tr", "metin": "Önlerine tanımlık da gelmez."},
+  {"id": "s05", "dil": "tr", "metin": "Information ve advice sayılamaz, sonlarına s harfi gelmez.", "okunus": "Enfermeyşın ve edvays sayılamaz, sonlarına es harfi gelmez."},
+  {"id": "s06", "dil": "tr", "metin": "Önlerine tanımlık da konmaz."},
   {"id": "s07", "dil": "tr", "metin": "Tek bir parça demek istersen şu kalıbı kullanırız."},
   {"id": "s08", "dil": "en", "metin": "She gave me a piece of advice."},
-  {"id": "s09", "dil": "tr", "metin": "Fiil de tekil gelir; information tek bir bütündür.", "okunus": "Fiil de tekil gelir; enfermeyşın tek bir bütündür."},
+  {"id": "s09", "dil": "tr", "metin": "Fiil de tekil gelir, çünkü information tek bir bütündür.", "okunus": "Fiil de tekil gelir, çünkü enfermeyşın tek bir bütündür."},
   {"id": "s10", "dil": "en", "metin": "The information is very useful."},
   {"id": "s11", "dil": "tr", "metin": "Sınav ipucu: informations ya da an advice görürsen ele.", "okunus": "Sınav ipucu: enfermeyşınz ya da en edvays görürsen ele."},
   {"id": "s12", "dil": "tr", "metin": "Bir hafta sonra Boncuk, Baykuş Hoca'ya bile yardım ediyor."},
