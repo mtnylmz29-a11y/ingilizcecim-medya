@@ -145,7 +145,7 @@ function sHook(t, s0) {
 function sFix(t, s0) {
   room(t, 1); rug();
   const t4 = T0('s04'), t5 = T0('s05'), t6 = T0('s06');
-  narr('Doğrusu', 540, 300, seg(t, s0 + .1, s0 + .5), { col: '#9fe3b6', size: 56 });
+  narr('Olması gereken', 540, 300, seg(t, s0 + .1, s0 + .5), { col: '#9fe3b6', size: 56 });
   balloon([['I need some ', INKT], ['information', MINT, 'ok'], [' and ', INKT], ['advice', MINT, 'ok'], ['.', INKT]], 540, 430, seg(t, t4 - .2, t4 + .2), 780, 840, 40);
   const k5 = seg(t, t5 + .3, t5 + .7);
   if (k5 > 0) { card(300, 630, 480, 190, k5, -.03); txt('informations', 300, 630, 54, INKT, { a: k5 }); chipS('s YOK', 300, 755, CORAL, seg(t, t5 + 1.6, t5 + 2.0), 44);
