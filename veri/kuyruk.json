@@ -1434,5 +1434,28 @@
   "media_id": "18112651433217089",
   "permalink": "https://www.instagram.com/reel/Dgk0RkZga7f/",
   "yayin_saati": "2026-12-05T20:29:27+03:00"
+ },
+ {
+  "id": "2026-12-06-gonderi",
+  "tarih": "2026-12-06",
+  "kademe": "ydt+yds",
+  "sinif": "YDT · YDS",
+  "bicim": "animasyon",
+  "uretim": "bulut (lemo-opuscar, cartoon; ses Gemini Kore)",
+  "stil": "cartoon",
+  "seri": "dilbilgisi",
+  "baslik": "Informations? Advices?",
+  "aciklama": "\"I need some informations and advices\" cümlesinde sınavda çok pahalı bir hata var! Information ve advice sayılamaz isimlerdir: sonlarına -s gelmez, önlerine a/an gelmez, fiilleri tekil olur. Bir parça demek istersen some ya da a piece of kalıbını kullan: She gave me a piece of advice. Şıklarda informations ya da an advice görürsen hemen ele! Sen bu tuzağa hiç düştün mü?\n\ningilizcecim.com\n\n#ingilizce #ydt #yds #ingilizcecim #dilbilgisi #uncountablenouns #information #advice #ingilizcekelime #sinavhazirlik",
+  "film": "filmler/2026-12-06-information-advice",
+  "mp4": "https://raw.githubusercontent.com/mtnylmz29-a11y/ingilizcecim-medya/7febcef8ff60344753e634841c192c8c2f413352/gunler/2026-12-06/information_advice.mp4",
+  "kareler": "https://github.com/mtnylmz29-a11y/ingilizcecim-medya/blob/7febcef8ff60344753e634841c192c8c2f413352/gunler/2026-12-06/information_advice_kareler.jpg",
+  "kapak": "https://raw.githubusercontent.com/mtnylmz29-a11y/ingilizcecim-medya/7febcef8ff60344753e634841c192c8c2f413352/gunler/2026-12-06/information_advice_kapak.jpg",
+  "sure_sn": 56.7,
+  "kaynaklar": [
+   "https://www.oxfordlearnersdictionaries.com/definition/english/advice",
+   "https://dictionaryblog.cambridge.org/2014/11/26/countability-grammar-codes"
+  ],
+  "onerilen_dilim": "20:30",
+  "durum": "denetimde"
  }
 ]
