@@ -127,7 +127,7 @@ function rug() { soft(el(540, GY + 30, 480, 46), '#e8a39a', 5); soft(el(540, GY 
 function card(x, y, w, h, k, rot = 0, col = '#fffdf6') { pop(x, y, k, () => { soft(rr(-w / 2, -h / 2, w, h, 26), col, 6); }, rot); }
 function slips(x, y, k, hi) {
   pop(x, y, k, () => {
-    for (let i = 0; i < 3; i++) { const sel = i === 1 && hi; g.save(); g.translate(0, i * 150 - 150); soft(rr(-330, -58, 660, 116, 22), sel ? GOLD : '#fffdf6', 6); txt('a piece of advice', 0, 4, 54, sel ? INKT : '#8a6a5a', { font: F }); if (sel) txt('✦', 280, 0, 40, CORAL, { font: D }); g.restore(); }
+    for (let i = 0; i < 3; i++) { const sel = i === 1 && hi; g.save(); g.translate(0, i * 130 - 130); soft(rr(-330, -50, 660, 100, 22), sel ? GOLD : '#fffdf6', 6); txt('a piece of advice', 0, 4, 54, sel ? INKT : '#8a6a5a', { font: F }); if (sel) txt('✦', 280, 0, 40, CORAL, { font: D }); g.restore(); }
   });
 }
 
@@ -146,22 +146,22 @@ function sFix(t, s0) {
   room(t, 1); rug();
   const t4 = T0('s04'), t5 = T0('s05'), t6 = T0('s06');
   narr('DOĞRUSU', 540, 300, seg(t, s0 + .1, s0 + .5), { col: '#9fe3b6', size: 56 });
-  balloon([['I need some ', INKT], ['information', MINT, 'ok'], [' and ', INKT], ['advice', MINT, 'ok'], ['.', INKT]], 540, 480, seg(t, t4 - .2, t4 + .2), 780, 840, 40);
+  balloon([['I need some ', INKT], ['information', MINT, 'ok'], [' and ', INKT], ['advice', MINT, 'ok'], ['.', INKT]], 540, 430, seg(t, t4 - .2, t4 + .2), 780, 840, 40);
   const k5 = seg(t, t5 + .3, t5 + .7);
-  if (k5 > 0) { card(300, 760, 480, 190, k5, -.03); txt('informations', 300, 760, 54, INKT, { a: k5 }); chipS('s YOK', 300, 900, CORAL, seg(t, t5 + 1.6, t5 + 2.0), 44);
-    if (t > t5 + 1.4) { g.save(); g.lineWidth = 9; g.strokeStyle = CORAL; g.lineCap = 'round'; const w = tw('informations', 54) / 2; g.beginPath(); g.moveTo(300 + w - 24, 738); g.lineTo(300 + w + 6, 782); g.stroke(); g.restore(); } }
+  if (k5 > 0) { card(300, 630, 480, 190, k5, -.03); txt('informations', 300, 630, 54, INKT, { a: k5 }); chipS('s YOK', 300, 755, CORAL, seg(t, t5 + 1.6, t5 + 2.0), 44);
+    if (t > t5 + 1.4) { g.save(); g.lineWidth = 9; g.strokeStyle = CORAL; g.lineCap = 'round'; const w = tw('informations', 54) / 2; g.beginPath(); g.moveTo(300 + w - 24, 608); g.lineTo(300 + w + 6, 652); g.stroke(); g.restore(); } }
   const k6 = seg(t, t6 + .2, t6 + .6);
-  if (k6 > 0) { card(790, 760, 400, 190, k6, .03); txt('an advice', 790, 760, 54, INKT, { a: k6 }); chipS('a / an YOK', 790, 900, CORAL, seg(t, t6 + 1.2, t6 + 1.6), 44); cross(790 + tw('an advice', 54) / 2 + 40, 700, seg(t, t6 + 1.0, t6 + 1.3)); }
-  bilge(800, GY, .95, t, { m: talk(t, ['s03', 's04', 's05', 's06']), flip: -1, armL: t > t5 ? 2.0 : .3, brow: .2 });
-  boncuk(240, GY, .9, t, { armR: .3 });
+  if (k6 > 0) { card(790, 630, 400, 190, k6, .03); txt('an advice', 790, 630, 54, INKT, { a: k6 }); chipS('a / an YOK', 790, 755, CORAL, seg(t, t6 + 1.2, t6 + 1.6), 44); cross(790 + tw('an advice', 54) / 2 + 40, 570, seg(t, t6 + 1.0, t6 + 1.3)); }
+  bilge(800, GY, .85, t, { m: talk(t, ['s03', 's04', 's05', 's06']), flip: -1, armL: t > t5 ? 2.0 : .3, brow: .2 });
+  boncuk(240, GY, .8, t, { armR: .3 });
   vign();
 }
 function sPiece(t, s0) {
   room(t, 2); rug();
   const t7 = T0('s07'), t8 = T0('s08');
   narr('BİR PARÇA DEMEK İSTERSEN', 540, 290, seg(t, s0 + .1, s0 + .5), { col: GOLD, size: 46 });
-  slips(540, 700, seg(t, t7 + .3, t7 + .8), t > t8 - .3);
-  balloon([['She gave me ', INKT], ['a piece of advice', MINT, 'ok'], ['.', INKT]], 540, 1010, seg(t, t8 - .1, t8 + .3), 330, 1130, 42);
+  slips(540, 550, seg(t, t7 + .3, t7 + .8), t > t8 - .3);
+  balloon([['She gave me ', INKT], ['a piece of advice', MINT, 'ok'], ['.', INKT]], 540, 790, seg(t, t8 - .1, t8 + .3), 300, 880, 38);
   sparkles(t, 540, 760, 8, 430, seg(t, t8, t8 + .4) * .9);
   bilge(850, GY, .85, t, { m: talk(t, ['s07', 's08']), flip: -1, armL: 1.5 });
   boncuk(220, GY, .85, t, { armR: .4, brow: .2 });
@@ -171,11 +171,11 @@ function sVerb(t, s0) {
   room(t, 3); rug();
   const t9 = T0('s09'), t10 = T0('s10');
   narr('FİİL DE TEKİL', 540, 290, seg(t, s0 + .1, s0 + .5), { col: '#c7b6f2', size: 54 });
-  pop(540, 700, seg(t, t9 + .4, t9 + .9), () => { soft(rr(-290, -120, 580, 240, 40), '#fffdf6', 6); txt('information', 0, -30, 80, PLUM, { font: D }); chipS('TEK BÜTÜN', 0, 56, GOLD, 1, 38, INKT); });
+  pop(540, 640, seg(t, t9 + .4, t9 + .9), () => { soft(rr(-290, -120, 580, 240, 40), '#fffdf6', 6); txt('information', 0, -30, 80, PLUM, { font: D }); chipS('TEK BÜTÜN', 0, 56, GOLD, 1, 38, INKT); });
   chipS('is', 540, 900, MINT, seg(t, t10 + 1.6, t10 + 2.0), 56);
   chipS('are', 400, 1000, '#d9c9c0', seg(t, t10 + 1.6, t10 + 2.0), 44, '#fff');
   if (t > t10 + 2.0) cross(400 + 100, 1000, seg(t, t10 + 2.0, t10 + 2.3));
-  balloon([['The information ', INKT], ['is', MINT, 'ok'], [' very useful.', INKT]], 540, 520, seg(t, t10 - .2, t10 + .2), 840, 840, 40);
+  balloon([['The information ', INKT], ['is', MINT, 'ok'], [' very useful.', INKT]], 540, 410, seg(t, t10 - .2, t10 + .2), 840, 840, 40);
   boncuk(240, GY, .95, t, { m: talk(t, ['s10']), armR: 1.6 });
   bilge(850, GY, .85, t, { m: talk(t, ['s09']), flip: -1, armL: .3 });
   vign();
@@ -210,7 +210,7 @@ function sEnd(t, s0) {
     chipS('s YOK', 280, 420, CORAL, k1, 56); chipS('a / an YOK', 780, 420, CORAL, k2, 56); chipS('some / a piece of', 540, 570, MINT, k3, 54);
     boncuk(300, GY, .85, t, { m: talk(t, ['s14']), armR: 2.2 });
     bilge(800, GY, .82, t, { flip: -1, armL: .3 });
-    pop(540, 800, seg(t, T1('s14') + .2, T1('s14') + .6), () => { soft(rr(-370, -66, 740, 132, 40), SKYB, 7); txt('ingilizcecim.com', 0, 5, 72, '#fff', { font: D, ow: 9, oc: '#2b3a6b' }); });
+    pop(540, 730, seg(t, T1('s14') + .2, T1('s14') + .6), () => { soft(rr(-370, -66, 740, 132, 40), SKYB, 7); txt('ingilizcecim.com', 0, 5, 72, '#fff', { font: D, ow: 9, oc: '#2b3a6b' }); });
     vign();
   }
 }
