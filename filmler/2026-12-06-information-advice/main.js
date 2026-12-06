@@ -171,11 +171,11 @@ function sVerb(t, s0) {
   room(t, 3); rug();
   const t9 = T0('s09'), t10 = T0('s10');
   narr('FİİL DE TEKİL', 540, 290, seg(t, s0 + .1, s0 + .5), { col: '#c7b6f2', size: 54 });
-  pop(540, 640, seg(t, t9 + .4, t9 + .9), () => { soft(rr(-290, -120, 580, 240, 40), '#fffdf6', 6); txt('information', 0, -30, 80, PLUM, { font: D }); chipS('TEK BÜTÜN', 0, 56, GOLD, 1, 38, INKT); });
+  pop(640, 640, seg(t, t9 + .4, t9 + .9), () => { soft(rr(-290, -120, 580, 240, 40), '#fffdf6', 6); txt('information', 0, -30, 80, PLUM, { font: D }); chipS('TEK BÜTÜN', 0, 56, GOLD, 1, 38, INKT); });
   chipS('is', 540, 900, MINT, seg(t, t10 + 1.6, t10 + 2.0), 56);
   chipS('are', 400, 1000, '#d9c9c0', seg(t, t10 + 1.6, t10 + 2.0), 44, '#fff');
   if (t > t10 + 2.0) cross(400 + 100, 1000, seg(t, t10 + 2.0, t10 + 2.3));
-  balloon([['The information ', INKT], ['is', MINT, 'ok'], [' very useful.', INKT]], 540, 410, seg(t, t10 - .2, t10 + .2), 840, 840, 40);
+  balloon([['The information ', INKT], ['is', MINT, 'ok'], [' very useful.', INKT]], 400, 410, seg(t, t10 - .2, t10 + .2), 200, 790, 40);
   boncuk(240, GY, .95, t, { m: talk(t, ['s10']), armR: 1.6 });
   bilge(850, GY, .85, t, { m: talk(t, ['s09']), flip: -1, armL: .3 });
   vign();
