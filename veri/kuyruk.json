@@ -1485,5 +1485,28 @@
     "media_id": "18102670937434288",
     "permalink": "https://www.instagram.com/reel/DgnZA5JgDDQ/",
     "yayin_saati": "2026-12-06 20:29"
+  },
+  {
+    "id": "2026-12-07-gonderi",
+    "tarih": "2026-12-07",
+    "kademe": "ydt+yds",
+    "sinif": "YDT · YDS",
+    "bicim": "animasyon",
+    "uretim": "bulut (lemo-opuscar, storybook; ses Gemini Kore)",
+    "stil": "storybook",
+    "seri": "dilbilgisi",
+    "baslik": "Since mi, For mu?",
+    "aciklama": "\"I live here since five years\" cümlesinde sınavda çok sık düşülen bir tuzak var! For bir sürenin ne kadar sürdüğünü söyler: for five years, for two days, for three hours. Since ise başlangıç anını söyler: since Monday, since last summer, since 2015. İkisinde de fiil genellikle present perfect olur. Boşlukta 2015 gibi bir yıl ya da bir gün adı görürsen since, beş yıl gibi bir süre görürsen for yaz. Sen bu ikiliyi hiç karıştırdın mı?\n\ningilizcecim.com\n\n#ingilizce #ydt #yds #ingilizcecim #dilbilgisi #since #for #presentperfect #ingilizcegramer #sinavhazirlik",
+    "film": "filmler/2026-12-07-since-for",
+    "mp4": "https://raw.githubusercontent.com/mtnylmz29-a11y/ingilizcecim-medya/551adb907b10599f17a77d01aaf05ecb17ace662/gunler/2026-12-07/since_for.mp4",
+    "kareler": "https://github.com/mtnylmz29-a11y/ingilizcecim-medya/blob/551adb907b10599f17a77d01aaf05ecb17ace662/gunler/2026-12-07/since_for_kareler.jpg",
+    "kapak": "https://raw.githubusercontent.com/mtnylmz29-a11y/ingilizcecim-medya/551adb907b10599f17a77d01aaf05ecb17ace662/gunler/2026-12-07/since_for_kapak.jpg",
+    "sure_sn": 57.6,
+    "kaynaklar": [
+      "https://www.oxfordlearnersdictionaries.com/grammar/online-grammar/present-perfect-simple-with-for-and-since",
+      "https://learnenglish.britishcouncil.org/free-resources/grammar/english-grammar-reference/how-long"
+    ],
+    "onerilen_dilim": "20:30",
+    "durum": "denetimde"
   }
 ]
