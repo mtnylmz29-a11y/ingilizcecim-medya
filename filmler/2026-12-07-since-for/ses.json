@@ -1,0 +1,20 @@
+{
+ "satirlar": [
+  {"id": "s01", "dil": "tr", "metin": "Tarçın Tilki'nin cümlesinde küçük bir tuzak var."},
+  {"id": "s02", "dil": "en", "metin": "I live here since five years."},
+  {"id": "s03", "dil": "tr", "metin": "Bilge Baykuş nazikçe düzeltiyor."},
+  {"id": "s04", "dil": "en", "metin": "I have lived here for five years."},
+  {"id": "s05", "dil": "tr", "metin": "For süreyi söyler: beş yıl, iki gün, üç saat.", "okunus": "Fo süreyi söyler: beş yıl, iki gün, üç saat."},
+  {"id": "s06", "dil": "tr", "metin": "Since ise başlangıç anını söyler: pazartesi, geçen yaz, düğün.", "okunus": "Sins ise başlangıç anını söyler: pazartesi, geçen yaz, düğün."},
+  {"id": "s07", "dil": "en", "metin": "She has worked here for two years."},
+  {"id": "s08", "dil": "en", "metin": "I have been here since Monday."},
+  {"id": "s09", "dil": "tr", "metin": "İkisinde de fiil present perfect olur: have ya da has, artı üçüncü hâl.", "okunus": "İkisinde de fiil prezent pörfekt olur: hev ya da hez, artı üçüncü hâl."},
+  {"id": "s10", "dil": "tr", "metin": "Sınav ipucu: boşlukta 2015 gibi bir yıl varsa since gelir.", "okunus": "Sınav ipucu: boşlukta iki bin on beş gibi bir yıl varsa sins gelir."},
+  {"id": "s11", "dil": "en", "metin": "I have known him since 2015.", "okunus": "I have known him since twenty fifteen."},
+  {"id": "s12", "dil": "tr", "metin": "Bir hafta sonra Tarçın doğru cümleyi kuruyor."},
+  {"id": "s13", "dil": "en", "metin": "I have lived here since last summer."},
+  {"id": "s14", "dil": "tr", "metin": "Özetle: süre için for, başlangıç noktası için since.", "okunus": "Özetle: süre için fo, başlangıç noktası için sins."}
+ ],
+ "bas": 0.6, "ara": 0.3, "son": 1.6,
+ "araliklar": {"s05": 0.5, "s10": 0.5}
+}
