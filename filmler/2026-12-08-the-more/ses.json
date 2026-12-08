@@ -2,7 +2,7 @@
  "satirlar": [
   {"id": "s01", "dil": "tr", "metin": "Defne'nin cümlesinde küçücük bir kelime eksik."},
   {"id": "s02", "dil": "en", "metin": "The more you practise, you get better."},
-  {"id": "s03", "dil": "tr", "metin": "Fındık Tilki kırmızı ipin ucunu uzatıyor."},
+  {"id": "s03", "dil": "tr", "metin": "Sevimli tilki, kırmızı ipin ucunu Defne'ye uzatıyor."},
   {"id": "s04", "dil": "en", "metin": "The more you practise, the better you get."},
   {"id": "s05", "dil": "tr", "metin": "Bu kalıp, iki şeyin birlikte değiştiğini anlatır."},
   {"id": "s06", "dil": "tr", "metin": "Önce the, sonra karşılaştırma sözcüğü, sonra özne ve fiil.", "okunus": "Önce dı, sonra karşılaştırma sözcüğü, sonra özne ve fiil."},
