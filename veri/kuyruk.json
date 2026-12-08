@@ -1515,5 +1515,28 @@
       "notlar": "10 kare + kapak incelendi: storybook (son 8 videoda yok), ayı Tarçın + baykuş, 9 sahne; altyazı/balonlar okunaklı, yazım doğru. Bilgi (for=süre, since=başlangıç; present perfect) Oxford Learner's, British Council, EF ile doğrulandı. Tek konu (since/for ayrımı). 57,6 sn, 1080×1920, 12,8 MB, ses_kontrol temiz. Kapak dolu, başlık 1080×1350 alanında.",
       "zaman": "2026-12-07 12:30 (TSİ)"
     }
+  },
+  {
+    "id": "2026-12-08-gonderi",
+    "tarih": "2026-12-08",
+    "kademe": "ydt+yds",
+    "sinif": "YDT · YDS",
+    "bicim": "animasyon",
+    "uretim": "bulut (lemo-opuscar, ip-hikaye-3b; ses Gemini Kore)",
+    "stil": "ip-hikaye-3b",
+    "seri": "dilbilgisi",
+    "baslik": "The more…, the more…",
+    "aciklama": "\"The more you practise, you get better\" cümlesinde küçük ama önemli bir kelime eksik! Doğrusu: The more you practise, the better you get. Bu kalıp iki şeyin birlikte değiştiğini anlatır: ne kadar çok pratik yaparsan o kadar iyi olursun. İki yarı da the + karşılaştırma sözcüğü ile başlar: The harder you work, the faster you learn. Kısa sıfatlarda more yerine -er gelir: the more easy değil, the easier. Sen de bu kalıpla bir cümle yorumlara yaz!\n\ningilizcecim.com\n\n#ingilizce #ydt #yds #ingilizcecim #dilbilgisi #themorethemore #comparatives #ingilizcegramer #sinavhazirlik",
+    "film": "filmler/2026-12-08-the-more",
+    "mp4": "https://raw.githubusercontent.com/mtnylmz29-a11y/ingilizcecim-medya/ed005f5c86f6bf7d4929b1fc133fda261b67a53e/gunler/2026-12-08/the_more.mp4",
+    "kareler": "https://github.com/mtnylmz29-a11y/ingilizcecim-medya/blob/ed005f5c86f6bf7d4929b1fc133fda261b67a53e/gunler/2026-12-08/the_more_kareler.jpg",
+    "kapak": "https://raw.githubusercontent.com/mtnylmz29-a11y/ingilizcecim-medya/ed005f5c86f6bf7d4929b1fc133fda261b67a53e/gunler/2026-12-08/the_more_kapak.jpg",
+    "sure_sn": 57.2,
+    "kaynaklar": [
+      "https://learnenglish.britishcouncil.org/free-resources/grammar/english-grammar-reference/comparative-superlative-adjectives",
+      "https://www.merriam-webster.com/dictionary/the"
+    ],
+    "onerilen_dilim": "20:30",
+    "durum": "denetimde"
   }
 ]
