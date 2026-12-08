@@ -80,6 +80,12 @@ DecWI-OCc9l, DemYX-VNqAZ, DehIrWVIsvX, DdpEe5rT-4L, Df4q6pbB31W, DeXQU0HN73D, Df
 |---|---|---|---|---|
 | 2026-12-03 | 2026-12-03-gonderi (Used To mı, Be Used To mu?) | `yeni-kece` | Keçe/kumaş aplike: kumaş dokulu sıcak pastel şekiller, kenarlarda krem dikiş izi, yumuşak gölge; keçe bebek karakterler (Selin, fırıncı dede), kumaş perde geçişi, dikişli altyazı kutusu | (bekliyor) |
 
+## Fon müziği (Metin, 8 Aralık 2026: "arka plandaki aptal müziği değiştir, ara sıra değişsin")
+Eski tek tip `yumusak` sinüs fonu artık varsayılan DEĞİL. `sistem/lemo/mix.py` şu fonları üretir: `marimba` (neşeli, tıkırtılı), `lofi` (sakin elektrik piyano + hafif davul), `pizzicato` (oyunbaz, kısa tel), `piyano` (sakin, düşündüren), `ukulele` (sıcak, güneşli), `yumusak` (eski pad; nadiren), `yok`.
+- Her filmin `miks.json` dosyasına `"fon": "<tür>"` yaz; **son 3 videoda kullanılmış fonu seçme** (kuyruktaki filmlerin miks.json'una bak). Konuya uydur: komik/oyunbaz → pizzicato/marimba/ukulele; tarih/hikâye → piyano/lofi.
+- `"akorlar"` yazma (her türün kendi akorları var). `fon_db` −25 civarı; konuşma her zaman net duyulmalı.
+- `miks.json` yoksa ya da `"fon": "auto"` ise mix.py film adına göre kendisi döndürür.
+
 ## Liste dışı (kullanılmaz)
 
 | Stil | Neden |
