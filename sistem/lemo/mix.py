@@ -71,6 +71,28 @@ def zil(f, sure, k=6.0):
     return (np.sin(2*np.pi*f*tt) + 0.35*np.sin(2*np.pi*4*f*tt)*np.exp(-tt*20) + 0.15*np.sin(2*np.pi*10*f*tt)*np.exp(-tt*40)) * np.exp(-tt*k)
 
 
+def piyano_ses(f, sure, hiz=0.8):
+    """Piyano tınısı: hafif uyumsuz kısmi sesler (inharmonisite), çekiç vuruşu, iki aşamalı sönüm, çift tel detune."""
+    tt = np.arange(int(sure * SR)) / SR
+    B = 0.0004 * (f / 261.6) ** 0.5
+    x = np.zeros_like(tt)
+    for n in range(1, 11):
+        fn_ = f * n * np.sqrt(1 + B * n * n)
+        if fn_ > SR / 2.2: break
+        a = (1 / n ** 1.3) * (0.6 + 0.4 * hiz) ** (n / 3)
+        k1 = 1.2 + 0.9 * n + f / 400
+        k2 = 0.25 + 0.08 * n
+        env = 0.65 * np.exp(-tt * k1) + 0.35 * np.exp(-tt * k2)
+        for d in (-0.0009, 0.0009):
+            x += a * env * np.sin(2 * np.pi * fn_ * (1 + d) * tt + n)
+    n_ = int(0.012 * SR)
+    x[:n_] += rng.standard_normal(n_) * np.exp(-np.arange(n_) / n_ * 5) * 0.08 * hiz
+    x *= np.minimum(1, tt / 0.002)
+    son = int(0.08 * SR)
+    x[-son:] *= np.linspace(1, 0, son)
+    return x * hiz
+
+
 if tur != "yok":
     AK = M.get("akorlar") or {
         "marimba": [[60, 64, 67], [57, 60, 64], [53, 57, 60], [55, 59, 62]],
@@ -108,8 +130,9 @@ if tur != "yok":
                 koy(fon, ksv(hz(ak[0] - 5), 0.6, 0.5, 0.99) * 0.6, int((t0 + 2 * vur) * SR))
             elif tur == "piyano":
                 for k, d in enumerate([0, 1, 2, 1, 2, 1]):
-                    koy(fon, ksv(hz(ak[d] + 12), 2.2, 0.55, 0.9985) * 0.7, int((t0 + k * olcu / 6) * SR))
-                koy(fon, ksv(hz(ak[0] - 12), 3.0, 0.55, 0.999) * 0.8, int(t0 * SR))
+                    koy(fon, piyano_ses(hz(ak[d] + 12), 2.6, 0.55 + 0.1 * (k == 0)), int((t0 + k * olcu / 6) * SR))
+                koy(fon, piyano_ses(hz(ak[0] - 12), 3.4, 0.75), int(t0 * SR))
+                koy(fon, piyano_ses(hz(ak[0]), 3.0, 0.45), int(t0 * SR))
             elif tur == "ukulele":
                 for k, (vur_t, guc) in enumerate([(0, 1), (1.5, .6), (2, .8), (3, .6), (3.5, .7)]):
                     for j, m in enumerate(ak):
