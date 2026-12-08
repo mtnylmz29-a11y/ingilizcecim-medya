@@ -10,6 +10,7 @@ Denetmen'in son 3 haftada en çok DÜZELT verdiği hatalar. Videoyu kuyruğa yaz
 5. **Ses:** ses_kontrol.py temiz; satır sonu paraziti yok; Türkçe okunuş (ör. "when de") doğru; Whisper'ın bozuk duyduğu satırı dinleyerek kontrol et.
 6. **Kapak:** var, dolu bir sahne, başlık okunaklı ve ortadaki 1080×1350 alanda.
 7. **Stil:** son 8 videoda kullanılmamış izinli stil; karakter + hikâye + en az 5 sahne.
+9. **Hedef kitle 15+:** baykuş/sevimli hayvan maskot, bebeksi karakter ya da masal tonu yok; anlatım lise/yetişkin akranla konuşur gibi (STILLER.md 9 Aralık).
 8. **Teknik:** 35–60 sn, 1080×1920, <50 MB.
 
 ## Düzeltme yaparken (Düzeltme görevi)
