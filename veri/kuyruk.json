@@ -1514,7 +1514,8 @@
       "sonuc": "GECTI",
       "notlar": "10 kare + kapak incelendi: storybook (son 8 videoda yok), ayı Tarçın + baykuş, 9 sahne; altyazı/balonlar okunaklı, yazım doğru. Bilgi (for=süre, since=başlangıç; present perfect) Oxford Learner's, British Council, EF ile doğrulandı. Tek konu (since/for ayrımı). 57,6 sn, 1080×1920, 12,8 MB, ses_kontrol temiz. Kapak dolu, başlık 1080×1350 alanında.",
       "zaman": "2026-12-07 12:30 (TSİ)"
-    }
+    },
+    "yedek_sira": 5
   },
   {
     "id": "2026-12-08-gonderi",
@@ -1537,13 +1538,16 @@
       "https://www.merriam-webster.com/dictionary/the"
     ],
     "onerilen_dilim": "20:30",
-    "durum": "onaylandi",
+    "durum": "yayinlandi",
     "onay": "otomatik (Denetmen, 2026-12-08T15:10+03:00)",
     "denetim": {
       "denetci": "Denetmen",
       "sonuc": "GECTI",
       "notlar": "Tek konu (the + comparative, the + comparative); dilbilgisi ve örnekler doğru (VOA Learning English, englishgrammar.org). ses_kontrol temiz (14 satır), Gemini Kore. 57,2 sn, 1080×1920, 26,3 MB. ip-hikaye-3b son 8 videoda yok; Defne + tilki, saray/parşömen sahneleri, 6+ sahne. Kapak dolu, başlık okunaklı ve 1080×1350 alanda. Altyazı ve yazılar okunaklı, yüz kapanması yok.",
       "zaman": "2026-12-08T15:10+03:00"
-    }
+    },
+    "media_id": "17958183669313971",
+    "permalink": "https://www.instagram.com/reel/DgsisQ3o-Zw/",
+    "yayin_saati": "2026-12-08T20:29:35+03:00"
   }
 ]
