@@ -1,6 +1,9 @@
 # ingilizcecim — İzinli stil listesi (Metin, 24 Kasım 2026)
 
 
+## 9 Aralık 2026 videosu — STİL SABİT (Metin isteği)
+9 Aralık'ın günlük videosu **`ip-hikaye-3b`** stiliyle üretilir (referans Dgp7G40MgwI). Bu, "son 8 videoda tekrar yok" kuralının bu güne özel istisnasıdır; Denetmen stil tekrarı için DUZELT vermez. Yukarıdaki 15+ kuralı geçerli: tilki/maskot yok, karakterler genç/yetişkin.
+
 ## GÜNCELLEME 9 Aralık 2026 — HEDEF KİTLE 15 YAŞ ÜSTÜ (Metin; tüm stillerden ÖNCE gelir)
 İzleyici lise (9–12. sınıf), YDT/YDS adayı ve yetişkin. Videolar **çocuğa anlatır gibi OLMAYACAK**.
 - **Yasak:** bilge baykuş, sevimli hayvan maskotlar (tilki, kedi, ayıcık vb.) anlatıcı/öğretmen olarak; bebeksi, iri gözlü "tatlı" çocuk karakterler; masal anlatıcısı tonu ("bir varmış bir yokmuş", "haydi bakalım", "aferin"); çocuk kitabı sesi.
