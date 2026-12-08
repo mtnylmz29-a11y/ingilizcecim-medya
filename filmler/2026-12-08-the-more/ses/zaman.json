@@ -1,0 +1,656 @@
+{
+ "dur": 56.016,
+ "satirlar": [
+  {
+   "id": "s01",
+   "dil": "tr",
+   "metin": "Defne'nin cümlesinde küçücük bir kelime eksik.",
+   "t0": 0.5,
+   "t1": 3.991,
+   "kelimeler": [
+    {
+     "w": "Defnenin",
+     "t0": 0.5,
+     "t1": 1.72
+    },
+    {
+     "w": "cümlesinde",
+     "t0": 1.72,
+     "t1": 2.8
+    },
+    {
+     "w": "küçücük",
+     "t0": 2.8,
+     "t1": 3.92
+    },
+    {
+     "w": "bir",
+     "t0": 3.92,
+     "t1": 4.06
+    },
+    {
+     "w": "kelime",
+     "t0": 4.06,
+     "t1": 4.7
+    },
+    {
+     "w": "eksik.",
+     "t0": 4.7,
+     "t1": 5.32
+    }
+   ],
+   "duyulan": "Defnenin cümlesinde küçücük bir kelime eksik."
+  },
+  {
+   "id": "s02",
+   "dil": "en",
+   "metin": "The more you practise, you get better.",
+   "t0": 4.271,
+   "t1": 6.842,
+   "kelimeler": [
+    {
+     "w": "The",
+     "t0": 4.271,
+     "t1": 4.751
+    },
+    {
+     "w": "more",
+     "t0": 4.751,
+     "t1": 5.111
+    },
+    {
+     "w": "you",
+     "t0": 5.111,
+     "t1": 5.351
+    },
+    {
+     "w": "practice,",
+     "t0": 5.351,
+     "t1": 5.971
+    },
+    {
+     "w": "you",
+     "t0": 6.491,
+     "t1": 6.911
+    },
+    {
+     "w": "get",
+     "t0": 6.911,
+     "t1": 7.151
+    },
+    {
+     "w": "better.",
+     "t0": 7.151,
+     "t1": 7.451
+    }
+   ],
+   "duyulan": "The more you practice, you get better."
+  },
+  {
+   "id": "s03",
+   "dil": "tr",
+   "metin": "Fındık Tilki kırmızı ipin ucunu uzatıyor.",
+   "t0": 7.122,
+   "t1": 10.693,
+   "kelimeler": [
+    {
+     "w": "Fındık",
+     "t0": 7.122,
+     "t1": 8.302
+    },
+    {
+     "w": "değil",
+     "t0": 8.302,
+     "t1": 8.622
+    },
+    {
+     "w": "ki,",
+     "t0": 8.622,
+     "t1": 9.002
+    },
+    {
+     "w": "kırmızı",
+     "t0": 9.402,
+     "t1": 10.222
+    },
+    {
+     "w": "ipin",
+     "t0": 10.222,
+     "t1": 10.622
+    },
+    {
+     "w": "ucunu",
+     "t0": 10.622,
+     "t1": 11.082
+    },
+    {
+     "w": "uzatıyor.",
+     "t0": 11.082,
+     "t1": 11.822
+    }
+   ],
+   "duyulan": "Fındık değil ki, kırmızı ipin ucunu uzatıyor."
+  },
+  {
+   "id": "s04",
+   "dil": "en",
+   "metin": "The more you practise, the better you get.",
+   "t0": 10.973,
+   "t1": 14.024,
+   "kelimeler": [
+    {
+     "w": "The",
+     "t0": 10.973,
+     "t1": 11.573
+    },
+    {
+     "w": "more",
+     "t0": 11.573,
+     "t1": 11.973
+    },
+    {
+     "w": "you",
+     "t0": 11.973,
+     "t1": 12.193
+    },
+    {
+     "w": "practice,",
+     "t0": 12.193,
+     "t1": 12.793
+    },
+    {
+     "w": "the",
+     "t0": 13.393,
+     "t1": 13.733
+    },
+    {
+     "w": "better",
+     "t0": 13.733,
+     "t1": 14.193
+    },
+    {
+     "w": "you",
+     "t0": 14.193,
+     "t1": 14.573
+    },
+    {
+     "w": "get.",
+     "t0": 14.573,
+     "t1": 14.893
+    }
+   ],
+   "duyulan": "The more you practice, the better you get."
+  },
+  {
+   "id": "s05",
+   "dil": "tr",
+   "metin": "Bu kalıp, iki şeyin birlikte değiştiğini anlatır.",
+   "t0": 14.474,
+   "t1": 18.045,
+   "kelimeler": [
+    {
+     "w": "Bu",
+     "t0": 14.474,
+     "t1": 15.134
+    },
+    {
+     "w": "kalıp",
+     "t0": 15.134,
+     "t1": 15.854
+    },
+    {
+     "w": "iki",
+     "t0": 15.854,
+     "t1": 16.394
+    },
+    {
+     "w": "şeyin",
+     "t0": 16.394,
+     "t1": 17.094
+    },
+    {
+     "w": "birlikte",
+     "t0": 17.094,
+     "t1": 17.594
+    },
+    {
+     "w": "değiştiğini",
+     "t0": 17.594,
+     "t1": 18.754
+    },
+    {
+     "w": "anlatır.",
+     "t0": 18.754,
+     "t1": 19.494
+    }
+   ],
+   "duyulan": "Bu kalıp iki şeyin birlikte değiştiğini anlatır."
+  },
+  {
+   "id": "s06",
+   "dil": "tr",
+   "metin": "Önce the, sonra karşılaştırma sözcüğü, sonra özne ve fiil.",
+   "t0": 18.325,
+   "t1": 24.256,
+   "kelimeler": [
+    {
+     "w": "Öncede,",
+     "t0": 18.325,
+     "t1": 19.965
+    },
+    {
+     "w": "sonra",
+     "t0": 20.505,
+     "t1": 21.165
+    },
+    {
+     "w": "karşılaştırma",
+     "t0": 21.165,
+     "t1": 22.765
+    },
+    {
+     "w": "sözcüğü,",
+     "t0": 22.765,
+     "t1": 23.985
+    },
+    {
+     "w": "sonra",
+     "t0": 23.985,
+     "t1": 24.665
+    },
+    {
+     "w": "özne",
+     "t0": 24.665,
+     "t1": 25.645
+    },
+    {
+     "w": "ve",
+     "t0": 25.645,
+     "t1": 26.145
+    },
+    {
+     "w": "fil.",
+     "t0": 26.145,
+     "t1": 26.545
+    }
+   ],
+   "duyulan": "Öncede, sonra karşılaştırma sözcüğü, sonra özne ve fil."
+  },
+  {
+   "id": "s07",
+   "dil": "tr",
+   "metin": "İkinci yarı da aynı düzenle kurulur.",
+   "t0": 24.536,
+   "t1": 27.307,
+   "kelimeler": [
+    {
+     "w": "İkinci",
+     "t0": 24.536,
+     "t1": 25.596
+    },
+    {
+     "w": "yarıda",
+     "t0": 25.596,
+     "t1": 26.236
+    },
+    {
+     "w": "aynı",
+     "t0": 26.236,
+     "t1": 26.716
+    },
+    {
+     "w": "düzenle",
+     "t0": 26.716,
+     "t1": 27.536
+    },
+    {
+     "w": "kurulur.",
+     "t0": 27.536,
+     "t1": 28.216
+    }
+   ],
+   "duyulan": "İkinci yarıda aynı düzenle kurulur."
+  },
+  {
+   "id": "s08",
+   "dil": "en",
+   "metin": "The harder you work, the faster you learn.",
+   "t0": 27.587,
+   "t1": 30.718,
+   "kelimeler": [
+    {
+     "w": "The",
+     "t0": 27.587,
+     "t1": 28.227
+    },
+    {
+     "w": "harder",
+     "t0": 28.227,
+     "t1": 28.707
+    },
+    {
+     "w": "you",
+     "t0": 28.707,
+     "t1": 29.087
+    },
+    {
+     "w": "work,",
+     "t0": 29.087,
+     "t1": 29.487
+    },
+    {
+     "w": "the",
+     "t0": 29.787,
+     "t1": 30.367
+    },
+    {
+     "w": "faster",
+     "t0": 30.367,
+     "t1": 30.987
+    },
+    {
+     "w": "you",
+     "t0": 30.987,
+     "t1": 31.347
+    },
+    {
+     "w": "learn.",
+     "t0": 31.347,
+     "t1": 31.707
+    }
+   ],
+   "duyulan": "The harder you work, the faster you learn."
+  },
+  {
+   "id": "s09",
+   "dil": "tr",
+   "metin": "Kısa sıfatlarda more yerine er eki gelir.",
+   "t0": 30.998,
+   "t1": 34.849,
+   "kelimeler": [
+    {
+     "w": "Kısa",
+     "t0": 30.998,
+     "t1": 31.758
+    },
+    {
+     "w": "sıfatlarda",
+     "t0": 31.758,
+     "t1": 32.918
+    },
+    {
+     "w": "mor",
+     "t0": 32.918,
+     "t1": 33.678
+    },
+    {
+     "w": "yerine",
+     "t0": 33.678,
+     "t1": 34.498
+    },
+    {
+     "w": "öreki",
+     "t0": 34.498,
+     "t1": 35.758
+    },
+    {
+     "w": "gelir.",
+     "t0": 35.758,
+     "t1": 36.238
+    }
+   ],
+   "duyulan": "Kısa sıfatlarda mor yerine öreki gelir."
+  },
+  {
+   "id": "s10",
+   "dil": "en",
+   "metin": "The earlier we start, the easier it is.",
+   "t0": 35.129,
+   "t1": 38.54,
+   "kelimeler": [
+    {
+     "w": "The",
+     "t0": 35.129,
+     "t1": 35.749
+    },
+    {
+     "w": "earlier",
+     "t0": 35.749,
+     "t1": 36.349
+    },
+    {
+     "w": "we",
+     "t0": 36.349,
+     "t1": 36.869
+    },
+    {
+     "w": "start,",
+     "t0": 36.869,
+     "t1": 37.409
+    },
+    {
+     "w": "the",
+     "t0": 37.929,
+     "t1": 38.109
+    },
+    {
+     "w": "easier",
+     "t0": 38.109,
+     "t1": 38.789
+    },
+    {
+     "w": "it",
+     "t0": 38.789,
+     "t1": 39.249
+    },
+    {
+     "w": "is.",
+     "t0": 39.249,
+     "t1": 39.489
+    }
+   ],
+   "duyulan": "The earlier we start, the easier it is."
+  },
+  {
+   "id": "s11",
+   "dil": "tr",
+   "metin": "Sınav ipucu: cümle the more ile başlıyorsa, ikinci yarıda da the ara.",
+   "t0": 38.99,
+   "t1": 44.941,
+   "kelimeler": [
+    {
+     "w": "Sınavip",
+     "t0": 38.99,
+     "t1": 39.79
+    },
+    {
+     "w": "Ucu",
+     "t0": 39.79,
+     "t1": 40.25
+    },
+    {
+     "w": "Cümle",
+     "t0": 40.99,
+     "t1": 41.59
+    },
+    {
+     "w": "The",
+     "t0": 41.59,
+     "t1": 42.05
+    },
+    {
+     "w": "More",
+     "t0": 42.05,
+     "t1": 42.47
+    },
+    {
+     "w": "ile",
+     "t0": 42.47,
+     "t1": 42.77
+    },
+    {
+     "w": "başlıyorsa",
+     "t0": 42.77,
+     "t1": 43.89
+    },
+    {
+     "w": "İkinci",
+     "t0": 43.89,
+     "t1": 45.09
+    },
+    {
+     "w": "yarıdada",
+     "t0": 45.09,
+     "t1": 45.99
+    },
+    {
+     "w": "The",
+     "t0": 45.99,
+     "t1": 46.57
+    },
+    {
+     "w": "Ara",
+     "t0": 46.57,
+     "t1": 47.01
+    }
+   ],
+   "duyulan": "Sınavip Ucu Cümle The More ile başlıyorsa İkinci yarıdada The Ara"
+  },
+  {
+   "id": "s12",
+   "dil": "tr",
+   "metin": "Bir hafta sonra Defne ipi kendisi sarıyor.",
+   "t0": 45.221,
+   "t1": 48.103,
+   "kelimeler": [
+    {
+     "w": "1",
+     "t0": 45.221,
+     "t1": 45.501
+    },
+    {
+     "w": "hafta",
+     "t0": 45.501,
+     "t1": 45.981
+    },
+    {
+     "w": "sonra",
+     "t0": 45.981,
+     "t1": 46.221
+    },
+    {
+     "w": "defne",
+     "t0": 46.221,
+     "t1": 46.961
+    },
+    {
+     "w": "ipi",
+     "t0": 46.961,
+     "t1": 47.501
+    },
+    {
+     "w": "kendisi",
+     "t0": 47.501,
+     "t1": 48.081
+    },
+    {
+     "w": "sarıyor",
+     "t0": 48.081,
+     "t1": 48.681
+    }
+   ],
+   "duyulan": "1 hafta sonra defne ipi kendisi sarıyor"
+  },
+  {
+   "id": "s13",
+   "dil": "en",
+   "metin": "The more I read, the more I understand.",
+   "t0": 48.383,
+   "t1": 51.155,
+   "kelimeler": [
+    {
+     "w": "The",
+     "t0": 48.383,
+     "t1": 48.503
+    },
+    {
+     "w": "more",
+     "t0": 48.503,
+     "t1": 48.843
+    },
+    {
+     "w": "I",
+     "t0": 48.843,
+     "t1": 49.143
+    },
+    {
+     "w": "read,",
+     "t0": 49.143,
+     "t1": 49.623
+    },
+    {
+     "w": "the",
+     "t0": 50.223,
+     "t1": 50.283
+    },
+    {
+     "w": "more",
+     "t0": 50.283,
+     "t1": 50.623
+    },
+    {
+     "w": "I",
+     "t0": 50.623,
+     "t1": 50.843
+    },
+    {
+     "w": "understand.",
+     "t0": 50.843,
+     "t1": 51.463
+    }
+   ],
+   "duyulan": "The more I read, the more I understand."
+  },
+  {
+   "id": "s14",
+   "dil": "tr",
+   "metin": "Özetle: iki yarı da the ile başlar.",
+   "t0": 51.435,
+   "t1": 54.416,
+   "kelimeler": [
+    {
+     "w": "Özetle",
+     "t0": 51.435,
+     "t1": 52.195
+    },
+    {
+     "w": "iki",
+     "t0": 52.195,
+     "t1": 52.595
+    },
+    {
+     "w": "yarıda",
+     "t0": 52.595,
+     "t1": 53.395
+    },
+    {
+     "w": "Dığ",
+     "t0": 53.395,
+     "t1": 53.935
+    },
+    {
+     "w": "ile",
+     "t0": 53.935,
+     "t1": 54.215
+    },
+    {
+     "w": "başlar",
+     "t0": 54.215,
+     "t1": 54.955
+    }
+   ],
+   "duyulan": "Özetle iki yarıda Dığ ile başlar"
+  }
+ ],
+ "uyarilar": []
+}
