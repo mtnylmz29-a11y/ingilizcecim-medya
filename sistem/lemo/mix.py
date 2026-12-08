@@ -1,6 +1,6 @@
 """Standart miks: zaman.json'daki yerlerine sesler + isteğe bağlı yumuşak fon + sayfanın EV olaylarından küçük efektler.
 Kullanım: python sistem/lemo/mix.py <film> <cikti.wav>
-<film>/miks.json (isteğe bağlı): {"fon": "yumusak"|"yok", "fon_db": -26, "akorlar": [[57,60,64],[53,57,60],...], "efekt_db": -14}
+<film>/miks.json (isteğe bağlı): {"fon": "marimba"|"lofi"|"pizzicato"|"piyano"|"ukulele"|"yumusak"|"yok"|"auto", "fon_db": -26, "akorlar": [[57,60,64],[53,57,60],...], "efekt_db": -14}
 <film>/events.json (events.mjs yazar, isteğe bağlı): {"dur", "ev": [{"t", "type": "pop|whoosh|ding|thump|click"}]}
 Filmin kendi <film>/mix.py dosyası varsa teslim.sh onu kullanır; bu dosya varsayılandır."""
 import json, os, sys, wave
@@ -30,24 +30,113 @@ for l in Z["satirlar"]:
     x = oku(f"{FILM}/ses/{l['id']}.wav"); a = int(l["t0"] * SR)
     ses[a:a + len(x)] += x[:N - a]
 
-# fon: yumuşak pad (sinüs + ikinci harmonik, yavaş akor geçişleri)
-if M.get("fon", "yumusak") != "yok":
-    ak = M.get("akorlar", [[57, 60, 64], [53, 57, 60], [55, 59, 62], [52, 55, 60]])
-    blok = 4.0; t = np.arange(N) / SR
-    for i in range(int(dur / blok) + 2):
-        a, b = int(i * blok * SR), int(min(N, (i + 1) * blok * SR + SR))
-        if a >= N: break
-        tt = t[a:b] - i * blok
-        env = np.minimum(1, tt / 1.2) * np.minimum(1, np.maximum(0, (blok + 1 - tt) / 1.2))
-        for m in ak[i % len(ak)]:
-            f = 440 * 2 ** ((m - 69) / 12)
-            fon[a:b] += env * (np.sin(2 * np.pi * f * tt) + 0.25 * np.sin(4 * np.pi * f * tt)) / 3
+# fon müziği (Metin, 8 Aralık: "aptal müziği değiştir, ara sıra değişsin")
+# türler: yumusak | marimba | lofi | pizzicato | piyano | ukulele | yok   (fon yoksa ya da "auto" ise: film adına göre dönüşümlü)
+FONLAR = ["marimba", "lofi", "pizzicato", "piyano", "ukulele", "yumusak"]
+tur = M.get("fon", "auto")
+if tur in ("auto", None):
+    tur = FONLAR[sum(map(ord, os.path.basename(FILM))) % len(FONLAR)]
+t = np.arange(N) / SR
+hz = lambda m: 440 * 2 ** ((m - 69) / 12)
+rng = np.random.default_rng(7)
+
+
+def koy(dst, x, a):
+    if 0 <= a < len(dst):
+        dst[a:a + len(x)] += x[:len(dst) - a]
+
+
+def ks(f, sure, parlak=0.5, cozunum=0.996):
+    """Karplus-Strong tel sesi (gitar/pizzicato/piyano benzeri)."""
+    n = int(sure * SR); p = max(2, int(SR / f))
+    buf = rng.uniform(-1, 1, p); out = np.empty(n)
+    for i in range(n):
+        out[i] = buf[i % p]
+        buf[i % p] = cozunum * (parlak * buf[i % p] + (1 - parlak) * buf[(i + 1) % p])
+    return out
+
+
+def ksv(f, sure, parlak=0.5, cozunum=0.996):
+    """Hızlı (vektörel) Karplus-Strong: periyot periyot işler."""
+    n = int(sure * SR); p = max(2, int(round(SR / f)))
+    buf = rng.uniform(-1, 1, p); out = []
+    for _ in range(n // p + 1):
+        out.append(buf.copy())
+        buf = cozunum * (parlak * buf + (1 - parlak) * np.roll(buf, -1))
+    return np.concatenate(out)[:n]
+
+
+def zil(f, sure, k=6.0):
+    tt = np.arange(int(sure * SR)) / SR
+    return (np.sin(2*np.pi*f*tt) + 0.35*np.sin(2*np.pi*4*f*tt)*np.exp(-tt*20) + 0.15*np.sin(2*np.pi*10*f*tt)*np.exp(-tt*40)) * np.exp(-tt*k)
+
+
+if tur != "yok":
+    AK = M.get("akorlar") or {
+        "marimba": [[60, 64, 67], [57, 60, 64], [53, 57, 60], [55, 59, 62]],
+        "lofi": [[57, 60, 64, 67], [53, 57, 60, 64], [60, 64, 67, 71], [55, 59, 62, 65]],
+        "pizzicato": [[60, 64, 67], [65, 69, 72], [67, 71, 74], [60, 64, 67]],
+        "piyano": [[57, 60, 64], [53, 57, 60], [48, 52, 55], [55, 59, 62]],
+        "ukulele": [[60, 64, 67, 72], [55, 59, 62, 67], [57, 60, 64, 69], [53, 57, 60, 65]],
+    }.get(tur, [[57, 60, 64], [53, 57, 60], [55, 59, 62], [52, 55, 60]])
+    if tur == "yumusak":
+        blok = 4.0
+        for i in range(int(dur / blok) + 2):
+            a, b = int(i * blok * SR), int(min(N, (i + 1) * blok * SR + SR))
+            if a >= N: break
+            tt = t[a:b] - i * blok
+            env = np.minimum(1, tt / 1.2) * np.minimum(1, np.maximum(0, (blok + 1 - tt) / 1.2))
+            for m in AK[i % len(AK)]:
+                fon[a:b] += env * (np.sin(2*np.pi*hz(m)*tt) + 0.25*np.sin(4*np.pi*hz(m)*tt)) / 3
+    else:
+        bpm = {"marimba": 104, "lofi": 78, "pizzicato": 116, "piyano": 72, "ukulele": 96}[tur]
+        vur = 60 / bpm; olcu = 4 * vur; nolcu = int(dur / olcu) + 2
+        for o in range(nolcu):
+            ak = AK[o % len(AK)]; t0 = o * olcu
+            if tur == "marimba":
+                desen = [0, 1, 2, 1, 0, 2, 1, 2]
+                for k, d in enumerate(desen):
+                    m = ak[d] + (12 if k in (2, 6) else 0)
+                    koy(fon, zil(hz(m), 0.9, 7) * (0.9 if k % 2 == 0 else 0.6), int((t0 + k * vur / 2) * SR))
+                koy(fon, zil(hz(ak[0] - 12), 1.6, 3) * 0.7, int(t0 * SR))
+            elif tur == "pizzicato":
+                desen = [0, 2, 1, 2, 0, 1, 2, 1]
+                for k, d in enumerate(desen):
+                    if k in (3, 7) and o % 2: continue
+                    koy(fon, ksv(hz(ak[d] + 12), 0.35, 0.5, 0.985) * 0.8, int((t0 + k * vur / 2) * SR))
+                koy(fon, ksv(hz(ak[0] - 12), 0.8, 0.5, 0.99) * 0.9, int(t0 * SR))
+                koy(fon, ksv(hz(ak[0] - 5), 0.6, 0.5, 0.99) * 0.6, int((t0 + 2 * vur) * SR))
+            elif tur == "piyano":
+                for k, d in enumerate([0, 1, 2, 1, 2, 1]):
+                    koy(fon, ksv(hz(ak[d] + 12), 2.2, 0.55, 0.9985) * 0.7, int((t0 + k * olcu / 6) * SR))
+                koy(fon, ksv(hz(ak[0] - 12), 3.0, 0.55, 0.999) * 0.8, int(t0 * SR))
+            elif tur == "ukulele":
+                for k, (vur_t, guc) in enumerate([(0, 1), (1.5, .6), (2, .8), (3, .6), (3.5, .7)]):
+                    for j, m in enumerate(ak):
+                        koy(fon, ksv(hz(m), 0.9, 0.45, 0.993) * guc * 0.5, int((t0 + vur_t * vur + j * 0.012) * SR))
+            elif tur == "lofi":
+                for m in ak:  # yumuşak elektrik piyano akoru
+                    koy(fon, zil(hz(m), olcu, 1.4) * 0.45, int(t0 * SR))
+                    koy(fon, zil(hz(m), olcu / 2, 2.0) * 0.25, int((t0 + 2.5 * vur) * SR))
+                for v in range(4):  # kick + hihat, hafif swing
+                    if v in (0, 2):
+                        kk = np.arange(int(0.25 * SR)) / SR
+                        koy(fon, np.sin(2*np.pi*(55 + 60*np.exp(-kk*30))*kk) * np.exp(-kk*12) * 0.9, int((t0 + v * vur) * SR))
+                    for h in (0, 0.58):
+                        hh = rng.standard_normal(int(0.05 * SR)) * np.exp(-np.arange(int(0.05*SR))/SR*90)
+                        koy(fon, np.diff(hh, prepend=0) * 0.12, int((t0 + (v + h) * vur) * SR))
+        if tur == "lofi":
+            fon += np.convolve(rng.standard_normal(N), np.ones(30)/30, "same") * 0.01  # plak cızırtısı
+        # yumuşak yankı
+        for gec, k in ((0.21, 0.28), (0.43, 0.14)):
+            d = int(gec * SR); fon[d:] += fon[:-d] * k
     fon *= 10 ** (M.get("fon_db", -26) / 20) / (np.abs(fon).max() + 1e-9)
     # konuşurken fonu kıs (ducking)
     zarf = np.convolve(np.abs(ses), np.ones(SR // 10) / (SR // 10), mode="same")
     duk = np.clip(zarf / (zarf.max() + 1e-9) * 6, 0, 1)
     fon *= 1 - 0.55 * np.convolve(duk, np.ones(SR // 5) / (SR // 5), mode="same")
     son = int((dur - 2.0) * SR); fon[son:] *= np.linspace(1, 0, N - son)
+    print(f"fon: {tur}")
 
 
 def efekt(tip):
