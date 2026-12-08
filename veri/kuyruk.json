@@ -1537,6 +1537,13 @@
       "https://www.merriam-webster.com/dictionary/the"
     ],
     "onerilen_dilim": "20:30",
-    "durum": "denetimde"
+    "durum": "onaylandi",
+    "onay": "otomatik (Denetmen, 2026-12-08T15:10+03:00)",
+    "denetim": {
+      "denetci": "Denetmen",
+      "sonuc": "GECTI",
+      "notlar": "Tek konu (the + comparative, the + comparative); dilbilgisi ve örnekler doğru (VOA Learning English, englishgrammar.org). ses_kontrol temiz (14 satır), Gemini Kore. 57,2 sn, 1080×1920, 26,3 MB. ip-hikaye-3b son 8 videoda yok; Defne + tilki, saray/parşömen sahneleri, 6+ sahne. Kapak dolu, başlık okunaklı ve 1080×1350 alanda. Altyazı ve yazılar okunaklı, yüz kapanması yok.",
+      "zaman": "2026-12-08T15:10+03:00"
+    }
   }
 ]
