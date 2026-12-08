@@ -32,6 +32,7 @@ Metin bir stili beğenmezse "Liste dışı"na taşınır, beğendiği yeni stil 
 | `buyuk-kafa-flat` | Düz 2B, iri kafalı kısa boylu sevimli karakterler (sakallı dede gibi), yumuşak geçişli gökyüzü; sahne ortadan ikiye bölünüp karşıtlık gösterir (bir yanda güneş, bir yanda yağmur). **Doğru/yanlış ya da iki anlamı karşılaştırma için çok uygun.** (Örnekler: buyukkafalar — dede, eşekler gün batımında.) |
 | `sepya-sembolik` | Sepya/eski kâğıt zemin, ince çizgili sade soluk figürlerden kalabalık, sembolik nesneler (dev soru işareti, kapılar, külah); düşündüren, felsefi anlatım; altta beyaz-siyah kutuda altyazı. (Örnekler: baymorfe — güneş gözlüklü, atkılı yuvarlak kafalı karakter; momentumkafasi.) |
 | `eski-kagit-cizim` | Lekeli, sararmış eski kâğıt zemin; siyah kalemle canlı canlı çizilen çizgiler, el yazısıyla tarihler/kelimeler (örn. zaman çizelgesi "1923"); belgesel/tarih havası. **Kelimelerin Tarihçesi'nde yüzyılları zaman çizelgesinde göstermek için çok uygun.** (Örnek: bilal_yildirim.) |
+| `ip-hikaye-3b` | **(Metin, 8 Aralık 2026 — referans: fidelisdilegitimi, Dgp7G40MgwI, "clue" etimolojisi.)** Yarı 3B sahne (low-poly/cel-shaded mimari: Minos sarayı kırmızı sütunları, meşaleler, taş duvar, sıcak turuncu-kahve ışık) içinde düz 2B, kalın siyah konturlu sevimli karakterler (iri kafa, yuvarlak gözler, sade gövde). Konuşma balonunda İngilizce replik, anahtar sözcük renkli (kırmızı-turuncu). **Anlatıyı taşıyan nesne kelimenin kendisine dönüşür:** kırmızı iplik yumağı çözülür, iplik ekranda el yazısıyla "clue" yazar, sonra Türkçe karşılığı ("ipucu") yazılır. Kuşbakışı masa/parşömen sahnesi (köşede kitap, mürekkep hokkası), maskot (sevimli tilki) ipin ucunu tutar. Altta kalın beyaz, siyah gölgeli kelime kelime altyazı. **Kelimelerin Tarihçesi için çok uygun:** kökeni anlatan nesneyle kelimeyi yazdır (ör. sabot → ayakkabı izi, salary → tuz). |
 
 3B gerektiren stiller (`claymation`, `3d-animation`, `cgi-motion`, `retro-low-poly`, `explainer-3d`, `anime`) bulutta kodla (three.js ve benzeri) yapılır; ilk kez yapılırken önce tek bir deneme karesi üret ve görüntü kötüyse başka izinli stil seç.
 
@@ -71,6 +72,7 @@ Kullanılmaz: idam, şiddet, ölüm gibi karanlık konular (stickman07.08 örne�
 DecWI-OCc9l, DemYX-VNqAZ, DehIrWVIsvX, DdpEe5rT-4L, Df4q6pbB31W, DeXQU0HN73D, Df7Z_20tDf_, DctrFIAsDHc, De4cIz6N1AA, Deq7DBEo_tK, DezJaLhBDYm, DfsEQvrNRjw, DfSfMB-p2KZ, DecEa1DowUn, DfbYBS-IoQu, De14DSesox5, DgAZWZ6yPLs, DeURlF6ocP3, Dc_SetbOW0b, Df72gFqmR3t (instagram.com/reel/<kod>)
 2. grup (24 Kasım 23:26): Df11_qwOXqN, DgClCzpMCdd, Df1lEufIZG9, DcwPzIBNy8G, DfuixhLq6uO, Df7YSl8sYxj, Df44pISih4Y (açılamadı), DfrmR9Aik8A
 3. grup (24 Kasım 23:41): DfQRSC3uxrN, DgAaJXIOLPu, DgFBYfpMeIs, Dewb_g0N5bd, DfzwKiYIJPE, DgFp1S3HMZh, DgFWHwboa0y (açılamadı), DffjnCoRnd9, Dfz7Z_8Ctdz, DegcBfORc8K, Dfc_Jfwsmw7, DgDfQHrtf5V, DfMsXkmMHdS, DdHf97vu5Bu, DfhhGjpSkh8, DgHN1Z_ie1A, DfuuKwPqrSS, Dd_mKr0ILyX, DdumSG_IrZp, DgIUw2AI8t1, DfMvspQlW4Z, Dfz4RVFqjMM, DfbCSkqAZta
+4. grup (8 Aralık 2026): Dgp7G40MgwI (instagram.com/p/<kod>; fidelisdilegitimi — `ip-hikaye-3b` stilinin kaynağı; Metin özellikle beğendi)
 
 ## Denenen yeni stiller
 
