@@ -1,0 +1,20 @@
+{
+ "satirlar": [
+  {"id": "s01", "dil": "tr", "metin": "Defne'nin cümlesinde küçücük bir kelime eksik."},
+  {"id": "s02", "dil": "en", "metin": "The more you practise, you get better."},
+  {"id": "s03", "dil": "tr", "metin": "Fındık Tilki kırmızı ipin ucunu uzatıyor."},
+  {"id": "s04", "dil": "en", "metin": "The more you practise, the better you get."},
+  {"id": "s05", "dil": "tr", "metin": "Bu kalıp, iki şeyin birlikte değiştiğini anlatır."},
+  {"id": "s06", "dil": "tr", "metin": "Önce the, sonra karşılaştırma sözcüğü, sonra özne ve fiil.", "okunus": "Önce dı, sonra karşılaştırma sözcüğü, sonra özne ve fiil."},
+  {"id": "s07", "dil": "tr", "metin": "İkinci yarı da aynı düzenle kurulur."},
+  {"id": "s08", "dil": "en", "metin": "The harder you work, the faster you learn."},
+  {"id": "s09", "dil": "tr", "metin": "Kısa sıfatlarda more yerine er eki gelir.", "okunus": "Kısa sıfatlarda mor yerine ör eki gelir."},
+  {"id": "s10", "dil": "en", "metin": "The earlier we start, the easier it is."},
+  {"id": "s11", "dil": "tr", "metin": "Sınav ipucu: cümle the more ile başlıyorsa, ikinci yarıda da the ara.", "okunus": "Sınav ipucu: cümle dı mor ile başlıyorsa, ikinci yarıda da dı ara."},
+  {"id": "s12", "dil": "tr", "metin": "Bir hafta sonra Defne ipi kendisi sarıyor."},
+  {"id": "s13", "dil": "en", "metin": "The more I read, the more I understand."},
+  {"id": "s14", "dil": "tr", "metin": "Özetle: iki yarı da the ile başlar.", "okunus": "Özetle: iki yarı da dı ile başlar."}
+ ],
+ "bas": 0.5, "ara": 0.28, "son": 1.6,
+ "araliklar": {"s05": 0.45, "s11": 0.45}
+}
