@@ -1,5 +1,13 @@
 # ingilizcecim — İzinli stil listesi (Metin, 24 Kasım 2026)
 
+
+## GÜNCELLEME 9 Aralık 2026 — HEDEF KİTLE 15 YAŞ ÜSTÜ (Metin; tüm stillerden ÖNCE gelir)
+İzleyici lise (9–12. sınıf), YDT/YDS adayı ve yetişkin. Videolar **çocuğa anlatır gibi OLMAYACAK**.
+- **Yasak:** bilge baykuş, sevimli hayvan maskotlar (tilki, kedi, ayıcık vb.) anlatıcı/öğretmen olarak; bebeksi, iri gözlü "tatlı" çocuk karakterler; masal anlatıcısı tonu ("bir varmış bir yokmuş", "haydi bakalım", "aferin"); çocuk kitabı sesi.
+- **Kullan:** genç/yetişkin karakterler (lise öğrencisi, üniversiteli, çalışan, tarihî kişiler); gerçek hayat sahneleri (sınav salonu, kampüs, ofis, kafe, sosyal medya, yolculuk); esprili ama zeki, akranla konuşan bir ton; kısa ve net cümleler; sınav ipuçları ("YDT'de bu tuzak sık çıkar").
+- Stil listesindeki "sevimli/çocuk kitabı" tarifleri yalnızca **çizim tekniği** olarak alınır; karakterler ve anlatım yine 15+ olmalı (ör. `storybook` dokusu olabilir ama masal tonu olmaz; `ip-hikaye-3b`'deki tilki maskot kullanılmaz).
+- Denetmen bu kurala aykırı videoya DUZELT verir.
+
 **Kural:** Videolar bu listedeki stillerden ya da aşağıdaki "Yeni stil" kuralına uyan yeni stillerden üretilir.
 Metin bir stili beğenmezse "Liste dışı"na taşınır, beğendiği yeni stil "İzinli"ye eklenir. Kuyruk kaydının `stil` alanına aşağıdaki adı aynen yaz.
 
