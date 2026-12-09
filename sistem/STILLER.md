@@ -1,8 +1,14 @@
 # ingilizcecim — İzinli stil listesi (Metin, 24 Kasım 2026)
 
 
-## 9 Aralık 2026 videosu — STİL SABİT (Metin isteği)
-9 Aralık'ın günlük videosu **`ip-hikaye-3b`** stiliyle üretilir (referans Dgp7G40MgwI). Bu, "son 8 videoda tekrar yok" kuralının bu güne özel istisnasıdır; Denetmen stil tekrarı için DUZELT vermez. Yukarıdaki 15+ kuralı geçerli: tilki/maskot yok, karakterler genç/yetişkin.
+## GÜNCELLEME 9 Aralık 2026 (akşam) — ANLATIM: MANTIKLI HİKÂYE (Metin; tüm stillerden ÖNCE gelir)
+Metin: "Konuyu mantıklı, gündelik hayattan ya da tarihten bir olayı canlandırarak, hikâyelendirerek anlat. Ali Ayşe'ye ip uzatmış falan… saçmalık."
+- Her video **tek, mantıklı, gerçekçi bir sahne/olay** üzerine kurulur ve dilbilgisi o olayın içinde **doğal olarak** geçer. Önce olay, sonra kural.
+- Kaynak: (a) gündelik hayat — sınav sabahı, kayıp telefon, kafede sipariş karışıklığı, maç sonrası, iş görüşmesi, kargo gecikmesi, yurt odası; (b) tarih/gerçek olay — Titanik ("Had they seen the iceberg earlier…"), Apollo 13, Fleming'in penisilini, Pompeii, Türk tarihinden olaylar.
+  Örnek (it-cleft): Bir kafede yanlış sipariş gelir; garson "It was the latte that you ordered, not the mocha" der → vurgu yapısı bu cümleden açılır.
+- **Yasak:** sembolik/absürt eylemler (birine ip uzatmak, havada uçan harfler arasında koşmak), bağlamsız karakter adları (Ali, Ayşe) ile anlamsız diyaloglar, olaysız "karakter kuralı söyler" sahneleri.
+- Karakterlerin her hareketi sahnede bir sebebe dayanmalı; izleyici "neden böyle yaptı?" diye sormamalı.
+- Denetmen: olay mantıksız ya da dilbilgisi olaya zorla eklenmişse DUZELT.
 
 ## GÜNCELLEME 9 Aralık 2026 — HEDEF KİTLE 15 YAŞ ÜSTÜ (Metin; tüm stillerden ÖNCE gelir)
 İzleyici lise (9–12. sınıf), YDT/YDS adayı ve yetişkin. Videolar **çocuğa anlatır gibi OLMAYACAK**.
@@ -93,7 +99,7 @@ DecWI-OCc9l, DemYX-VNqAZ, DehIrWVIsvX, DdpEe5rT-4L, Df4q6pbB31W, DeXQU0HN73D, Df
 
 ## Fon müziği (Metin, 8 Aralık 2026: "arka plandaki aptal müziği değiştir, ara sıra değişsin")
 Eski tek tip `yumusak` sinüs fonu artık varsayılan DEĞİL. `sistem/lemo/mix.py` şu fonları üretir: `marimba` (neşeli, tıkırtılı), `lofi` (sakin elektrik piyano + hafif davul), `pizzicato` (oyunbaz, kısa tel), `piyano` (sakin, düşündüren), `ukulele` (sıcak, güneşli), `yumusak` (eski pad; nadiren), `yok`.
-- Her filmin `miks.json` dosyasına `"fon": "<tür>"` yaz; **son 3 videoda kullanılmış fonu seçme** (kuyruktaki filmlerin miks.json'una bak). Konuya uydur: komik/oyunbaz → pizzicato/marimba/ukulele; tarih/hikâye → piyano/lofi.
+- Her filmin `miks.json` dosyasına `"fon": "<tür>"` yaz (**şablondaki `"fon": "yumusak"` satırını KOPYALAMA**; mix.py artık onu yok sayıp başka tür seçer); **son 3 videoda kullanılmış fonu seçme** (kuyruktaki filmlerin miks.json'una bak). Konuya uydur: komik/oyunbaz → pizzicato/marimba/ukulele; tarih/hikâye → piyano/lofi.
 - `"akorlar"` yazma (her türün kendi akorları var). `fon_db` −25 civarı; konuşma her zaman net duyulmalı.
 - `miks.json` yoksa ya da `"fon": "auto"` ise mix.py film adına göre kendisi döndürür.
 
