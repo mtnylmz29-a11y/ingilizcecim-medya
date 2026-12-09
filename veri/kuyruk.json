@@ -1549,5 +1549,28 @@
     "media_id": "17958183669313971",
     "permalink": "https://www.instagram.com/reel/DgsisQ3o-Zw/",
     "yayin_saati": "2026-12-08T20:29:35+03:00"
+  },
+  {
+    "id": "2026-12-09-gonderi",
+    "tarih": "2026-12-09",
+    "kademe": "ydt+yds",
+    "sinif": "YDT · YDS",
+    "bicim": "animasyon",
+    "uretim": "bulut (lemo-opuscar, ip-hikaye-3b; ses Gemini Kore)",
+    "stil": "ip-hikaye-3b",
+    "seri": "dilbilgisi",
+    "baslik": "It was … that (vurgulu cümle)",
+    "aciklama": "\"It was the price who surprised us.\" cümlesinde tek bir kelime yanlış! Doğrusu: It was the price that surprised us. Vurgulu cümle kalıbı: It + be + vurgulanan öğe + that + cümlenin kalanı. Nesne, zaman ve yer için that gelir; kişi için genelde who gelir: It was Ada who solved the problem. Be fiili cümlenin zamanına uyar: It was in 1990 that the law changed. / It is honesty that matters most. Sınav ipucu: vurgulanan öğe nesneyse who değil that seç. Sen de bu kalıpla bir cümle yorumlara yaz!\n\ningilizcecim.com\n\n#ingilizce #ydt #yds #ingilizcecim #dilbilgisi #cleftsentences #itwasthat #ingilizcegramer #sinavhazirlik",
+    "film": "filmler/2026-12-09-it-cleft",
+    "mp4": "https://raw.githubusercontent.com/mtnylmz29-a11y/ingilizcecim-medya/6270b8f66db9dd1ce5bbf522f3d9046849019780/gunler/2026-12-09/it_cleft.mp4",
+    "kareler": "https://github.com/mtnylmz29-a11y/ingilizcecim-medya/blob/6270b8f66db9dd1ce5bbf522f3d9046849019780/gunler/2026-12-09/it_cleft_kareler.jpg",
+    "kapak": "https://raw.githubusercontent.com/mtnylmz29-a11y/ingilizcecim-medya/6270b8f66db9dd1ce5bbf522f3d9046849019780/gunler/2026-12-09/it_cleft_kapak.jpg",
+    "sure_sn": 58.9,
+    "kaynaklar": [
+      "https://learnenglish.britishcouncil.org/free-resources/grammar/c1/emphasis-cleft-sentences-inversion-auxiliaries",
+      "https://www.grammarbook.com/blog/clauses-sentences/cleft-sentence/"
+    ],
+    "onerilen_dilim": "20:30",
+    "durum": "denetimde"
   }
 ]
