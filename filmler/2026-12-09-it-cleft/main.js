@@ -103,44 +103,57 @@ function eye(x, y, t, seed, r) { if ((t + seed) % 3.4 < .12) { line([[x - r, y],
 function mouth(x, y, m) { if (m > .05) shape(el(x, y + 6, 22, 5 + m * 17), '#8c2a24', 6); else line([[x - 24, y], [x - 10, y + 13], [x + 10, y + 13], [x + 24, y]], INK, 7); }
 function shadow(rx) { g.fillStyle = 'rgba(30,10,0,.35)'; g.beginPath(); g.ellipse(0, 6, rx, 24, 0, 0, TAU); g.fill(); }
 
+// 15+ düzeltmesi: genç/yetişkin oranlar (küçük kafa, uzun bacak-gövde-kol), olgun yüz, kapüşonlu ceket + sırt çantası
+const K = .8;
+function eyeA(x, y, t, seed, r) { if ((t + seed) % 3.4 < .12) { line([[x - r, y], [x, y + 4], [x + r, y]], INK, 6); return; } shape(el(x, y, r * 1.25, r * .8), '#fff', 4); g.fillStyle = INK; g.beginPath(); g.arc(x + 2, y + 1, r * .5, 0, TAU); g.fill(); }
+function mouthA(x, y, m) { if (m > .05) shape(el(x, y + 4, 17, 4 + m * 13), '#8c2a24', 5); else line([[x - 18, y + 2], [x, y + 9], [x + 18, y + 2]], INK, 6); }
+function limbs(legCol, shoeCol) { for (const sx of [-34, 34]) { shape(rr(sx - 19, -270, 38, 262, 14), legCol); shape(el(sx + 10, -10, 48, 20), shoeCol); } }
 function defne(x, y, s, t, o = {}) {
   const { m = 0, armR = .35, armL = .25, flip = 1, hold = true, happy = false } = o;
-  const b = Math.sin(t * 2.6) * 5;
-  g.save(); g.translate(x, y); g.scale(s * flip, s); shadow(125); g.translate(0, b * .5);
-  for (const sx of [-42, 42]) { shape(rr(sx - 18, -110, 36, 96, 14), '#3b4663'); shape(el(sx + 8, -12, 42, 22), '#f2efe8'); }
-  shape(poly([[-70, -300], [70, -300], [112, -90], [-112, -90]]), '#2e8f8a');
-  shape(rr(-50, -230, 100, 56, 14), '#ffd166', 6);
-  const arm = (sd, a, held) => { g.save(); g.translate(sd * 70, -274); g.rotate(-sd * a); shape(rr(-19, -6, 38, 140, 19), '#2e8f8a'); shape(ci(0, 146, 26), '#f4c29a'); if (held) { g.rotate(sd * a); g.translate(sd * Math.sin(a) * 150, Math.cos(a) * 150 - 18); yarn(sd * 10, -18, 46, t * .6); } g.restore(); };
+  const b = Math.sin(t * 2.6) * 4;
+  g.save(); g.translate(x, y); g.scale(s * flip * K, s * K); shadow(115); g.translate(0, b * .5);
+  limbs('#3b4663', '#f2efe8');
+  shape(poly([[-64, -575], [64, -575], [86, -255], [-86, -255]]), '#2e8f8a');
+  shape(rr(-86, -300, 172, 52, 14), '#23706c', 6);
+  line([[0, -560], [0, -300]], INK, 5);
+  shape(rr(-46, -420, 92, 46, 12), '#26786f', 5);
+  line([[-34, -572], [-44, -330]], '#4a2418', 9); line([[34, -572], [44, -330]], '#4a2418', 9);
+  const arm = (sd, a, held) => { g.save(); g.translate(sd * 66, -552); g.rotate(-sd * a); shape(rr(-17, -6, 34, 226, 17), '#2e8f8a'); shape(ci(0, 228, 22), '#f4c29a'); if (held) { g.rotate(sd * a); g.translate(sd * Math.sin(a) * 232, Math.cos(a) * 232 - 16); yarn(sd * 10, -18, 42, t * .6); } g.restore(); };
   arm(-1, armL, false); arm(1, armR, hold);
-  g.translate(0, -420); g.scale(.8, .8);
-  shape(el(0, -6, 168, 166), '#4a2418');
-  shape(ci(-150, 66, 52), '#4a2418'); shape(ci(150, 66, 52), '#4a2418');
-  shape(el(0, 14, 128, 124), '#f8cba4');
-  shape(() => { g.moveTo(-132, 0); g.quadraticCurveTo(-112, -150, 20, -142); g.quadraticCurveTo(130, -132, 134, 6); g.quadraticCurveTo(80, -76, 30, -78); g.quadraticCurveTo(-40, -40, -132, 0); }, '#4a2418');
-  eye(-48, 22, t, 0, 19); eye(48, 22, t, 0, 19);
-  for (const sx of [-48, 48]) line([[sx - 24, -34], [sx, -42], [sx + 24, -34]], INK, 7);
-  mouth(0, 78, m);
+  shape(rr(-18, -612, 36, 44, 12), '#f8cba4', 5);
+  g.translate(0, -690); g.scale(.56, .56);
+  shape(el(0, -6, 150, 160), '#4a2418');
+  shape(rr(-140, 0, 70, 230, 34), '#4a2418'); shape(rr(70, 0, 70, 230, 34), '#4a2418');
+  shape(el(0, 14, 104, 126), '#f8cba4');
+  shape(() => { g.moveTo(-112, 6); g.quadraticCurveTo(-100, -150, 20, -144); g.quadraticCurveTo(118, -134, 116, 10); g.quadraticCurveTo(70, -80, 24, -84); g.quadraticCurveTo(-40, -50, -112, 6); }, '#4a2418');
+  eyeA(-42, 24, t, 0, 15); eyeA(42, 24, t, 0, 15);
+  for (const sx of [-42, 42]) line([[sx - 24, -14], [sx, -22], [sx + 24, -12]], '#4a2418', 8);
+  line([[0, 30], [-5, 58], [8, 60]], '#c98f6a', 5);
+  mouthA(0, 84, m);
   g.restore();
 }
 function kerem(x, y, s, t, o = {}) {
   const { m = 0, flip = 1, hold = false, happy = false } = o;
-  const b = Math.abs(Math.sin(t * 3)) * 5;
-  g.save(); g.translate(x, y); g.scale(s * flip, s); shadow(125); g.translate(0, -b * .5);
-  for (const sx of [-40, 40]) { shape(rr(sx - 22, -130, 44, 118, 14), '#33405f'); shape(el(sx + 10, -12, 46, 22), '#f2efe8'); }
-  shape(poly([[-74, -312], [74, -312], [118, -120], [-118, -120]]), '#2b3a67');
-  shape(rr(-58, -214, 116, 62, 18), '#233056', 6);
-  const arm = (sd, held) => { g.save(); g.translate(sd * 72, -284); g.rotate(-sd * (held ? 1.0 : .25)); shape(rr(-20, -6, 40, 140, 20), '#2b3a67'); shape(ci(0, 146, 26), '#ecbf98'); g.restore(); };
+  const b = Math.abs(Math.sin(t * 3)) * 4;
+  g.save(); g.translate(x, y); g.scale(s * flip * K, s * K); shadow(115); g.translate(0, -b * .5);
+  limbs('#33405f', '#f2efe8');
+  shape(poly([[-70, -575], [70, -575], [92, -255], [-92, -255]]), '#2b3a67');
+  shape(rr(-52, -400, 104, 50, 14), '#233056', 6);
+  line([[-30, -572], [-40, -330]], '#1f1a22', 9); line([[30, -572], [40, -330]], '#1f1a22', 9);
+  const arm = (sd, held) => { g.save(); g.translate(sd * 70, -552); g.rotate(-sd * (held ? 1.0 : .25)); shape(rr(-18, -6, 36, 226, 18), '#2b3a67'); shape(ci(0, 228, 23), '#ecbf98'); g.restore(); };
   arm(-1, false); arm(1, hold);
-  if (hold) yarn(172, -222, 40, t * .6);
-  shape(el(0, -318, 120, 40), '#233056', 6);
-  g.translate(0, -430); g.scale(.8, .8);
-  shape(el(0, 14, 124, 122), '#ecbf98');
-  shape(() => { g.moveTo(-128, 2); g.quadraticCurveTo(-130, -150, 0, -146); g.quadraticCurveTo(130, -150, 128, 2); g.quadraticCurveTo(80, -70, 0, -80); g.quadraticCurveTo(-80, -70, -128, 2); }, '#1f1a22');
-  for (const sx of [-46, 46]) { shape(ci(sx, 22, 38), 'rgba(255,255,255,.12)', 7); }
-  line([[-8, 22], [8, 22]], INK, 7);
-  eye(-46, 22, t, 1.3, 15); eye(46, 22, t, 1.3, 15);
-  for (const sx of [-46, 46]) line([[sx - 22, -36], [sx, -42], [sx + 22, -36]], INK, 7);
-  mouth(0, 82, m);
+  if (hold) yarn(70 + 232 * Math.sin(1.0) + 10, -552 + 232 * Math.cos(1.0) - 16, 38, t * .6);
+  shape(el(0, -586, 78, 30), '#233056', 6);
+  shape(rr(-18, -614, 36, 44, 12), '#ecbf98', 5);
+  g.translate(0, -690); g.scale(.56, .56);
+  shape(el(0, 14, 108, 128), '#ecbf98');
+  shape(() => { g.moveTo(-114, 10); g.quadraticCurveTo(-120, -150, 0, -150); g.quadraticCurveTo(120, -150, 114, 10); g.quadraticCurveTo(80, -78, 0, -88); g.quadraticCurveTo(-80, -78, -114, 10); }, '#1f1a22');
+  for (const sx of [-42, 42]) shape(rr(sx - 36, -2, 72, 52, 18), 'rgba(255,255,255,.12)', 6);
+  line([[-6, 22], [6, 22]], INK, 6);
+  eyeA(-42, 24, t, 1.3, 13); eyeA(42, 24, t, 1.3, 13);
+  for (const sx of [-42, 42]) line([[sx - 22, -16], [sx, -22], [sx + 22, -16]], '#1f1a22', 8);
+  line([[0, 32], [-5, 58], [8, 60]], '#c9946e', 5);
+  mouthA(0, 86, m);
   g.restore();
 }
 
