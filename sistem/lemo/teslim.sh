@@ -7,6 +7,9 @@ FILM=$(cd "$1" && pwd); REPO=$(pwd); PY=${PY:-$LIB/.venv/bin/python}
 [ -f "$FILM/sozluk.json" ] && sh "$REPO/sistem/sablonlar/canli-sozluk/hazirla.sh" "$FILM"   # Canlı Sözlük şablonu: motoru sablon/ içine kopyalar
 [ -f "$FILM/index.html" ] || { echo "FILM HATASI: $FILM/index.html yok"; exit 1; }
 [ -f "$FILM/ses/zaman.json" ] || { echo "FILM HATASI: ses/zaman.json yok, once asama=ses"; exit 1; }
+# 9 Aralık 2026 (Metin: "Türkçe harfler neden farklı görünüyor"): Ğ ğ Ş ş İ yaması — sayfaya otomatik eklenir
+mkdir -p "$FILM/trfont" && cp "$REPO/sistem/fontlar/tr.css" "$FILM/trfont/"
+grep -q 'trfont/tr.css' "$FILM/index.html" || sed -i 's#</head>#<link rel="stylesheet" href="trfont/tr.css"><script>["Fredoka","Lilita One","Baloo 2","Titan One","IM Fell English"].forEach(function(f){["400","700"].forEach(function(w){document.fonts.load(w+" 64px \x27"+f+"\x27",String.fromCharCode(286,287,350,351,304));document.fonts.load("italic "+w+" 64px \x27"+f+"\x27",String.fromCharCode(286,287,350,351,304));});});</script></head>#' "$FILM/index.html"
 $PY "$REPO/sistem/lemo/yardim.py" bilgi "$FILM" > /tmp/bilgi.env
 . /tmp/bilgi.env
 SIZE=1080x1920
