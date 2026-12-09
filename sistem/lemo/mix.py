@@ -26,14 +26,20 @@ def oku(y):
     return np.interp(np.arange(int(len(x) * SR / sr)) / SR, np.arange(len(x)) / sr, x)
 
 
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import parazit  # 9 Aralık: satır sonu patlaması mikste de susturulur (asama=video'da ses.py çalışmaz)
 for l in Z["satirlar"]:
     x = oku(f"{FILM}/ses/{l['id']}.wav"); a = int(l["t0"] * SR)
+    x, _sus = parazit.sustur(x, SR)
+    if _sus: print(f"  {l['id']}: satır sonu paraziti mikste susturuldu ({_sus*1000:.0f} ms)")
     ses[a:a + len(x)] += x[:N - a]
 
 # fon müziği (Metin, 8 Aralık: "aptal müziği değiştir, ara sıra değişsin")
 # türler: yumusak | marimba | lofi | pizzicato | piyano | ukulele | yok   (fon yoksa ya da "auto" ise: film adına göre dönüşümlü)
-FONLAR = ["marimba", "lofi", "pizzicato", "piyano", "ukulele", "yumusak"]
+FONLAR = ["marimba", "lofi", "pizzicato", "piyano", "ukulele"]
 tur = M.get("fon", "auto")
+if tur == "yumusak" and not M.get("yumusak_kesin"):  # 9 Aralık: şablondan kopyalanan eski "yumusak" artık kabul edilmez
+    tur = "auto"; M.pop("akorlar", None)
 if tur in ("auto", None):
     tur = FONLAR[sum(map(ord, os.path.basename(FILM))) % len(FONLAR)]
 t = np.arange(N) / SR
