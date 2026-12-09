@@ -11,6 +11,8 @@ Denetmen'in son 3 haftada en çok DÜZELT verdiği hatalar. Videoyu kuyruğa yaz
 6. **Kapak:** var, dolu bir sahne, başlık okunaklı ve ortadaki 1080×1350 alanda.
 7. **Stil:** son 8 videoda kullanılmamış izinli stil; karakter + hikâye + en az 5 sahne.
 9. **Hedef kitle 15+:** baykuş/sevimli hayvan maskot, bebeksi karakter ya da masal tonu yok; anlatım lise/yetişkin akranla konuşur gibi (STILLER.md 9 Aralık).
+10. **Mantıklı hikâye:** video gündelik hayattan ya da tarihten tek, gerçekçi bir olay anlatıyor mu? Dilbilgisi o olayın içinde doğal mı geçiyor? Absürt/sembolik sahne (ip uzatma vb.) yok (STILLER.md 9 Aralık akşam).
+11. **Müzik:** miks.json'da fon `yumusak` DEĞİL ve son 3 videodakinden farklı.
 8. **Teknik:** 35–60 sn, 1080×1920, <50 MB.
 
 ## Düzeltme yaparken (Düzeltme görevi)
