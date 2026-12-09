@@ -8,6 +8,8 @@ Yazar: <film>/ses/<id>.wav (24 kHz mono) ve <film>/ses/zaman.json:
 Önbellek: hf/ses_cache/<md5(ses|dil|okunacak metin)>.wav — aynı satır asla iki kez üretilmez.
 Hiçbir ses alınamazsa çıkış kodu 3 ve 'SES KOTASI' yazar; yedek/ticari olmayan sese geçilmez."""
 import base64, hashlib, json, os, sys, time, urllib.request, wave
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import parazit as parazit_yeni
 import numpy as np
 
 FILM = sys.argv[1].rstrip("/")
@@ -122,6 +124,8 @@ for l in SAT:
     y = x[int(bas * 24000):int(son * 24000)]
     n = min(len(y), 240); y[:n] *= np.linspace(0, 1, n); y[len(y) - n:] *= np.linspace(1, 0, n)
     y, sus = parazit_sustur(y)
+    y, sus2 = parazit_yeni.sustur(y)  # 9 Aralık: B/C kuralları (bitişik patlama)
+    sus += sus2
     if sus: print(f"  {l['id']}: satır sonu paraziti susturuldu ({sus*1000:.0f} ms)", flush=True)
     l["_x"] = y
     l["kelimeler"] = [{"w": k["w"], "t0": round(k["t0"] - bas, 3), "t1": round(k["t1"] - bas, 3)} for k in kel]
