@@ -1571,10 +1571,17 @@
       "https://www.grammarbook.com/blog/clauses-sentences/cleft-sentence/"
     ],
     "onerilen_dilim": "20:30",
-    "durum": "denetimde",
+    "durum": "onaylandi",
     "denetim_turu": 1,
     "duzeltme_gecmisi": [
       "[Denetmen] 1) 15+ kuralı (STILLER.md 9 Aralık: 'karakterler genç/yetişkin', 'bebeksi, tatlı çocuk karakterler yasak'): Defne ve Kerem şu an küçük çocuk gibi görünüyor (iri kafa-kısa gövde oranı, kısa boy, çocuk kıyafeti). ip-hikaye-3b çizim tekniği (kalın kontur, düz renk, saray sahnesi, kırmızı ip) KALSIN; ama iki karakteri lise/üniversite yaşında çiz: kafa/gövde oranını küçült (boy ~2 kat uzasın), daha olgun yüz hatları, genç kıyafeti (ör. kapüşonlu/ceket, sırt çantası). Bu değişiklik tüm karakterli sahnelere (0–20 sn ve 37–55 sn sahneleri, kapanış parşömenindeki küçük figürler) ve kapağa uygulanmalı; kapak yeniden üretilsin. Başka sorun yok: bilgi doğru (who/that kullanımı PEU, British Council, GrammarBook ile doğrulandı), tek konu, yazım, ses (ses_kontrol temiz), 58.9 sn, 1080×1920, 26 MB, kapak düzeni uygun. Metin, ses ve zamanlamaya dokunma; asama=hepsi gerekmez, yalnız görsel yeniden render."
-    ]
+    ],
+    "onay": "otomatik (Denetmen, 2026-12-09 14:51 (TSİ))",
+    "denetim": {
+      "denetci": "Denetmen",
+      "sonuc": "GECTI",
+      "notlar": "Tur 2: mp4 yeniden render edilmiş (sha değişti, commit b81ed64). Önceki düzeltme maddesi uygulandı: Defne ve Kerem artık genç/yetişkin oranlarda (uzun gövde, kapüşonlu/mont), tüm karakterli sahnelerde (0–20 sn, 37–55 sn, parşömen figürleri) ve kapakta. 1080×1920, 58,9 sn, ~25 MB; diğer maddeler tur 1'de temizdi.",
+      "zaman": "2026-12-09 14:51 (TSİ)"
+    }
   }
 ]
