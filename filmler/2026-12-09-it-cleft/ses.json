@@ -1,0 +1,20 @@
+{
+ "satirlar": [
+  {"id": "s01", "dil": "tr", "metin": "Bu cümlede tek bir kelime yanlış, bulabilir misin?"},
+  {"id": "s02", "dil": "en", "metin": "It was the price who surprised us."},
+  {"id": "s03", "dil": "tr", "metin": "Kerem kırmızı ipin ucunu Defne'ye uzatıyor."},
+  {"id": "s04", "dil": "en", "metin": "It was the price that surprised us."},
+  {"id": "s05", "dil": "tr", "metin": "Bu kalıp, cümlenin bir parçasını vurgular."},
+  {"id": "s06", "dil": "tr", "metin": "Önce it ve be fiili, sonra vurgulanan öğe, sonra that.", "okunus": "Önce it ve bi fiili, sonra vurgulanan öğe, sonra dat."},
+  {"id": "s07", "dil": "tr", "metin": "Be fiili cümlenin zamanına uyar: geçmişte was, şimdi is.", "okunus": "Bi fiili cümlenin zamanına uyar: geçmişte voz, şimdi iz."},
+  {"id": "s08", "dil": "en", "metin": "It was in 1990 that the law changed."},
+  {"id": "s09", "dil": "tr", "metin": "Nesne, zaman ve yer için that gelir; kişi için genelde who gelir.", "okunus": "Nesne, zaman ve yer için dat gelir; kişi için genelde hu gelir."},
+  {"id": "s10", "dil": "en", "metin": "It was Ece who solved the problem."},
+  {"id": "s11", "dil": "tr", "metin": "Sınav ipucu: vurgulanan öğe nesneyse, who değil that seç.", "okunus": "Sınav ipucu: vurgulanan öğe nesneyse, hu değil dat seç."},
+  {"id": "s12", "dil": "tr", "metin": "Bir hafta sonra Defne aynı tuzağı kolayca geçiyor."},
+  {"id": "s13", "dil": "en", "metin": "It is honesty that matters most."},
+  {"id": "s14", "dil": "tr", "metin": "Özetle: it, be, vurgulanan öğe, that ya da who.", "okunus": "Özetle: it, bi, vurgulanan öğe, dat ya da hu."}
+ ],
+ "bas": 0.5, "ara": 0.28, "son": 1.6,
+ "araliklar": {"s05": 0.45, "s11": 0.45}
+}
