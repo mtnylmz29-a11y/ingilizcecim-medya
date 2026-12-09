@@ -1,0 +1,99 @@
+1
+00:00:00,500 --> 00:00:03,418
+Bu cümlede tek bir kelime yanlış,
+
+2
+00:00:03,418 --> 00:00:04,391
+bulabilir misin?
+
+3
+00:00:04,671 --> 00:00:06,875
+It was the price who surprised
+
+4
+00:00:06,875 --> 00:00:07,242
+us.
+
+5
+00:00:07,522 --> 00:00:10,893
+Kerem kırmızı ipin ucunu Defne'ye uzatıyor.
+
+6
+00:00:11,173 --> 00:00:13,720
+It was the price that surprised
+
+7
+00:00:13,720 --> 00:00:14,144
+us.
+
+8
+00:00:14,594 --> 00:00:17,965
+Bu kalıp, cümlenin bir parçasını vurgular.
+
+9
+00:00:18,245 --> 00:00:21,156
+Önce it ve be fiili, sonra
+
+10
+00:00:21,156 --> 00:00:23,096
+vurgulanan öğe, sonra that.
+
+11
+00:00:23,376 --> 00:00:26,877
+Be fiili cümlenin zamanına uyar: geçmişte
+
+12
+00:00:26,877 --> 00:00:28,627
+was, şimdi is.
+
+13
+00:00:28,907 --> 00:00:31,165
+It was in 1990 that the
+
+14
+00:00:31,165 --> 00:00:31,918
+law changed.
+
+15
+00:00:32,198 --> 00:00:35,349
+Nesne, zaman ve yer için that;
+
+16
+00:00:35,349 --> 00:00:37,449
+kişi için genelde who.
+
+17
+00:00:37,729 --> 00:00:39,864
+It was Ada who solved the
+
+18
+00:00:39,864 --> 00:00:40,220
+problem.
+
+19
+00:00:40,670 --> 00:00:43,604
+Sınav ipucu: vurgulanan öğe nesneyse, who
+
+20
+00:00:43,604 --> 00:00:45,071
+değil that seç.
+
+21
+00:00:45,351 --> 00:00:47,985
+Bir hafta sonra Defne aynı tuzağı
+
+22
+00:00:47,985 --> 00:00:48,863
+kolayca geçiyor.
+
+23
+00:00:49,143 --> 00:00:52,295
+It is honesty that matters most.
+
+24
+00:00:52,575 --> 00:00:55,722
+Özetle: it, be, vurgulanan öğe, that
+
+25
+00:00:55,722 --> 00:00:57,296
+ya da who.
