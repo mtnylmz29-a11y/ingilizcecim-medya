@@ -1608,6 +1608,16 @@
    "https://www.oxfordlearnersdictionaries.com/definition/english/result_2"
   ],
   "onerilen_dilim": "20:30",
-  "durum": "denetimde"
+  "durum": "duzeltme_istendi",
+  "duzeltme_notu": "[Denetmen] 1) Kapanış sahnesi (~49–51 sn): sarı 'ingilizcecim.com' rozeti iki karakterin kafasının arkasında kalıyor, yazı 'gilizcecim.co' gibi okunuyor — rozeti karakterlerin üstüne/uzağına taşı (ya da karakterleri aşağı al), yüzlerle çakışmasın. 2) s12 'Bir hafta sonra aynı soru karşısında.' anlatımı yanlış yönlendiriyor: köprü sahnesinde aynı soru değil, yeni bir örnek ('The new bridge resulted in shorter journeys.') geliyor; anlatımı sahneye uydur (ör. 'Bir hafta sonra yeni köprü açıldı; artık kuralı biliyor.') ya da sahnede gerçekten aynı soru tipini göster. Bilgi doğru (MW + Dictionary.com: result in = sonuç doğurmak, result from = -den kaynaklanmak); süre 51,1 sn, 1080×1920, 8,4 MB, ses_kontrol temiz, stil tekrarı yok, kapak uygun.",
+  "denetim_turu": 1,
+  "duzeltme_gecmisi": [
+   {
+    "tur": 1,
+    "not": "[Denetmen] 1) Kapanış sahnesi (~49–51 sn): sarı 'ingilizcecim.com' rozeti iki karakterin kafasının arkasında kalıyor, yazı 'gilizcecim.co' gibi okunuyor — rozeti karakterlerin üstüne/uzağına taşı (ya da karakterleri aşağı al), yüzlerle çakışmasın. 2) s12 'Bir hafta sonra aynı soru karşısında.' anlatımı yanlış yönlendiriyor: köprü sahnesinde aynı soru değil, yeni bir örnek ('The new bridge resulted in shorter journeys.') geliyor; anlatımı sahneye uydur (ör. 'Bir hafta sonra yeni köprü açıldı; artık kuralı biliyor.') ya da sahnede gerçekten aynı soru tipini göster. Bilgi doğru (MW + Dictionary.com: result in = sonuç doğurmak, result from = -den kaynaklanmak); süre 51,1 sn, 1080×1920, 8,4 MB, ses_kontrol temiz, stil tekrarı yok, kapak uygun.",
+    "mp4_sha_commit": "182a0813b6f7f2f47e06f4b1e62470e67ce507bc",
+    "zaman": "2026-12-10 12:33"
+   }
+  ]
  }
 ]
