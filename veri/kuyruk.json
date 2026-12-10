@@ -1599,17 +1599,16 @@
   "baslik": "result in / result from",
   "aciklama": "Sınav sabahı metro durdu: sinyal arızası. Peki bunu İngilizce nasıl söylersin? Sinyal arızası uzun gecikmeye yol açtı: The signal failure resulted in a long delay. Aynı olayı tersten kurarsan: The long delay resulted from a signal failure. Kural çok kısa: neden → result in → sonuç; sonuç → result from → neden. YDT/YDS boşluk doldurmada önce hangisinin neden, hangisinin sonuç olduğuna bak. Sen de result in ya da result from ile bir cümle yorumlara yaz!\n\ningilizcecim.com\n\n#ingilizce #ydt #yds #ingilizcecim #dilbilgisi #resultin #resultfrom #ingilizcegramer #sinavhazirlik",
   "film": "filmler/2026-12-10-result-in-from",
-  "mp4": "https://raw.githubusercontent.com/mtnylmz29-a11y/ingilizcecim-medya/182a0813b6f7f2f47e06f4b1e62470e67ce507bc/gunler/2026-12-10/result_in_from.mp4",
-  "kareler": "https://github.com/mtnylmz29-a11y/ingilizcecim-medya/blob/182a0813b6f7f2f47e06f4b1e62470e67ce507bc/gunler/2026-12-10/result_in_from_kareler.jpg",
-  "kapak": "https://raw.githubusercontent.com/mtnylmz29-a11y/ingilizcecim-medya/182a0813b6f7f2f47e06f4b1e62470e67ce507bc/gunler/2026-12-10/result_in_from_kapak.jpg",
-  "sure_sn": 51.1,
+  "mp4": "https://raw.githubusercontent.com/mtnylmz29-a11y/ingilizcecim-medya/b2311554534109add3dfcb8b2fc048f0e0ada636/gunler/2026-12-10/result_in_from.mp4",
+  "kareler": "https://github.com/mtnylmz29-a11y/ingilizcecim-medya/blob/b2311554534109add3dfcb8b2fc048f0e0ada636/gunler/2026-12-10/result_in_from_kareler.jpg",
+  "kapak": "https://raw.githubusercontent.com/mtnylmz29-a11y/ingilizcecim-medya/b2311554534109add3dfcb8b2fc048f0e0ada636/gunler/2026-12-10/result_in_from_kapak.jpg",
+  "sure_sn": 52.9,
   "kaynaklar": [
    "https://www.merriam-webster.com/dictionary/result",
    "https://www.oxfordlearnersdictionaries.com/definition/english/result_2"
   ],
   "onerilen_dilim": "20:30",
-  "durum": "duzeltme_istendi",
-  "duzeltme_notu": "[Denetmen] 1) Kapanış sahnesi (~49–51 sn): sarı 'ingilizcecim.com' rozeti iki karakterin kafasının arkasında kalıyor, yazı 'gilizcecim.co' gibi okunuyor — rozeti karakterlerin üstüne/uzağına taşı (ya da karakterleri aşağı al), yüzlerle çakışmasın. 2) s12 'Bir hafta sonra aynı soru karşısında.' anlatımı yanlış yönlendiriyor: köprü sahnesinde aynı soru değil, yeni bir örnek ('The new bridge resulted in shorter journeys.') geliyor; anlatımı sahneye uydur (ör. 'Bir hafta sonra yeni köprü açıldı; artık kuralı biliyor.') ya da sahnede gerçekten aynı soru tipini göster. Bilgi doğru (MW + Dictionary.com: result in = sonuç doğurmak, result from = -den kaynaklanmak); süre 51,1 sn, 1080×1920, 8,4 MB, ses_kontrol temiz, stil tekrarı yok, kapak uygun.",
+  "durum": "denetimde",
   "denetim_turu": 1,
   "duzeltme_gecmisi": [
    {
@@ -1617,6 +1616,13 @@
     "not": "[Denetmen] 1) Kapanış sahnesi (~49–51 sn): sarı 'ingilizcecim.com' rozeti iki karakterin kafasının arkasında kalıyor, yazı 'gilizcecim.co' gibi okunuyor — rozeti karakterlerin üstüne/uzağına taşı (ya da karakterleri aşağı al), yüzlerle çakışmasın. 2) s12 'Bir hafta sonra aynı soru karşısında.' anlatımı yanlış yönlendiriyor: köprü sahnesinde aynı soru değil, yeni bir örnek ('The new bridge resulted in shorter journeys.') geliyor; anlatımı sahneye uydur (ör. 'Bir hafta sonra yeni köprü açıldı; artık kuralı biliyor.') ya da sahnede gerçekten aynı soru tipini göster. Bilgi doğru (MW + Dictionary.com: result in = sonuç doğurmak, result from = -den kaynaklanmak); süre 51,1 sn, 1080×1920, 8,4 MB, ses_kontrol temiz, stil tekrarı yok, kapak uygun.",
     "mp4_sha_commit": "182a0813b6f7f2f47e06f4b1e62470e67ce507bc",
     "zaman": "2026-12-10 12:33"
+   },
+   {
+    "tur": 2,
+    "not": "[Denetmen] 1) Kapanış sahnesi (~49–51 sn): sarı 'ingilizcecim.com' rozeti iki karakterin kafasının arkasında kalıyor, yazı 'gilizcecim.co' gibi okunuyor — rozeti karakterlerin üstüne/uzağına taşı (ya da karakterleri aşağı al), yüzlerle çakışmasın. 2) s12 'Bir hafta sonra aynı soru karşısında.' anlatımı yanlış yönlendiriyor: köprü sahnesinde aynı soru değil, yeni bir örnek ('The new bridge resulted in shorter journeys.') geliyor; anlatımı sahneye uydur (ör. 'Bir hafta sonra yeni köprü açıldı; artık kuralı biliyor.') ya da sahnede gerçekten aynı soru tipini göster. Bilgi doğru (MW + Dictionary.com: result in = sonuç doğurmak, result from = -den kaynaklanmak); süre 51,1 sn, 1080×1920, 8,4 MB, ses_kontrol temiz, stil tekrarı yok, kapak uygun.",
+    "mp4_sha_commit": "b2311554534109add3dfcb8b2fc048f0e0ada636",
+    "zaman": "2026-12-10 12:50",
+    "uygulanan": "kapanis rozeti yuzlerden uzaga tasindi (y=1010, kartlar yukari); s12 anlatimi \"Bir hafta sonra yeni köprü açıldı; artık kuralı biliyor.\" ; mp4 yeniden render edildi, sha degisti (8449957->8722298 bayt), kareler tarandi"
    }
   ]
  }
