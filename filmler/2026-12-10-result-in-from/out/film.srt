@@ -63,21 +63,25 @@ Sınav ipucu: neden başta ise in,
 sonuç başta ise from.
 
 17
-00:00:38,172 --> 00:00:40,714
-Bir hafta sonra aynı soru karşısında.
+00:00:38,172 --> 00:00:41,086
+Bir hafta sonra yeni köprü açıldı;
 
 18
-00:00:40,994 --> 00:00:43,609
-The new bridge resulted in shorter
+00:00:41,086 --> 00:00:42,543
+artık kuralı biliyor.
 
 19
-00:00:43,609 --> 00:00:44,045
-journeys.
+00:00:42,823 --> 00:00:45,438
+The new bridge resulted in shorter
 
 20
-00:00:44,325 --> 00:00:47,772
-Özetle: neden result in sonuç; sonuç
+00:00:45,438 --> 00:00:45,874
+journeys.
 
 21
-00:00:47,772 --> 00:00:49,496
+00:00:46,154 --> 00:00:49,602
+Özetle: neden result in sonuç; sonuç
+
+22
+00:00:49,602 --> 00:00:51,326
 result from neden.
