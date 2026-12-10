@@ -27,7 +27,8 @@ Referans eşleşmeleri (ipucu): scifi-toon ↔ cizgi.anilar / cizgilianilarimiz;
 ## (ARŞİV — 10 Aralık öncesi kurallar; yukarıdaki yeni sistemle çelişen her şey geçersiz)
 
 
-## GÜNCELLEME 9 Aralık 2026 (akşam) — ANLATIM: MANTIKLI HİKÂYE (Metin; tüm stillerden ÖNCE gelir)
+## ⚠️ 10 Aralık: Bu bölümün YERİNE sistem/ANLATIM_SABLONU.md geçer (hikâye yok, öğretmen anlatımı). Aşağısı arşiv.
+## (ARŞİV) GÜNCELLEME 9 Aralık 2026 (akşam) — ANLATIM: MANTIKLI HİKÂYE (Metin; tüm stillerden ÖNCE gelir)
 Metin: "Konuyu mantıklı, gündelik hayattan ya da tarihten bir olayı canlandırarak, hikâyelendirerek anlat. Ali Ayşe'ye ip uzatmış falan… saçmalık."
 - Her video **tek, mantıklı, gerçekçi bir sahne/olay** üzerine kurulur ve dilbilgisi o olayın içinde **doğal olarak** geçer. Önce olay, sonra kural.
 - Kaynak: (a) gündelik hayat — sınav sabahı, kayıp telefon, kafede sipariş karışıklığı, maç sonrası, iş görüşmesi, kargo gecikmesi, yurt odası; (b) tarih/gerçek olay — Titanik ("Had they seen the iceberg earlier…"), Apollo 13, Fleming'in penisilini, Pompeii, Türk tarihinden olaylar.
