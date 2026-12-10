@@ -1,0 +1,83 @@
+1
+00:00:00,500 --> 00:00:03,671
+Sınav sabahı metro durdu: sinyal arızası.
+
+2
+00:00:03,951 --> 00:00:06,719
+The signal failure resulted in a
+
+3
+00:00:06,719 --> 00:00:07,642
+long delay.
+
+4
+00:00:07,922 --> 00:00:12,115
+Neden, result in, sonuç. Yani yol
+
+5
+00:00:12,115 --> 00:00:12,814
+açmak.
+
+6
+00:00:13,094 --> 00:00:15,712
+The long delay resulted from a
+
+7
+00:00:15,712 --> 00:00:16,585
+signal failure.
+
+8
+00:00:16,865 --> 00:00:21,616
+Sonuç, result from, neden. Yani kaynaklanmak.
+
+9
+00:00:21,896 --> 00:00:23,960
+Ece sınava geç kaldı. Soru tam
+
+10
+00:00:23,960 --> 00:00:24,648
+bu tuzak.
+
+11
+00:00:24,928 --> 00:00:27,715
+Her failure resulted from lack of
+
+12
+00:00:27,715 --> 00:00:28,179
+sleep.
+
+13
+00:00:28,459 --> 00:00:32,154
+Başarısızlık sonuç. Sonuç başta olduğu için
+
+14
+00:00:32,154 --> 00:00:32,770
+from.
+
+15
+00:00:33,050 --> 00:00:35,955
+Sınav ipucu: neden başta ise in,
+
+16
+00:00:35,955 --> 00:00:37,892
+sonuç başta ise from.
+
+17
+00:00:38,172 --> 00:00:40,714
+Bir hafta sonra aynı soru karşısında.
+
+18
+00:00:40,994 --> 00:00:43,609
+The new bridge resulted in shorter
+
+19
+00:00:43,609 --> 00:00:44,045
+journeys.
+
+20
+00:00:44,325 --> 00:00:47,772
+Özetle: neden result in sonuç; sonuç
+
+21
+00:00:47,772 --> 00:00:49,496
+result from neden.
