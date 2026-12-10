@@ -1,4 +1,33 @@
-# ingilizcecim — İzinli stil listesi (Metin, 24 Kasım 2026)
+# ingilizcecim — İzinli stil listesi
+
+## ⚠️ YENİ SİSTEM 10 Aralık 2026 (Metin) — BU BÖLÜM AŞAĞIDAKİ HER ŞEYDEN ÖNCE GELİR
+Metin: "Benim sana attıklarımın stilleri hangileriyse o stilleri kullanmanı istiyorum." Son videolar her gün sıfırdan basit şekillerle çizildiği için kalitesizdi. **Bundan sonra yalnızca aşağıdaki 5 stil kullanılır; aşağıdaki eski stil listesi ARŞİVDİR, kullanılmaz.**
+
+### Kural: SIFIRDAN ÇİZİM YASAK — kütüphanenin hazır demosundan başla
+lemo-opuscar kütüphanesinde (`$LIB/styles/<stil>/`) her stilin `STYLE.md` (görsel dil), `DEMO.md` (çekim, ritim, hikâye yapısı) ve çalışan `demo/` kodu var (karakter çizimi, ışık, kamera, yazı tipleri hazır).
+1. `STYLE.md` ve `DEMO.md`'yi baştan sona oku.
+2. `demo/` klasörünü olduğu gibi `filmler/<film>/` içine kopyala. Karakter motorunu (chars.js vb.), sahne/ışık kodunu, kamera hareketlerini, yazı tiplerini **koru**; yalnızca hikâyeyi, sahneleri, replikleri, renkleri ve karakterlerin görünüşünü bizim konumuza göre değiştir. Zamanlamayı `ses/zaman.json`'a bağla (BULUT_LEMO.md sözleşmesi).
+3. Demo kalitesinin ALTINA düşme: sahne dolu, ışıklı, katmanlı; karakterler demo kadar ayrıntılı; kamera hareketi (yakın/geniş çekim, itme, kesme) var. Demoyu "basitleştirmek" yasak.
+4. Demo hikâyesini, karakterlerini, şakalarını kopyalama (DEMO.md'nin dediği gibi); dil bilgisini taşıyan kendi mantıklı hikâyemizi kur.
+
+### İzinli 5 stil (Metin'in referanslarından)
+| Stil (kütüphane) | Metin'in referansı | Nasıl kullanılır |
+|---|---|---|
+| `scifi-toon` | cizgi.anilar "Define Avcısı" (Dgr9CWFoeUO), cizgilianilarimiz (DgQCkw9sLcq) | Yetişkin çizgi film sitcom'u: kalın kontur, düz renk, iki karakterin diyaloğu, tepki yakın çekimleri. Bilim-kurgu öğelerini at; **Türk yetişkin karakterler** (öğrenci, öğretmen, esnaf, amca), çay ocağı, sınıf, kafe, sokak; sıcak oda ışığı. Dilbilgisi videolarının ana stili. |
+| `ipad-sketch` | koraygunes_md_phd (DgxA10OIDRP) | Krem tuval üzerinde canlı çizilen şema: başlık + küçük alt başlık, çerçeveli diyagram, yumuşak renkler. Kural karşılaştırması, zaman çizelgesi, "neden–sonuç" anlatımı için. |
+| `midcentury-toon` | onurhuseyinkocak.ai (Dgs4hWWTROu) | Sunucu karakter + büyük numaralı kartlar ("01/05"), kalın başlık, vurgulu altyazı. Liste tarzı videolar: "YDT'de en çok karışan 5 kalıp", "5 phrasal verb". |
+| `hd-2d` | Clue / fidelis (Dgp7G40MgwI), Segment Zero (DgVVKIItCu4) | Işıklı, gerçek 3B diyorama dünya içinde 2B karakterler, yüksek açı kamera, sıcak lamba ışıkları. Pixel sprite yerine `scifi-toon` tarzı çizgi karakter kullanılabilir. Kelimelerin Tarihçesi (tarihî mekânlar) için ana stil. |
+| `flat-space-explainer` | ayvalik.defteri (DgkOxHhN7xS) | Gece mavisi zemin, canlı düz vektör, büyük kalın başlıklar (üstü çizili kelime → doğrusu), kesit/ölçek anlatımı. "Yanlış → doğru" ve kelime kökü videoları için. |
+
+### Seçim
+- Son 3 videoda kullanılan stili seçme; 5 stil sırayla döner. Konuya en uygun olanı seç (yukarıdaki "Nasıl kullanılır").
+- `stil` alanına kütüphane adını aynen yaz (örn. `scifi-toon`).
+- Ortak: yazılar kalın ve net, anahtar kelime sarı/yeşil vurgulu; Türkçe harf yaması otomatik; 15+ kitle; mantıklı hikâye; müzik kuralı (aşağıdaki bölümler hâlâ geçerli).
+- Denetmen: videoyu stilin `poster.jpg`'si ve demosuyla karşılaştırır; belirgin şekilde daha basit/boş/özensizse DUZELT verir.
+
+---
+
+## (ARŞİV — 10 Aralık öncesi kurallar; yukarıdaki yeni sistemle çelişen her şey geçersiz)
 
 
 ## GÜNCELLEME 9 Aralık 2026 (akşam) — ANLATIM: MANTIKLI HİKÂYE (Metin; tüm stillerden ÖNCE gelir)
