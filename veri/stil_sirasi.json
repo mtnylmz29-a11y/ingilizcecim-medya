@@ -1,0 +1,26 @@
+{
+ "aciklama": "Metin 10 Aralık 2026: 'her gün aynı stil yaptın'. Günlük üretim stili BU SIRADAN alır: stiller[sonraki]. Video kuyruğa yazılınca sonraki+1 yapılır ve gecmis'e eklenir. Konuya hiç uymuyorsa bir sonrakiyle yer değiştirebilir (en çok 1 adım), ama son 10 videoda kullanılan stil asla seçilmez.",
+ "stiller": [
+  "scifi-toon",
+  "iso-infographic",
+  "comic-history",
+  "ipad-sketch",
+  "game-show",
+  "crayon-world",
+  "midcentury-toon",
+  "tilt-shift",
+  "urban-sketch",
+  "microgame",
+  "hd-2d",
+  "stick-explainer",
+  "impasto",
+  "paper-popup",
+  "flat-space-explainer",
+  "ukiyoe",
+  "desktop-flythrough",
+  "crayon-book",
+  "scratch-film"
+ ],
+ "sonraki": 0,
+ "gecmis": []
+}
