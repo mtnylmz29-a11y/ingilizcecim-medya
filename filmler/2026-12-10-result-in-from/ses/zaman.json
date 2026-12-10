@@ -1,0 +1,801 @@
+{
+ "dur": 76.184,
+ "satirlar": [
+  {
+   "id": "s01",
+   "dil": "tr",
+   "metin": "Sınav sabahı metro durdu. Anons: sinyal arızası. Bunu İngilizce nasıl söylersin?",
+   "t0": 0.5,
+   "t1": 11.111,
+   "kelimeler": [
+    {
+     "w": "Sınav",
+     "t0": 0.5,
+     "t1": 1.36
+    },
+    {
+     "w": "sabahı",
+     "t0": 1.36,
+     "t1": 2.02
+    },
+    {
+     "w": "metro",
+     "t0": 2.02,
+     "t1": 2.5
+    },
+    {
+     "w": "durdu.",
+     "t0": 2.5,
+     "t1": 3.16
+    },
+    {
+     "w": "Anons,",
+     "t0": 3.5,
+     "t1": 4.2
+    },
+    {
+     "w": "sinyal",
+     "t0": 4.46,
+     "t1": 4.96
+    },
+    {
+     "w": "arzası.",
+     "t0": 4.96,
+     "t1": 5.66
+    },
+    {
+     "w": "Bunu",
+     "t0": 6.22,
+     "t1": 6.6
+    },
+    {
+     "w": "İngilizce",
+     "t0": 6.6,
+     "t1": 7.46
+    },
+    {
+     "w": "nasıl",
+     "t0": 7.46,
+     "t1": 7.78
+    },
+    {
+     "w": "söylersin?",
+     "t0": 7.78,
+     "t1": 8.84
+    },
+    {
+     "w": "The",
+     "t0": 9.5,
+     "t1": 9.76
+    },
+    {
+     "w": "metro",
+     "t0": 9.76,
+     "t1": 10.28
+    },
+    {
+     "w": "stopped",
+     "t0": 10.28,
+     "t1": 10.96
+    },
+    {
+     "w": "the",
+     "t0": 10.96,
+     "t1": 11.3
+    },
+    {
+     "w": "morning",
+     "t0": 11.3,
+     "t1": 11.68
+    },
+    {
+     "w": "of",
+     "t0": 11.68,
+     "t1": 12.0
+    },
+    {
+     "w": "the",
+     "t0": 12.0,
+     "t1": 12.18
+    },
+    {
+     "w": "exam.",
+     "t0": 12.18,
+     "t1": 12.78
+    },
+    {
+     "w": "Announcement,",
+     "t0": 13.44,
+     "t1": 14.48
+    },
+    {
+     "w": "signal",
+     "t0": 14.9,
+     "t1": 15.28
+    },
+    {
+     "w": "error.",
+     "t0": 15.28,
+     "t1": 15.76
+    }
+   ],
+   "duyulan": "Sınav sabahı metro durdu. Anons, sinyal arzası. Bunu İngilizce nasıl söylersin? The metro stopped the morning of the exam. Announcement, signal error."
+  },
+  {
+   "id": "s02",
+   "dil": "en",
+   "metin": "The signal failure resulted in a long delay.",
+   "t0": 11.391,
+   "t1": 15.082,
+   "kelimeler": [
+    {
+     "w": "The",
+     "t0": 11.391,
+     "t1": 12.051
+    },
+    {
+     "w": "signal",
+     "t0": 12.051,
+     "t1": 12.591
+    },
+    {
+     "w": "failure",
+     "t0": 12.591,
+     "t1": 13.391
+    },
+    {
+     "w": "resulted",
+     "t0": 13.391,
+     "t1": 14.291
+    },
+    {
+     "w": "in",
+     "t0": 14.291,
+     "t1": 14.831
+    },
+    {
+     "w": "a",
+     "t0": 14.831,
+     "t1": 15.011
+    },
+    {
+     "w": "long",
+     "t0": 15.011,
+     "t1": 15.491
+    },
+    {
+     "w": "delay.",
+     "t0": 15.491,
+     "t1": 15.991
+    }
+   ],
+   "duyulan": "The signal failure resulted in a long delay."
+  },
+  {
+   "id": "s03",
+   "dil": "tr",
+   "metin": "Önce neden, sonra sonuç: neden, result in, sonuç. Yani yol açmak.",
+   "t0": 15.362,
+   "t1": 22.613,
+   "kelimeler": [
+    {
+     "w": "Önce",
+     "t0": 15.362,
+     "t1": 16.402
+    },
+    {
+     "w": "neden?",
+     "t0": 16.402,
+     "t1": 17.082
+    },
+    {
+     "w": "Sonra",
+     "t0": 17.662,
+     "t1": 18.302
+    },
+    {
+     "w": "sonuç.",
+     "t0": 18.302,
+     "t1": 19.102
+    },
+    {
+     "w": "Neden?",
+     "t0": 19.662,
+     "t1": 20.182
+    },
+    {
+     "w": "Resultin?",
+     "t0": 21.062,
+     "t1": 22.182
+    },
+    {
+     "w": "Sonuç.",
+     "t0": 22.782,
+     "t1": 23.542
+    },
+    {
+     "w": "Yani",
+     "t0": 24.062,
+     "t1": 24.662
+    },
+    {
+     "w": "yol",
+     "t0": 24.662,
+     "t1": 25.082
+    },
+    {
+     "w": "açmak.",
+     "t0": 25.082,
+     "t1": 25.642
+    }
+   ],
+   "duyulan": "Önce neden? Sonra sonuç. Neden? Resultin? Sonuç. Yani yol açmak."
+  },
+  {
+   "id": "s04",
+   "dil": "en",
+   "metin": "The long delay resulted from a signal failure.",
+   "t0": 22.893,
+   "t1": 26.384,
+   "kelimeler": [
+    {
+     "w": "The",
+     "t0": 22.893,
+     "t1": 23.453
+    },
+    {
+     "w": "long",
+     "t0": 23.453,
+     "t1": 23.893
+    },
+    {
+     "w": "delay",
+     "t0": 23.893,
+     "t1": 24.433
+    },
+    {
+     "w": "resulted",
+     "t0": 24.433,
+     "t1": 25.293
+    },
+    {
+     "w": "from",
+     "t0": 25.293,
+     "t1": 25.973
+    },
+    {
+     "w": "a",
+     "t0": 25.973,
+     "t1": 26.273
+    },
+    {
+     "w": "signal",
+     "t0": 26.273,
+     "t1": 26.653
+    },
+    {
+     "w": "failure.",
+     "t0": 26.653,
+     "t1": 27.273
+    }
+   ],
+   "duyulan": "The long delay resulted from a signal failure."
+  },
+  {
+   "id": "s05",
+   "dil": "tr",
+   "metin": "Yön tersine döndü: önce sonuç, result from, sonra neden. Yani kaynaklanmak.",
+   "t0": 26.664,
+   "t1": 32.915,
+   "kelimeler": [
+    {
+     "w": "Yön",
+     "t0": 26.664,
+     "t1": 27.464
+    },
+    {
+     "w": "tersine",
+     "t0": 27.464,
+     "t1": 28.224
+    },
+    {
+     "w": "döndü.",
+     "t0": 28.224,
+     "t1": 29.224
+    },
+    {
+     "w": "Önce",
+     "t0": 29.224,
+     "t1": 29.684
+    },
+    {
+     "w": "sonuç,",
+     "t0": 29.684,
+     "t1": 30.344
+    },
+    {
+     "w": "result",
+     "t0": 30.744,
+     "t1": 31.264
+    },
+    {
+     "w": "from",
+     "t0": 31.264,
+     "t1": 31.884
+    },
+    {
+     "w": "sonra",
+     "t0": 31.884,
+     "t1": 32.744
+    },
+    {
+     "w": "neden?",
+     "t0": 32.744,
+     "t1": 33.244
+    },
+    {
+     "w": "Yani",
+     "t0": 33.844,
+     "t1": 34.284
+    },
+    {
+     "w": "kaynaklanmak.",
+     "t0": 34.284,
+     "t1": 35.604
+    }
+   ],
+   "duyulan": "Yön tersine döndü. Önce sonuç, result from sonra neden? Yani kaynaklanmak."
+  },
+  {
+   "id": "s06",
+   "dil": "tr",
+   "metin": "Result in sonucu gösterir, result from nedeni gösterir.",
+   "t0": 33.365,
+   "t1": 37.416,
+   "kelimeler": [
+    {
+     "w": "Result",
+     "t0": 33.365,
+     "t1": 34.325
+    },
+    {
+     "w": "'in",
+     "t0": 34.325,
+     "t1": 34.525
+    },
+    {
+     "w": "sonucu",
+     "t0": 34.525,
+     "t1": 35.205
+    },
+    {
+     "w": "gösterir,",
+     "t0": 35.205,
+     "t1": 36.025
+    },
+    {
+     "w": "result",
+     "t0": 36.345,
+     "t1": 36.745
+    },
+    {
+     "w": "from",
+     "t0": 36.745,
+     "t1": 37.305
+    },
+    {
+     "w": "nedeni",
+     "t0": 37.305,
+     "t1": 38.205
+    },
+    {
+     "w": "gösterir.",
+     "t0": 38.205,
+     "t1": 39.005
+    }
+   ],
+   "duyulan": "Result 'in sonucu gösterir, result from nedeni gösterir."
+  },
+  {
+   "id": "s07",
+   "dil": "tr",
+   "metin": "Ece sınava geç kaldı. Sınavda tam bu tuzak çıkıyor.",
+   "t0": 37.696,
+   "t1": 42.187,
+   "kelimeler": [
+    {
+     "w": "Ece",
+     "t0": 37.696,
+     "t1": 38.536
+    },
+    {
+     "w": "sınava",
+     "t0": 38.536,
+     "t1": 39.576
+    },
+    {
+     "w": "geç",
+     "t0": 39.576,
+     "t1": 39.836
+    },
+    {
+     "w": "kaldı.",
+     "t0": 39.836,
+     "t1": 40.616
+    },
+    {
+     "w": "Sınavda",
+     "t0": 41.096,
+     "t1": 41.916
+    },
+    {
+     "w": "tam",
+     "t0": 41.916,
+     "t1": 42.356
+    },
+    {
+     "w": "bu",
+     "t0": 42.356,
+     "t1": 42.696
+    },
+    {
+     "w": "tuzak",
+     "t0": 42.696,
+     "t1": 43.236
+    },
+    {
+     "w": "çıkıyor.",
+     "t0": 43.236,
+     "t1": 43.836
+    }
+   ],
+   "duyulan": "Ece sınava geç kaldı. Sınavda tam bu tuzak çıkıyor."
+  },
+  {
+   "id": "s08",
+   "dil": "en",
+   "metin": "Her failure resulted from lack of sleep.",
+   "t0": 42.467,
+   "t1": 45.718,
+   "kelimeler": [
+    {
+     "w": "Her",
+     "t0": 42.467,
+     "t1": 43.207
+    },
+    {
+     "w": "failure",
+     "t0": 43.207,
+     "t1": 44.007
+    },
+    {
+     "w": "resulted",
+     "t0": 44.007,
+     "t1": 44.887
+    },
+    {
+     "w": "from",
+     "t0": 44.887,
+     "t1": 45.427
+    },
+    {
+     "w": "lack",
+     "t0": 45.427,
+     "t1": 45.767
+    },
+    {
+     "w": "of",
+     "t0": 45.767,
+     "t1": 46.027
+    },
+    {
+     "w": "sleep.",
+     "t0": 46.027,
+     "t1": 46.407
+    }
+   ],
+   "duyulan": "Her failure resulted from lack of sleep."
+  },
+  {
+   "id": "s09",
+   "dil": "tr",
+   "metin": "Başarısızlık sonuç, uykusuzluk neden. Sonuç önce geldiği için from.",
+   "t0": 45.998,
+   "t1": 52.049,
+   "kelimeler": [
+    {
+     "w": "Başarısızlık",
+     "t0": 45.998,
+     "t1": 47.798
+    },
+    {
+     "w": "sonuç,",
+     "t0": 47.798,
+     "t1": 48.718
+    },
+    {
+     "w": "uykusuzluk",
+     "t0": 49.018,
+     "t1": 50.318
+    },
+    {
+     "w": "neden?",
+     "t0": 50.318,
+     "t1": 50.738
+    },
+    {
+     "w": "Sonuç",
+     "t0": 51.458,
+     "t1": 52.318
+    },
+    {
+     "w": "önce",
+     "t0": 52.318,
+     "t1": 52.678
+    },
+    {
+     "w": "geldiği",
+     "t0": 52.678,
+     "t1": 53.638
+    },
+    {
+     "w": "için",
+     "t0": 53.638,
+     "t1": 54.018
+    },
+    {
+     "w": "from.",
+     "t0": 54.018,
+     "t1": 54.478
+    }
+   ],
+   "duyulan": "Başarısızlık sonuç, uykusuzluk neden? Sonuç önce geldiği için from."
+  },
+  {
+   "id": "s10",
+   "dil": "tr",
+   "metin": "Sınav ipucu: önce hangisi sonuç, hangisi neden, ona bak.",
+   "t0": 52.449,
+   "t1": 57.18,
+   "kelimeler": [
+    {
+     "w": "Sınav",
+     "t0": 52.449,
+     "t1": 53.389
+    },
+    {
+     "w": "ipucu,",
+     "t0": 53.389,
+     "t1": 54.489
+    },
+    {
+     "w": "önce",
+     "t0": 54.589,
+     "t1": 55.009
+    },
+    {
+     "w": "hangisi",
+     "t0": 55.009,
+     "t1": 55.829
+    },
+    {
+     "w": "sonuç,",
+     "t0": 55.829,
+     "t1": 56.469
+    },
+    {
+     "w": "hangisi",
+     "t0": 56.869,
+     "t1": 57.549
+    },
+    {
+     "w": "neden,",
+     "t0": 57.549,
+     "t1": 57.889
+    },
+    {
+     "w": "ona",
+     "t0": 58.429,
+     "t1": 58.709
+    },
+    {
+     "w": "bak!",
+     "t0": 58.709,
+     "t1": 59.029
+    }
+   ],
+   "duyulan": "Sınav ipucu, önce hangisi sonuç, hangisi neden, ona bak!"
+  },
+  {
+   "id": "s11",
+   "dil": "tr",
+   "metin": "Neden başta ise in, sonuç başta ise from.",
+   "t0": 57.46,
+   "t1": 61.47,
+   "kelimeler": [
+    {
+     "w": "Neden",
+     "t0": 57.46,
+     "t1": 58.26
+    },
+    {
+     "w": "başta",
+     "t0": 58.26,
+     "t1": 59.2
+    },
+    {
+     "w": "ise",
+     "t0": 59.2,
+     "t1": 59.52
+    },
+    {
+     "w": "in,",
+     "t0": 59.52,
+     "t1": 59.98
+    },
+    {
+     "w": "sonuç",
+     "t0": 60.6,
+     "t1": 61.32
+    },
+    {
+     "w": "başta",
+     "t0": 61.32,
+     "t1": 61.94
+    },
+    {
+     "w": "ise",
+     "t0": 61.94,
+     "t1": 62.28
+    },
+    {
+     "w": "from.",
+     "t0": 62.28,
+     "t1": 62.86
+    }
+   ],
+   "duyulan": "Neden başta ise in, sonuç başta ise from."
+  },
+  {
+   "id": "s12",
+   "dil": "tr",
+   "metin": "Bir hafta sonra Ece aynı soruyu karşısında buluyor.",
+   "t0": 61.75,
+   "t1": 65.801,
+   "kelimeler": [
+    {
+     "w": "Bir",
+     "t0": 61.75,
+     "t1": 62.49
+    },
+    {
+     "w": "hafta",
+     "t0": 62.49,
+     "t1": 63.09
+    },
+    {
+     "w": "sonra",
+     "t0": 63.09,
+     "t1": 63.51
+    },
+    {
+     "w": "Ece",
+     "t0": 63.51,
+     "t1": 64.43
+    },
+    {
+     "w": "aynı",
+     "t0": 64.43,
+     "t1": 65.03
+    },
+    {
+     "w": "soruyu",
+     "t0": 65.03,
+     "t1": 65.65
+    },
+    {
+     "w": "karşısında",
+     "t0": 65.65,
+     "t1": 66.67
+    },
+    {
+     "w": "buluyor.",
+     "t0": 66.67,
+     "t1": 67.17
+    }
+   ],
+   "duyulan": "Bir hafta sonra Ece aynı soruyu karşısında buluyor."
+  },
+  {
+   "id": "s13",
+   "dil": "en",
+   "metin": "The new bridge resulted in shorter journeys.",
+   "t0": 66.081,
+   "t1": 69.132,
+   "kelimeler": [
+    {
+     "w": "The",
+     "t0": 66.081,
+     "t1": 66.501
+    },
+    {
+     "w": "new",
+     "t0": 66.501,
+     "t1": 66.901
+    },
+    {
+     "w": "bridge",
+     "t0": 66.901,
+     "t1": 67.361
+    },
+    {
+     "w": "resulted",
+     "t0": 67.361,
+     "t1": 68.161
+    },
+    {
+     "w": "in",
+     "t0": 68.161,
+     "t1": 68.641
+    },
+    {
+     "w": "shorter",
+     "t0": 68.641,
+     "t1": 69.181
+    },
+    {
+     "w": "journeys.",
+     "t0": 69.181,
+     "t1": 69.881
+    }
+   ],
+   "duyulan": "The new bridge resulted in shorter journeys."
+  },
+  {
+   "id": "s14",
+   "dil": "tr",
+   "metin": "Özetle: neden result in sonuç; sonuç result from neden.",
+   "t0": 69.412,
+   "t1": 74.584,
+   "kelimeler": [
+    {
+     "w": "Özetle",
+     "t0": 69.412,
+     "t1": 70.292
+    },
+    {
+     "w": "neden",
+     "t0": 70.292,
+     "t1": 71.052
+    },
+    {
+     "w": "rezaltın",
+     "t0": 71.052,
+     "t1": 72.692
+    },
+    {
+     "w": "sonuç?",
+     "t0": 72.692,
+     "t1": 73.512
+    },
+    {
+     "w": "Sonuç",
+     "t0": 73.812,
+     "t1": 74.772
+    },
+    {
+     "w": "rezaltı",
+     "t0": 74.772,
+     "t1": 75.952
+    },
+    {
+     "w": "neden?",
+     "t0": 75.952,
+     "t1": 76.432
+    }
+   ],
+   "duyulan": "Özetle neden rezaltın sonuç? Sonuç rezaltı neden?"
+  }
+ ],
+ "uyarilar": []
+}
