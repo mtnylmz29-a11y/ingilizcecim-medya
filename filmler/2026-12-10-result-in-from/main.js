@@ -155,9 +155,9 @@ function sEnd(t, s) {
   g.fillStyle = NAVY; g.fillRect(0, 0, W, H);
   const k = (a, b) => seg(t, T0('s14') + a, T0('s14') + b);
   chip('Özetle', 540, 340, k(-.2, .2), GOLD, INK, 56);
-  pop(540, 620, k(.2, .7), () => { shape(rr(-440, -110, 880, 220, 40), TEAL, 8); txt('neden  result IN  sonuç', 0, -22, 60, '#fff'); txt('yol açmak', 0, 52, 46, CREAM); });
-  pop(540, 900, k(1.2, 1.7), () => { shape(rr(-440, -110, 880, 220, 40), CORAL, 8); txt('sonuç  result FROM  neden', 0, -22, 60, '#fff'); txt('kaynaklanmak', 0, 52, 46, CREAM); });
-  pop(540, 1150, seg(t, T1('s14') - .4, T1('s14') + .1), () => { shape(rr(-360, -64, 720, 128, 40), GOLD, 8); txt('ingilizcecim.com', 0, 5, 70, INK); });
+  pop(540, 560, k(.2, .7), () => { shape(rr(-440, -110, 880, 220, 40), TEAL, 8); txt('neden  result IN  sonuç', 0, -22, 60, '#fff'); txt('yol açmak', 0, 52, 46, CREAM); });
+  pop(540, 800, k(1.2, 1.7), () => { shape(rr(-440, -110, 880, 220, 40), CORAL, 8); txt('sonuç  result FROM  neden', 0, -22, 60, '#fff'); txt('kaynaklanmak', 0, 52, 46, CREAM); });
+  pop(540, 1010, seg(t, T1('s14') - .4, T1('s14') + .1), () => { shape(rr(-360, -64, 720, 128, 40), GOLD, 8); txt('ingilizcecim.com', 0, 5, 70, INK); });
   person(300, 1470, .75, t, { col: CORAL, mood: 'happy', arm: .9, tk: talk(t, ['s14']) }); person(790, 1470, .75, t, { col: TEAL, hair: '#6b3b1d', flip: -1, seed: 2, mood: 'happy' });
 }
 
