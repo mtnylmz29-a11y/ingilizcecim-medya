@@ -1,20 +1,18 @@
 {
  "satirlar": [
-  {"id": "s01", "dil": "tr", "metin": "Sınav sabahı metro durdu. Anons: sinyal arızası. Bunu İngilizce nasıl söylersin?"},
+  {"id": "s01", "dil": "tr", "metin": "Sınav sabahı metro durdu: sinyal arızası."},
   {"id": "s02", "dil": "en", "metin": "The signal failure resulted in a long delay."},
-  {"id": "s03", "dil": "tr", "metin": "Önce neden, sonra sonuç: neden, result in, sonuç. Yani yol açmak.", "okunus": "Önce neden, sonra sonuç: neden, rizalt in, sonuç. Yani yol açmak."},
+  {"id": "s03", "dil": "tr", "metin": "Neden, result in, sonuç. Yani yol açmak.", "okunus": "Neden, rizalt in, sonuç. Yani yol açmak."},
   {"id": "s04", "dil": "en", "metin": "The long delay resulted from a signal failure."},
-  {"id": "s05", "dil": "tr", "metin": "Yön tersine döndü: önce sonuç, result from, sonra neden. Yani kaynaklanmak.", "okunus": "Yön tersine döndü: önce sonuç, rizalt from, sonra neden. Yani kaynaklanmak."},
-  {"id": "s06", "dil": "tr", "metin": "Result in sonucu gösterir, result from nedeni gösterir.", "okunus": "Rizalt in sonucu gösterir, rizalt from nedeni gösterir."},
-  {"id": "s07", "dil": "tr", "metin": "Ece sınava geç kaldı. Sınavda tam bu tuzak çıkıyor."},
+  {"id": "s05", "dil": "tr", "metin": "Sonuç, result from, neden. Yani kaynaklanmak.", "okunus": "Sonuç, rizalt from, neden. Yani kaynaklanmak."},
+  {"id": "s07", "dil": "tr", "metin": "Ece sınava geç kaldı. Soru tam bu tuzak."},
   {"id": "s08", "dil": "en", "metin": "Her failure resulted from lack of sleep.", "okunus": "Her failure resulted from lack of sleep."},
-  {"id": "s09", "dil": "tr", "metin": "Başarısızlık sonuç, uykusuzluk neden. Sonuç önce geldiği için from."},
-  {"id": "s10", "dil": "tr", "metin": "Sınav ipucu: önce hangisi sonuç, hangisi neden, ona bak."},
-  {"id": "s11", "dil": "tr", "metin": "Neden başta ise in, sonuç başta ise from.", "okunus": "Neden başta ise in, sonuç başta ise from."},
-  {"id": "s12", "dil": "tr", "metin": "Bir hafta sonra Ece aynı soruyu karşısında buluyor."},
+  {"id": "s09", "dil": "tr", "metin": "Başarısızlık sonuç. Sonuç başta olduğu için from."},
+  {"id": "s11", "dil": "tr", "metin": "Sınav ipucu: neden başta ise in, sonuç başta ise from.", "okunus": "Sınav ipucu: neden başta ise in, sonuç başta ise from."},
+  {"id": "s12", "dil": "tr", "metin": "Bir hafta sonra aynı soru karşısında."},
   {"id": "s13", "dil": "en", "metin": "The new bridge resulted in shorter journeys."},
   {"id": "s14", "dil": "tr", "metin": "Özetle: neden result in sonuç; sonuç result from neden.", "okunus": "Özetle: neden rizalt in sonuç; sonuç rizalt from neden."}
  ],
  "bas": 0.5, "ara": 0.28, "son": 1.6,
- "araliklar": {"s06": 0.45, "s10": 0.4}
+ "araliklar": {}
 }
