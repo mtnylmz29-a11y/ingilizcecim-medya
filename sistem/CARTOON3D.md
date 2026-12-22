@@ -59,8 +59,14 @@
    - `audio-halic\halic_audio.py`'yi kopyala ve bölümleri satır zamanlarına göre düzenle. Becerinin sentez bandını kullanır (tuba, fife, ıslık korosu, trampet, zil).
    - Ses −16 LUFS; müzik konuşma altında −9 dB kısılır.
    - Çalıştır: `E:\ingilizcecim\venv\Scripts\python audio-<ad>\<ad>_audio.py <film>\ses` → `out\<ad>\mix.wav`.
-7. **Render:** `npx remotion render src/index.ts <Ad>Short out/<ad>/video.mp4 --codec h264 --crf 16 --scale 1.3333 --gl angle --browser-executable "C:/Program Files/Google/Chrome/Application/chrome.exe"`
-   - Ardından ffmpeg ile 1080×1920'ye indir, mix.wav'ı ekle (`-map 0:v:0 -map 1:a:0`), AAC, <50 MB.
+7. **Render (parça parça, zorunlu):** `sh scripts/render-chunks.sh <Ad>Short out/<ad> 0-224 225-449 450-674 ...`
+   - 225 karelik parçalar, `--concurrency 3`, 2K ölçek. Script sonunda parçaları `video.mp4` olarak birleştirir.
+   - Tek seferde render olmaz: Chrome'un GPU süreci her karede bellek sızdırıyor (170. karede 19 GB).
+   - Varsayılan 8 sekme WebGL'i açamıyor ve zaman aşımına düşüyor.
+   - Parça başı ~8 dk; 59 sn'lik video ~50 dk.
+   - Ardından ffmpeg ile 1080×1920'ye indir ve mix.wav'ı ekle (`-map 0:v:0 -map 1:a:0`), AAC.
+   - Ses −14 LUFS için: `-af "volume=2dB,alimiter=limit=0.89"`.
+   - Boyut <50 MB: `-crf 20 -maxrate 5.5M` ile ~30 MB çıkar.
 8. **Teslim:** `gunler\<tarih>\` altına şunları koy:
    - `<ad>.mp4`, `<ad>_kapak.jpg`, `<ad>_kareler.jpg` (8 kare), `<ad>.srt`, `<ad>_kaynak.md`
    - Kapak: en dolu kare + büyük başlık, ortadaki 1080×1350 alanında.
