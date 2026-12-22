@@ -1,0 +1,47 @@
+1
+00:00:00,200 --> 00:00:04,511
+1453'te bir ordu, gemilerini denize değil, tepeye sürdü.
+
+2
+00:00:04,631 --> 00:00:09,802
+İstanbul kuşatılmış; Bizans, Haliç'in ağzına dev bir zincir germiş.
+
+3
+00:00:09,922 --> 00:00:13,934
+Osmanlı gemileri zincire dayanıyor ama Haliç'e giremiyor.
+
+4
+00:00:14,054 --> 00:00:19,205
+Herkes bu iş bitti diyor; Sultan Mehmed ise haritaya bakıp tepeyi gösteriyor.
+
+5
+00:00:19,325 --> 00:00:24,017
+Askerler Galata'nın arkasındaki tepeye kütükler diziyor ve onları yağlıyor.
+
+6
+00:00:24,137 --> 00:00:28,169
+22 Nisan'da gemiler karadan kayarak Haliç'e iniyor.
+
+7
+00:00:28,419 --> 00:00:32,419
+Despite the chain, the ships entered the Golden Horn.
+
+8
+00:00:32,539 --> 00:00:36,099
+Despite'tan sonra isim gelir: the chain.
+
+9
+00:00:36,349 --> 00:00:40,629
+Although there was a chain, the ships entered the Golden Horn.
+
+10
+00:00:40,749 --> 00:00:44,630
+Although'dan sonra ise tam bir cümle gelir: there was a chain.
+
+11
+00:00:44,750 --> 00:00:53,110
+YDT tuzağı: Despite there was a chain yanlış; despite'tan sonra özne ve fiil gelmez.
+
+12
+00:00:53,410 --> 00:00:57,690
+Zincir gemileri durduramadı; sen de bu tuzağa takılma!
