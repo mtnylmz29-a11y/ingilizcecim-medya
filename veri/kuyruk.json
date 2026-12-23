@@ -1684,14 +1684,14 @@
   ],
   "senaryo": "veri/senaryolar/2026-12-23.md",
   "onerilen_dilim": "20:30",
-  "durum": "denetimde",
+  "durum": "onaylandi",
   "not": "Düzeltme turu 1: anlatım kısaltıldı (116.4→87.6 sn, tempo 1.18 aynı), quiz (a) kartı yukarı alındı (yüz görünür), s06 yeniden üretildi (\"her\" net).",
   "denetim_turu": 1,
   "denetim": {
    "denetci": "Denetmen",
-   "sonuc": "DUZELT",
-   "notlar": "[Denetmen] 1) SÜRE: video 116.4 sn; senaryodaki sure 90 sn ve üst sınır 90 sn. Tempoyu daha da hızlandırma (1.18 zaten sınırda); seslendirmeyi kısalt: tekrarları at (ör. s01'de 'İki çevirisi var' ekrandaki iki satır zaten gösteriyor; s16-s17 parçalama anlatımını tek cümleye indir: 'I özne, will ya da am yardımcı fiil, call fiilin yalın hâli'; s18-s19 olumsuz/soru/özne değişimini ekranda göster, anlatıcı yalnızca 'Olumsuzda not, soruda yardımcı fiil başa geçer; özne değişince yalnızca am/is/are değişir' desin; s26'yı tek cümleye indir). 7 adımın hepsi ve 3 sn duraklamalar korunarak ≤90 sn olmalı. 2) YÜZ KAPANIYOR: kontrol sorusu (a) 'I ___ get it!' kartı (≈80-87 sn) kanepedeki öğrencinin başını/yüzünü örtüyor; kartı yukarı al ya da kamerayı/karakteri aşağı kaydır, yüz tamamen görünür olsun. 3) SES kontrolü: s06 'Oh, I'll call her now.' Whisper 'I'll call for now' duydu; 'her' net okunuyor mu dinle, gerekirse satırı yeniden üret. Diğerleri (senaryo uyumu, renk kodu, Türkçe harfler, kapak, stil sırası, bilgi) uygun.",
-   "zaman": "2026-12-23 12:57 (TSİ)"
+   "sonuc": "GECTI",
+   "notlar": "2. tur: önceki 3 madde uygulanmış. 1) Süre 87.6 sn (≤90), 1080×1920, 13.5 MB, mp4 yeni. 2) Kontrol sorusu (a) kartı üstte, öğrencinin yüzü tamamen görünür; (a) ve (b)'de 3 sn geri sayım var. 3) s06 'Oh, I'll call her right now.' Whisper 'her' duyuyor; ses_kontrol temiz (27 satır). Küçük not: s06'ya 'right' eklenmiş (senaryo: 'call her now') — anlam aynı, DUZELT gerektirmez.",
+   "zaman": "2026-12-23 13:33 (TSİ)"
   },
   "duzeltme_gecmisi": [
    {
@@ -1699,6 +1699,7 @@
     "zaman": "23 Aralık 13:35",
     "uygulandi": "23 Aralık 13:35"
    }
-  ]
+  ],
+  "onay": "otomatik (Denetmen, 2026-12-23 13:33 (TSİ))"
  }
 ]
