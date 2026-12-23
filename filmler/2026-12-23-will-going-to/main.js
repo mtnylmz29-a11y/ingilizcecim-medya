@@ -147,8 +147,8 @@ const tOS = wt('s07', 'Öğleden', 0, .86);             // "Öğleden sonra" →
 const tRem = wt('s07', 'hatırlatıcı', 0, .3);          // hatırlatıcı yakın plan
 const tSame = wt('s11', 'Aynı', 0, .72);               // tahmin paneli
 const tAns1 = T0('s11'), tAns2 = wt('s11', 'İkincide', 0, .3);
-const tNeg = T0('s18'), tSoru = wt('s18', 'Soru', 0, .52);
-const tAm = wt('s19', 'am', 1, .55), tShe = wt('s19', 'she', 0, .7), tThey = wt('s19', 'they', 0, .82);
+const tNeg = T0('s18'), tSoru = wt('s18', 'soruda', 0, .5);
+const tAm = wt('s19', 'am', 0, .5), tShe = wt('s19', 'is', 0, .68), tThey = wt('s19', 'are', 0, .82);
 const tSlide = wt('s23', 'Bardak', 0, .25);
 const SC = [
   ['open', 0, T0('s05') - .05],
@@ -379,15 +379,15 @@ SH.quizA = (t, tq) => {
   if (up < .5) person(Dz(t, { x: 640, y: 1150, sit: 1, face: -1, look: [.6, -.2], brow: .3, holdR: 'phone', armR: { h: [70, 80], bend: 30 } }));
   else person(Dz(t, { x: lerp(640, 520, ss(seg(tq, T0('s22') + .3, T1('s22') + .8))), y: 1190, face: -1, look: [.5, 0], armR: { h: [110, -40], bend: 30 }, mouth: Dz(t).mouth }));
   // soru kartı
-  card(70, 270, 880, 330, { s: back(seg(t, T0('s21') + .3, T0('s21') + .55), 2) });
+  card(70, 245, 880, 235, { s: back(seg(t, T0('s21') + .3, T0('s21') + .55), 2) });
   const done = t >= T0('s22') - .05;
-  if (!done) { T('I ___ get it!', 510, 350, `400 76px ${TF}`, '#fff', { ow: 12 }); }
-  else { const s = back(seg(t, T0('s22') - .05, T0('s22') + .2), 2); reset(); push(); translate(510, 350); scale(s); text("I'll get it!", 0, 0, { font: `400 76px ${TF}`, fill: C.ok, outlineW: 12 }); pop(); }
+  if (!done) { T('I ___ get it!', 510, 305, `400 76px ${TF}`, '#fff', { ow: 12 }); }
+  else { const s = back(seg(t, T0('s22') - .05, T0('s22') + .2), 2); reset(); push(); translate(510, 305); scale(s); text("I'll get it!", 0, 0, { font: `400 76px ${TF}`, fill: C.ok, outlineW: 12 }); pop(); }
   const oa = done ? C.ok : '#fff';
-  chip("A) 'll", 330, 480, done ? C.ok : C.yf, { size: 48, glow: done ? .8 : 0 });
-  chip("B) 'm going to", 640, 480, done ? '#8a84a0' : C.gt, { size: 48, a: done ? .6 : 1 });
+  chip("A) 'll", 330, 405, done ? C.ok : C.yf, { size: 48, glow: done ? .8 : 0 });
+  chip("B) 'm going to", 640, 405, done ? '#8a84a0' : C.gt, { size: 48, a: done ? .6 : 1 });
   countdown(t, T1('s21') + .05, T0('s22') - .05, 860, 640);
-  if (done) { const s = back(seg(t, T0('s22') + .4, T0('s22') + .65), 2); reset(); push(); translate(510, 680); scale(s); shape(rr(-200, -40, 400, 80, 18), { fill: '#fff', lw: 6 }); text('Karar o an.', 0, 3, { font: `700 46px ${SF}`, fill: INK }); pop(); }
+  if (done) { const s = back(seg(t, T0('s22') + .4, T0('s22') + .65), 2); reset(); push(); translate(510, 1390); scale(s); shape(rr(-200, -40, 400, 80, 18), { fill: '#fff', lw: 6 }); text('Karar o an.', 0, 3, { font: `700 46px ${SF}`, fill: INK }); pop(); }
 };
 // 9) Kontrol sorusu (b): bardak kenara kayıyor
 SH.quizB = (t, tq) => {
