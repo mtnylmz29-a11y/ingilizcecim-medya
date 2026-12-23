@@ -1,0 +1,566 @@
+{
+ "dur": 54.14,
+ "satirlar": [
+  {
+   "id": "s01",
+   "dil": "tr",
+   "metin": "Yıl 1453. Bir ordu, gemilerini denizden değil, karadan yürütüyor.",
+   "t0": 0.4,
+   "t1": 7.6,
+   "kelimeler": [
+    {
+     "w": "Yıl",
+     "t0": 0.4,
+     "t1": 1.06
+    },
+    {
+     "w": "1453,",
+     "t0": 1.06,
+     "t1": 2.28
+    },
+    {
+     "w": "bir",
+     "t0": 2.94,
+     "t1": 3.18
+    },
+    {
+     "w": "ordu",
+     "t0": 3.18,
+     "t1": 3.72
+    },
+    {
+     "w": "gemilerini",
+     "t0": 3.72,
+     "t1": 4.86
+    },
+    {
+     "w": "denizden",
+     "t0": 4.86,
+     "t1": 5.48
+    },
+    {
+     "w": "değil,",
+     "t0": 5.48,
+     "t1": 5.78
+    },
+    {
+     "w": "karadan",
+     "t0": 6.2,
+     "t1": 6.84
+    },
+    {
+     "w": "yürütüyor.",
+     "t0": 6.84,
+     "t1": 7.38
+    }
+   ],
+   "duyulan": "Yıl 1453, bir ordu gemilerini denizden değil, karadan yürütüyor."
+  },
+  {
+   "id": "s02",
+   "dil": "tr",
+   "metin": "Çünkü Haliç'in girişinde dev bir zincir var.",
+   "t0": 7.75,
+   "t1": 11.01,
+   "kelimeler": [
+    {
+     "w": "Çünkü",
+     "t0": 7.75,
+     "t1": 8.29
+    },
+    {
+     "w": "Halic",
+     "t0": 8.29,
+     "t1": 8.79
+    },
+    {
+     "w": "'in",
+     "t0": 8.79,
+     "t1": 8.95
+    },
+    {
+     "w": "girişinde",
+     "t0": 8.95,
+     "t1": 9.55
+    },
+    {
+     "w": "Dave",
+     "t0": 9.55,
+     "t1": 9.93
+    },
+    {
+     "w": "bir",
+     "t0": 9.93,
+     "t1": 10.17
+    },
+    {
+     "w": "zincir",
+     "t0": 10.17,
+     "t1": 10.63
+    },
+    {
+     "w": "var.",
+     "t0": 10.63,
+     "t1": 10.79
+    }
+   ],
+   "duyulan": "Çünkü Halic 'in girişinde Dave bir zincir var."
+  },
+  {
+   "id": "s03",
+   "dil": "tr",
+   "metin": "Sultan Mehmed tepeyi gösteriyor; gemiler yağlı kütüklerin üstünden Haliç'e iniyor.",
+   "t0": 11.16,
+   "t1": 17.12,
+   "kelimeler": [
+    {
+     "w": "Sultan",
+     "t0": 11.16,
+     "t1": 11.7
+    },
+    {
+     "w": "Mehmet",
+     "t0": 11.7,
+     "t1": 12.38
+    },
+    {
+     "w": "tepeyi",
+     "t0": 12.38,
+     "t1": 12.82
+    },
+    {
+     "w": "gösteriyor.",
+     "t0": 12.82,
+     "t1": 13.44
+    },
+    {
+     "w": "Gemiler",
+     "t0": 13.84,
+     "t1": 14.5
+    },
+    {
+     "w": "yağlı",
+     "t0": 14.5,
+     "t1": 14.96
+    },
+    {
+     "w": "kütüklerin",
+     "t0": 14.96,
+     "t1": 15.46
+    },
+    {
+     "w": "üstünden",
+     "t0": 15.46,
+     "t1": 16.02
+    },
+    {
+     "w": "hal",
+     "t0": 16.02,
+     "t1": 16.32
+    },
+    {
+     "w": "içe",
+     "t0": 16.32,
+     "t1": 16.58
+    },
+    {
+     "w": "iniyor.",
+     "t0": 16.58,
+     "t1": 16.9
+    }
+   ],
+   "duyulan": "Sultan Mehmet tepeyi gösteriyor. Gemiler yağlı kütüklerin üstünden hal içe iniyor."
+  },
+  {
+   "id": "s04",
+   "dil": "tr",
+   "metin": "Zincire rağmen gemiler Haliç'e girdi. Bunu İngilizcede iki yolla söyleriz.",
+   "t0": 17.42,
+   "t1": 23.5,
+   "kelimeler": [
+    {
+     "w": "Zincire",
+     "t0": 17.42,
+     "t1": 18.26
+    },
+    {
+     "w": "rağmen",
+     "t0": 18.26,
+     "t1": 18.82
+    },
+    {
+     "w": "gemiler",
+     "t0": 18.82,
+     "t1": 19.46
+    },
+    {
+     "w": "halice",
+     "t0": 19.46,
+     "t1": 19.96
+    },
+    {
+     "w": "girdi.",
+     "t0": 19.96,
+     "t1": 20.34
+    },
+    {
+     "w": "Bunu",
+     "t0": 20.9,
+     "t1": 21.22
+    },
+    {
+     "w": "İngilizce",
+     "t0": 21.22,
+     "t1": 21.84
+    },
+    {
+     "w": "de",
+     "t0": 21.84,
+     "t1": 22.0
+    },
+    {
+     "w": "iki",
+     "t0": 22.0,
+     "t1": 22.26
+    },
+    {
+     "w": "yolla",
+     "t0": 22.26,
+     "t1": 22.58
+    },
+    {
+     "w": "söyleriz.",
+     "t0": 22.58,
+     "t1": 23.28
+    }
+   ],
+   "duyulan": "Zincire rağmen gemiler halice girdi. Bunu İngilizce de iki yolla söyleriz."
+  },
+  {
+   "id": "s05",
+   "dil": "en",
+   "metin": "Despite the chain, the ships entered the Golden Horn.",
+   "t0": 23.85,
+   "t1": 27.57,
+   "kelimeler": [
+    {
+     "w": "Despite",
+     "t0": 23.85,
+     "t1": 24.47
+    },
+    {
+     "w": "the",
+     "t0": 24.47,
+     "t1": 24.81
+    },
+    {
+     "w": "chain,",
+     "t0": 24.81,
+     "t1": 25.19
+    },
+    {
+     "w": "the",
+     "t0": 25.61,
+     "t1": 25.69
+    },
+    {
+     "w": "ships",
+     "t0": 25.69,
+     "t1": 25.99
+    },
+    {
+     "w": "entered",
+     "t0": 25.99,
+     "t1": 26.47
+    },
+    {
+     "w": "the",
+     "t0": 26.47,
+     "t1": 26.67
+    },
+    {
+     "w": "golden",
+     "t0": 26.67,
+     "t1": 26.97
+    },
+    {
+     "w": "horn.",
+     "t0": 26.97,
+     "t1": 27.35
+    }
+   ],
+   "duyulan": "Despite the chain, the ships entered the golden horn."
+  },
+  {
+   "id": "s06",
+   "dil": "en",
+   "metin": "Although there was a chain, the ships entered the Golden Horn.",
+   "t0": 27.97,
+   "t1": 31.91,
+   "kelimeler": [
+    {
+     "w": "Although",
+     "t0": 27.97,
+     "t1": 28.49
+    },
+    {
+     "w": "there",
+     "t0": 28.49,
+     "t1": 28.75
+    },
+    {
+     "w": "was",
+     "t0": 28.75,
+     "t1": 29.03
+    },
+    {
+     "w": "a",
+     "t0": 29.03,
+     "t1": 29.23
+    },
+    {
+     "w": "chain,",
+     "t0": 29.23,
+     "t1": 29.65
+    },
+    {
+     "w": "the",
+     "t0": 30.05,
+     "t1": 30.15
+    },
+    {
+     "w": "ships",
+     "t0": 30.15,
+     "t1": 30.41
+    },
+    {
+     "w": "entered",
+     "t0": 30.41,
+     "t1": 30.87
+    },
+    {
+     "w": "the",
+     "t0": 30.87,
+     "t1": 31.09
+    },
+    {
+     "w": "Golden",
+     "t0": 31.09,
+     "t1": 31.33
+    },
+    {
+     "w": "Horn.",
+     "t0": 31.33,
+     "t1": 31.69
+    }
+   ],
+   "duyulan": "Although there was a chain, the ships entered the Golden Horn."
+  },
+  {
+   "id": "s07",
+   "dil": "tr",
+   "metin": "İkisi de aynı anlama geliyor: rağmen. Peki, aralarındaki fark ne?",
+   "t0": 32.26,
+   "t1": 37.66,
+   "kelimeler": [
+    {
+     "w": "İkisi",
+     "t0": 32.26,
+     "t1": 32.86
+    },
+    {
+     "w": "de",
+     "t0": 32.86,
+     "t1": 33.0
+    },
+    {
+     "w": "aynı",
+     "t0": 33.0,
+     "t1": 33.32
+    },
+    {
+     "w": "anlama",
+     "t0": 33.32,
+     "t1": 33.76
+    },
+    {
+     "w": "geliyor,",
+     "t0": 33.76,
+     "t1": 34.08
+    },
+    {
+     "w": "rağmen.",
+     "t0": 34.54,
+     "t1": 35.14
+    },
+    {
+     "w": "Peki",
+     "t0": 35.66,
+     "t1": 35.98
+    },
+    {
+     "w": "aralarındaki",
+     "t0": 35.98,
+     "t1": 36.88
+    },
+    {
+     "w": "fark",
+     "t0": 36.88,
+     "t1": 37.14
+    },
+    {
+     "w": "ne?",
+     "t0": 37.14,
+     "t1": 37.44
+    }
+   ],
+   "duyulan": "İkisi de aynı anlama geliyor, rağmen. Peki aralarındaki fark ne?"
+  },
+  {
+   "id": "s08",
+   "dil": "tr",
+   "metin": "Despite'tan sonra isim gelir: the chain. Ya da fiilin -ing hâli.",
+   "t0": 40.06,
+   "t1": 45.94,
+   "kelimeler": [
+    {
+     "w": "Despiteten",
+     "t0": 40.06,
+     "t1": 41.08
+    },
+    {
+     "w": "sonra",
+     "t0": 41.08,
+     "t1": 41.44
+    },
+    {
+     "w": "isim",
+     "t0": 41.44,
+     "t1": 42.0
+    },
+    {
+     "w": "gelir,",
+     "t0": 42.0,
+     "t1": 42.26
+    },
+    {
+     "w": "the",
+     "t0": 42.78,
+     "t1": 42.98
+    },
+    {
+     "w": "chain",
+     "t0": 42.98,
+     "t1": 43.3
+    },
+    {
+     "w": "ya",
+     "t0": 43.3,
+     "t1": 44.0
+    },
+    {
+     "w": "da",
+     "t0": 44.0,
+     "t1": 44.2
+    },
+    {
+     "w": "feelin",
+     "t0": 44.2,
+     "t1": 44.86
+    },
+    {
+     "w": "inc",
+     "t0": 44.86,
+     "t1": 45.28
+    },
+    {
+     "w": "hali.",
+     "t0": 45.28,
+     "t1": 45.72
+    }
+   ],
+   "duyulan": "Despiteten sonra isim gelir, the chain ya da feelin inc hali."
+  },
+  {
+   "id": "s09",
+   "dil": "tr",
+   "metin": "Although'dan sonra tam bir cümle gelir, öznesi ve fiiliyle: there was a chain.",
+   "t0": 46.24,
+   "t1": 51.94,
+   "kelimeler": [
+    {
+     "w": "Olduğdan",
+     "t0": 46.24,
+     "t1": 47.18
+    },
+    {
+     "w": "sonra",
+     "t0": 47.18,
+     "t1": 47.46
+    },
+    {
+     "w": "tam",
+     "t0": 47.46,
+     "t1": 47.82
+    },
+    {
+     "w": "bir",
+     "t0": 47.82,
+     "t1": 48.04
+    },
+    {
+     "w": "cümle",
+     "t0": 48.04,
+     "t1": 48.38
+    },
+    {
+     "w": "gelir,",
+     "t0": 48.38,
+     "t1": 48.66
+    },
+    {
+     "w": "öznesi",
+     "t0": 48.98,
+     "t1": 49.6
+    },
+    {
+     "w": "ve",
+     "t0": 49.6,
+     "t1": 49.74
+    },
+    {
+     "w": "fiili",
+     "t0": 49.74,
+     "t1": 50.1
+    },
+    {
+     "w": "ile.",
+     "t0": 50.1,
+     "t1": 50.34
+    },
+    {
+     "w": "There",
+     "t0": 50.82,
+     "t1": 51.06
+    },
+    {
+     "w": "was",
+     "t0": 51.06,
+     "t1": 51.26
+    },
+    {
+     "w": "a",
+     "t0": 51.26,
+     "t1": 51.46
+    },
+    {
+     "w": "chain.",
+     "t0": 51.46,
+     "t1": 51.72
+    }
+   ],
+   "duyulan": "Olduğdan sonra tam bir cümle gelir, öznesi ve fiili ile. There was a chain."
+  }
+ ],
+ "uyarilar": []
+}
