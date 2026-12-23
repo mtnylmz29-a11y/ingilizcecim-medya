@@ -1684,7 +1684,15 @@
     ],
     "senaryo": "veri/senaryolar/2026-12-23.md",
     "onerilen_dilim": "20:30",
-    "durum": "denetimde",
-    "not": "Senaryodaki sure 90 sn idi; seslendirme metni aynen korununca doğal hızda ~137 sn tuttu, tempo 1.18 ile 116 sn'ye indirildi."
+    "durum": "duzeltme_istendi",
+    "not": "Senaryodaki sure 90 sn idi; seslendirme metni aynen korununca doğal hızda ~137 sn tuttu, tempo 1.18 ile 116 sn'ye indirildi.",
+    "duzeltme_notu": "[Denetmen] 1) SÜRE: video 116.4 sn; senaryodaki sure 90 sn ve üst sınır 90 sn. Tempoyu daha da hızlandırma (1.18 zaten sınırda); seslendirmeyi kısalt: tekrarları at (ör. s01'de 'İki çevirisi var' ekrandaki iki satır zaten gösteriyor; s16-s17 parçalama anlatımını tek cümleye indir: 'I özne, will ya da am yardımcı fiil, call fiilin yalın hâli'; s18-s19 olumsuz/soru/özne değişimini ekranda göster, anlatıcı yalnızca 'Olumsuzda not, soruda yardımcı fiil başa geçer; özne değişince yalnızca am/is/are değişir' desin; s26'yı tek cümleye indir). 7 adımın hepsi ve 3 sn duraklamalar korunarak ≤90 sn olmalı. 2) YÜZ KAPANIYOR: kontrol sorusu (a) 'I ___ get it!' kartı (≈80-87 sn) kanepedeki öğrencinin başını/yüzünü örtüyor; kartı yukarı al ya da kamerayı/karakteri aşağı kaydır, yüz tamamen görünür olsun. 3) SES kontrolü: s06 'Oh, I'll call her now.' Whisper 'I'll call for now' duydu; 'her' net okunuyor mu dinle, gerekirse satırı yeniden üret. Diğerleri (senaryo uyumu, renk kodu, Türkçe harfler, kapak, stil sırası, bilgi) uygun.",
+    "denetim_turu": 1,
+    "denetim": {
+      "denetci": "Denetmen",
+      "sonuc": "DUZELT",
+      "notlar": "[Denetmen] 1) SÜRE: video 116.4 sn; senaryodaki sure 90 sn ve üst sınır 90 sn. Tempoyu daha da hızlandırma (1.18 zaten sınırda); seslendirmeyi kısalt: tekrarları at (ör. s01'de 'İki çevirisi var' ekrandaki iki satır zaten gösteriyor; s16-s17 parçalama anlatımını tek cümleye indir: 'I özne, will ya da am yardımcı fiil, call fiilin yalın hâli'; s18-s19 olumsuz/soru/özne değişimini ekranda göster, anlatıcı yalnızca 'Olumsuzda not, soruda yardımcı fiil başa geçer; özne değişince yalnızca am/is/are değişir' desin; s26'yı tek cümleye indir). 7 adımın hepsi ve 3 sn duraklamalar korunarak ≤90 sn olmalı. 2) YÜZ KAPANIYOR: kontrol sorusu (a) 'I ___ get it!' kartı (≈80-87 sn) kanepedeki öğrencinin başını/yüzünü örtüyor; kartı yukarı al ya da kamerayı/karakteri aşağı kaydır, yüz tamamen görünür olsun. 3) SES kontrolü: s06 'Oh, I'll call her now.' Whisper 'I'll call for now' duydu; 'her' net okunuyor mu dinle, gerekirse satırı yeniden üret. Diğerleri (senaryo uyumu, renk kodu, Türkçe harfler, kapak, stil sırası, bilgi) uygun.",
+      "zaman": "2026-12-23 12:57 (TSİ)"
+    }
   }
 ]
