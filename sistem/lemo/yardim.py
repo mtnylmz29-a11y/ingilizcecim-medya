@@ -26,7 +26,7 @@ elif k == "kontrol":
     p = json.load(open(sys.argv[2])); d = float(p["format"]["duration"]); mb = int(p["format"]["size"]) / 1e6
     v = [s for s in p["streams"] if s["codec_type"] == "video"][0]; a = [s for s in p["streams"] if s["codec_type"] == "audio"]
     h = []
-    if not (35 <= d <= 60): h.append(f"süre {d:.1f} sn (35–60 olmalı)")
+    if not (35 <= d <= 95): h.append(f"süre {d:.1f} sn (35–95 olmalı; Metin 10 Aralık: senaryodaki sure 60–90)")
     if (v["width"], v["height"]) != (1080, 1920): h.append(f"boyut {v['width']}x{v['height']}")
     if mb >= 50: h.append(f"dosya {mb:.1f} MB (<50)")
     if not a: h.append("ses yok")

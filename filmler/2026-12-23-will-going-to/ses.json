@@ -1,0 +1,33 @@
+{
+ "satirlar": [
+  {"id": "s01", "dil": "tr", "metin": "Annemi arayacağım. İki çevirisi var."},
+  {"id": "s02", "dil": "en", "metin": "I'll call my mum."},
+  {"id": "s03", "dil": "en", "metin": "I'm going to call my mum."},
+  {"id": "s04", "dil": "tr", "metin": "İkisi de doğru. Fark ne?"},
+  {"id": "s05", "dil": "en", "metin": "Your mum called."},
+  {"id": "s06", "dil": "en", "metin": "Oh, I'll call her now."},
+  {"id": "s07", "dil": "tr", "metin": "Başka bir gün. Sabah telefonuna hatırlatıcı kuruyor: saat altıda annemi ara. Öğleden sonra:"},
+  {"id": "s08", "dil": "en", "metin": "What are you going to do after school?"},
+  {"id": "s09", "dil": "en", "metin": "I'm going to call my mum."},
+  {"id": "s10", "dil": "tr", "metin": "Soru: Arama kararını ne zaman verdi?"},
+  {"id": "s11", "dil": "tr", "metin": "Birincide, haberi duyduğu an. İkincide, sabahtan, önceden. Aynı fark tahminde de var."},
+  {"id": "s12", "dil": "en", "metin": "I think it'll rain tomorrow."},
+  {"id": "s13", "dil": "tr", "metin": "Bu bir fikir."},
+  {"id": "s14", "dil": "en", "metin": "Look at those clouds! It's going to rain."},
+  {"id": "s15", "dil": "tr", "metin": "Burada gördüğün bir belirti var."},
+  {"id": "s16", "dil": "tr", "metin": "Cümleleri parçalayalım. I, özne. Will, yardımcı fiil. Call, fiilin yalın hâli.", "okunus": "Cümleleri parçalayalım. Ay, özne. Vil, yardımcı fiil. Kol, fiilin yalın hâli."},
+  {"id": "s17", "dil": "tr", "metin": "Öbüründe: I, özne. Am, yardımcı fiil. Sonra going to ve yine yalın fiil, call.", "okunus": "Öbüründe: Ay, özne. Em, yardımcı fiil. Sonra, going to, ve yine yalın fiil, kol."},
+  {"id": "s18", "dil": "tr", "metin": "Olumsuz: I won't call her. I'm not going to call her. Soru: Will you call her? Are you going to call her?"},
+  {"id": "s19", "dil": "tr", "metin": "Özne değişince yalnızca am, is, are değişir: I am, she is, they are going to call."},
+  {"id": "s20", "dil": "tr", "metin": "Not: söz ve tekliflerde de will kullanılır: I'll help you, I promise."},
+  {"id": "s21", "dil": "tr", "metin": "Sıra sende. Kapı çalıyor: I, boşluk, get it!", "okunus": "Sıra sende. Kapı çalıyor: Ay, boşluk, get it!"},
+  {"id": "s22", "dil": "en", "metin": "I'll get it."},
+  {"id": "s23", "dil": "tr", "metin": "Karar o an. Bardak masanın kenarına kayıyor: It, boşluk, fall!", "okunus": "Karar o an. Bardak masanın kenarına kayıyor: İt, boşluk, fol!"},
+  {"id": "s24", "dil": "en", "metin": "It's going to fall."},
+  {"id": "s25", "dil": "tr", "metin": "Belirti gözünün önünde."},
+  {"id": "s26", "dil": "tr", "metin": "Bu kesin bir kural değil; çoğu zaman ikisi de olur. Ama karar o an veriliyorsa will, önceden verilmişse ya da belirti varsa going to daha doğal."},
+  {"id": "s27", "dil": "tr", "metin": "Açılışa dönelim: haberi o an aldıysan I'll call my mum. Zaten planladıysan I'm going to call my mum."}
+ ],
+ "bas": 0.5, "ara": 0.32, "son": 2.6,
+ "araliklar": {"s05": 0.6, "s07": 0.6, "s11": 3.2, "s16": 0.6, "s22": 3.2, "s24": 3.2, "s26": 0.6}
+}
