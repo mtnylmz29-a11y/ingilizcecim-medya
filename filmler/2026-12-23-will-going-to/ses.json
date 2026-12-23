@@ -28,6 +28,6 @@
   {"id": "s26", "dil": "tr", "metin": "Bu kesin bir kural değil; çoğu zaman ikisi de olur. Ama karar o an veriliyorsa will, önceden verilmişse ya da belirti varsa going to daha doğal."},
   {"id": "s27", "dil": "tr", "metin": "Açılışa dönelim: haberi o an aldıysan I'll call my mum. Zaten planladıysan I'm going to call my mum."}
  ],
- "bas": 0.5, "ara": 0.32, "son": 2.6,
- "araliklar": {"s05": 0.6, "s07": 0.6, "s11": 3.2, "s16": 0.6, "s22": 3.2, "s24": 3.2, "s26": 0.6}
+ "bas": 0.5, "ara": 0.28, "son": 2.6, "tempo": 1.18,
+ "araliklar": {"s05": 0.55, "s07": 0.55, "s11": 2.6, "s16": 0.55, "s22": 2.6, "s24": 2.6, "s26": 0.55}
 }
