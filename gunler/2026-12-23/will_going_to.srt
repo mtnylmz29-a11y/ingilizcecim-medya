@@ -1,195 +1,159 @@
 1
-00:00:00,500 --> 00:00:02,820
-Annemi arayacağım. İki çevirisi var.
+00:00:00,400 --> 00:00:01,468
+Annemi arayacağım.
 
 2
-00:00:03,100 --> 00:00:04,379
+00:00:01,668 --> 00:00:02,947
 I'll call my mum.
 
 3
-00:00:04,659 --> 00:00:06,806
+00:00:03,147 --> 00:00:05,295
 I'm going to call my mum.
 
 4
-00:00:07,086 --> 00:00:09,172
+00:00:05,495 --> 00:00:07,581
 İkisi de doğru. Fark ne?
 
 5
-00:00:09,722 --> 00:00:11,045
+00:00:07,981 --> 00:00:09,303
 Your mum called.
 
 6
-00:00:11,325 --> 00:00:13,063
-Oh, I'll call her now.
+00:00:09,503 --> 00:00:10,719
+Oh, I'll call her right now.
 
 7
-00:00:13,613 --> 00:00:16,325
-Başka bir gün. Sabah telefonuna hatırlatıcı
+00:00:11,119 --> 00:00:13,843
+Başka bir gün: sabah hatırlatıcı. Öğleden
 
 8
-00:00:16,325 --> 00:00:19,036
-kuruyor: saat altıda annemi ara. Öğleden
-
-9
-00:00:19,036 --> 00:00:19,488
+00:00:13,843 --> 00:00:14,297
 sonra:
 
-10
-00:00:19,768 --> 00:00:21,192
+9
+00:00:14,497 --> 00:00:15,921
 What are you going to do
 
-11
-00:00:21,192 --> 00:00:21,667
+10
+00:00:15,921 --> 00:00:16,396
 after school?
 
-12
-00:00:21,947 --> 00:00:24,095
+11
+00:00:16,596 --> 00:00:18,744
 I'm going to call my mum.
 
-13
-00:00:24,375 --> 00:00:27,269
+12
+00:00:18,944 --> 00:00:21,838
 Soru: Arama kararını ne zaman verdi?
 
+13
+00:00:24,438 --> 00:00:26,890
+Birincide o an, ikincide önceden. Tahminde
+
 14
-00:00:29,869 --> 00:00:33,183
-Birincide, haberi duyduğu an. İkincide, sabahtan,
+00:00:26,890 --> 00:00:28,525
+de aynı fark var.
 
 15
-00:00:33,183 --> 00:00:36,498
-önceden. Aynı fark tahminde de var.
-
-16
-00:00:36,778 --> 00:00:38,677
+00:00:28,725 --> 00:00:30,624
 I think it'll rain tomorrow.
 
-17
-00:00:38,957 --> 00:00:40,125
+16
+00:00:30,824 --> 00:00:31,992
 Bu bir fikir.
 
-18
-00:00:40,405 --> 00:00:42,401
+17
+00:00:32,192 --> 00:00:34,188
 Look at those clouds! It's going
 
-19
-00:00:42,401 --> 00:00:43,067
+18
+00:00:34,188 --> 00:00:34,854
 to rain.
 
+19
+00:00:35,054 --> 00:00:35,963
+Bu bir belirti.
+
 20
-00:00:43,347 --> 00:00:45,272
-Burada gördüğün bir belirti var.
+00:00:36,363 --> 00:00:39,020
+I özne, will ya da am
 
 21
-00:00:45,822 --> 00:00:49,213
-Cümleleri parçalayalım. I, özne. Will, yardımcı
+00:00:39,020 --> 00:00:41,677
+yardımcı fiil, call fiilin yalın hâli.
 
 22
-00:00:49,213 --> 00:00:52,038
-fiil. Call, fiilin yalın hâli.
+00:00:41,877 --> 00:00:44,896
+Öbüründe: am, going to, call.
 
 23
-00:00:52,318 --> 00:00:55,801
-Öbüründe: I, özne. Am, yardımcı fiil.
+00:00:45,096 --> 00:00:48,179
+Olumsuzda not, soruda yardımcı fiil başa
 
 24
-00:00:55,801 --> 00:00:59,285
-Sonra going to ve yine yalın
+00:00:48,179 --> 00:00:48,693
+geçer.
 
 25
-00:00:59,285 --> 00:01:00,446
-fiil, call.
-
-26
-00:01:00,726 --> 00:01:02,673
-Olumsuz: I won't call her. I'm
-
-27
-00:01:02,673 --> 00:01:04,619
-not going to call her. Soru:
-
-28
-00:01:04,619 --> 00:01:06,566
-Will you call her? Are you
-
-29
-00:01:06,566 --> 00:01:07,864
-going to call her?
-
-30
-00:01:08,144 --> 00:01:10,493
+00:00:48,893 --> 00:00:52,820
 Özne değişince yalnızca am, is, are
 
-31
-00:01:10,493 --> 00:01:12,843
-değişir: I am, she is, they
+26
+00:00:52,820 --> 00:00:53,474
+değişir.
 
-32
-00:01:12,843 --> 00:01:14,409
-are going to call.
+27
+00:00:53,674 --> 00:00:55,928
+Söz ve teklifte de will: I'll
 
-33
-00:01:14,689 --> 00:01:17,198
-Not: söz ve tekliflerde de will
+28
+00:00:55,928 --> 00:00:56,680
+help you.
 
-34
-00:01:17,198 --> 00:01:19,707
-kullanılır: I'll help you, I promise.
-
-35
-00:01:19,987 --> 00:01:22,822
+29
+00:00:56,880 --> 00:00:59,716
 Sıra sende. Kapı çalıyor: I, boşluk,
 
-36
-00:01:22,822 --> 00:01:23,767
+30
+00:00:59,716 --> 00:01:00,661
 get it!
 
-37
-00:01:26,367 --> 00:01:27,192
+31
+00:01:03,261 --> 00:01:04,085
 I'll get it.
 
-38
-00:01:27,472 --> 00:01:30,498
-Karar o an. Bardak masanın kenarına
+32
+00:01:04,285 --> 00:01:07,883
+Bardak kayıyor: It, boşluk, fall!
 
-39
-00:01:30,498 --> 00:01:32,516
-kayıyor: It, boşluk, fall!
-
-40
-00:01:35,116 --> 00:01:35,981
+33
+00:01:10,483 --> 00:01:11,349
 It's going to fall.
 
-41
-00:01:36,261 --> 00:01:37,736
+34
+00:01:11,549 --> 00:01:13,024
 Belirti gözünün önünde.
 
-42
-00:01:38,286 --> 00:01:40,164
-Bu kesin bir kural değil; çoğu
+35
+00:01:13,424 --> 00:01:15,565
+Kesin kural değil; karar o an
 
-43
-00:01:40,164 --> 00:01:42,042
-zaman ikisi de olur. Ama karar
+36
+00:01:15,565 --> 00:01:17,705
+ise will, önceden ya da belirti
 
-44
-00:01:42,042 --> 00:01:43,919
-o an veriliyorsa will, önceden verilmişse
+37
+00:01:17,705 --> 00:01:19,489
+varsa going to daha doğal.
 
-45
-00:01:43,919 --> 00:01:45,797
-ya da belirti varsa going to
+38
+00:01:19,689 --> 00:01:22,065
+Haberi o an aldıysan I'll call
 
-46
-00:01:45,797 --> 00:01:46,423
-daha doğal.
+39
+00:01:22,065 --> 00:01:24,440
+my mum; planladıysan I'm going to
 
-47
-00:01:46,703 --> 00:01:49,077
-Açılışa dönelim: haberi o an aldıysan
-
-48
-00:01:49,077 --> 00:01:51,451
-I'll call my mum. Zaten planladıysan
-
-49
-00:01:51,451 --> 00:01:53,825
-I'm going to call my mum.
+40
+00:01:24,440 --> 00:01:25,628
+call my mum.
