@@ -1,4 +1,14 @@
 # Dilbilgisi videosu ANLATIM ŞABLONU (Metin, 10 Aralık 2026 — zorunlu)
+## ⚠️ KALİTE KURALI (Metin, 23 Aralık 2026) — senaryo, üretim ve denetimde ÖNCE bu uygulanır
+Metin: "Video tarzına dikkat et. Hedef 15+ yaş grubu. Hikâyelendirme yapılacaksa da kaliteli olsun. Salak salak söz yazma."
+- Varsayılan anlatım aşağıdaki öğretmen şablonudur. Hikâye zorunlu değil; kullanılacaksa gerçek bir tarihî olay ya da inandırıcı bir gündelik an olur, hedef yapı o olayın içinde kendiliğinden geçer. Hikâye çıkarılınca konu daha iyi anlaşılıyorsa hikâyeyi çıkar.
+- Her cümle bir iş yapar: bilgi verir, soru sorar ya da örnek gösterir. Doldurma söz, zorlama espri, yapay kafiye, slogan, bebeksi hitap ("haydi bakalım", "aferin", "minik dostlar"), maskot ve konuşan eşya/hayvan YOK.
+- İngilizce replikler bir insanın o durumda gerçekten söyleyeceği cümlelerdir; Türkçe anlatım da doğal konuşma dilidir, çeviri kokmaz.
+- Karakterler lise öğrencisi, genç yetişkin ya da tarihî kişidir; görünüş ve ortam da 15+ olur (crayon-world, crayon-book, paper-popup gibi stillerde yalnızca çizim tekniği alınır, çocuk kitabı havası alınmaz).
+- Son okuma (zorunlu): seslendirme metnini baştan sona oku ve her cümleye sor: "22 yıllık bir İngilizce öğretmeni bunu lise sınıfında söyler mi? 17 yaşındaki öğrenci bunu saçma bulur mu?" Takılan cümleyi yeniden yaz.
+- Denetmen: bu maddelere aykırı cümle ya da sahne DUZELT sebebidir; cümleyi aynen alıntıla.
+- Takvim: 23, 24, 25 Aralık dilbilgisi; kelime günleri 26, 30 Aralık ve sonrası her 4. gün (görev metinlerindeki 13, 17, 21… yerine geçer). Bekleyen kelime yoksa dilbilgisi.
+
 Bu şablon "mantıklı hikâye" kuralının YERİNE geçer. Hikâye anlatmıyoruz; **öğretmen gibi** anlatıyoruz. Sahneler yalnızca hedef yapının kullanıldığı ANI göstermek içindir (kısa, gerçekçi, konunun kendisi). Robot yarışması, köprü, ip uzatma gibi konuyla ilgisiz olay örgüsü YASAK.
 
 Ton: lise İngilizce öğretmeni. Türkçe anlatım, doğal İngilizce örnekler. Terimler Türkçe ("fiilin yalın hâli"). Kullanım eğilimlerini KESİN KURALA ÇEVİRME ("I think varsa mutlaka will" gibi genellemeler yasak; "genellikle", "daha doğal" de).
