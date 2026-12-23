@@ -127,8 +127,14 @@ for l in SAT:
     y, sus2 = parazit_yeni.sustur(y)  # 9 Aralık: B/C kuralları (bitişik patlama)
     sus += sus2
     if sus: print(f"  {l['id']}: satır sonu paraziti susturuldu ({sus*1000:.0f} ms)", flush=True)
+    TEMPO = float(S.get("tempo", 1.0))  # 23 Aralık 2026: uzun senaryolarda (sure 60–90) konuşmayı perdeyi bozmadan hızlandırır (ffmpeg atempo)
+    if abs(TEMPO - 1.0) > 1e-3:
+        import subprocess
+        r = subprocess.run(["ffmpeg", "-loglevel", "error", "-f", "f32le", "-ar", "24000", "-ac", "1", "-i", "-", "-af", f"atempo={TEMPO}", "-f", "f32le", "-ar", "24000", "-ac", "1", "-"],
+                           input=np.asarray(y, dtype=np.float32).tobytes(), capture_output=True, check=True)
+        y = np.frombuffer(r.stdout, dtype=np.float32).copy()
     l["_x"] = y
-    l["kelimeler"] = [{"w": k["w"], "t0": round(k["t0"] - bas, 3), "t1": round(k["t1"] - bas, 3)} for k in kel]
+    l["kelimeler"] = [{"w": k["w"], "t0": round((k["t0"] - bas) / TEMPO, 3), "t1": round((k["t1"] - bas) / TEMPO, 3)} for k in kel]
     duyulan = " ".join(k["w"] for k in kel)
     l["duyulan"] = duyulan
     print(f"  {l['id']} {len(y)/24000:.2f} sn | duyulan: {duyulan}", flush=True)
