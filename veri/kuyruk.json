@@ -1659,5 +1659,32 @@
     ],
     "onerilen_dilim": "17:30",
     "durum": "onay_bekliyor"
+  },
+  {
+    "id": "2026-12-23-gonderi-2",
+    "tarih": "2026-12-23",
+    "kademe": "ydt+yds",
+    "sinif": "YDT · YDS",
+    "bicim": "animasyon",
+    "uretim": "bulut (lemo-opuscar, scifi-toon; ses Gemini Kore)",
+    "stil": "scifi-toon",
+    "seri": "dilbilgisi",
+    "baslik": "Will mi, Going To mu?",
+    "aciklama": "\"Annemi arayacağım.\" İngilizcede iki doğru çevirisi var 📱\n✅ I'll call my mum. → kararı o an verdin (haberi yeni aldın)\n✅ I'm going to call my mum. → karar önceden verilmiş (sabah hatırlatıcı kurmuştun)\nTahminde de aynı fark:\n☁️ I think it'll rain tomorrow. → fikir\n🌩️ Look at those clouds! It's going to rain. → gördüğün belirti\nSöz ve teklif: I'll help you, I promise. → will\nKalıplar:\n🔹 Özne + will + fiilin yalın hâli → I won't call her. / Will you call her?\n🔸 Özne + am/is/are + going to + fiilin yalın hâli → I'm not going to call her. / Are you going to call her?\nNot: Kesin kural değil, çoğu zaman ikisi de olur; YDT/YDS'de boşluktan önceki ipucuna bak (zil çalıyor → genellikle will; kara bulut, kayan bardak → going to daha doğal).\nSıra sende: Bardak masanın kenarına kayıyor. \"It ___ fall!\" Cevabını yoruma yaz 👇\n\ningilizcecim.com\n\n#ingilizce #ydt #yds #yökdil #grammar #willvsgoingto #ingilizcegramer #ingilizcecim",
+    "film": "filmler/2026-12-23-will-going-to",
+    "mp4": "https://raw.githubusercontent.com/mtnylmz29-a11y/ingilizcecim-medya/c033f3e7ad74b1f180db6958faacc009fba4dc10/gunler/2026-12-23/will_going_to.mp4",
+    "kareler": "https://github.com/mtnylmz29-a11y/ingilizcecim-medya/blob/c033f3e7ad74b1f180db6958faacc009fba4dc10/gunler/2026-12-23/will_going_to_kareler.jpg",
+    "kapak": "https://raw.githubusercontent.com/mtnylmz29-a11y/ingilizcecim-medya/c033f3e7ad74b1f180db6958faacc009fba4dc10/gunler/2026-12-23/will_going_to_kapak.jpg",
+    "sure_sn": 116.4,
+    "kaynaklar": [
+      "https://learnenglish.britishcouncil.org/free-resources/grammar/b1-b2/future-forms-will-be-going-present-continuous",
+      "https://learnenglish.britishcouncil.org/free-resources/grammar/english-grammar-reference/talking-about-future",
+      "https://www.britishcouncil.in/blog/how-to-use-going-to",
+      "https://www.oxfordlearnersdictionaries.com/definition/english/go_1"
+    ],
+    "senaryo": "veri/senaryolar/2026-12-23.md",
+    "onerilen_dilim": "20:30",
+    "durum": "denetimde",
+    "not": "Senaryodaki sure 90 sn idi; seslendirme metni aynen korununca doğal hızda ~137 sn tuttu, tempo 1.18 ile 116 sn'ye indirildi."
   }
 ]

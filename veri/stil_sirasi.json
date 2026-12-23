@@ -21,6 +21,12 @@
   "crayon-book",
   "scratch-film"
  ],
- "sonraki": 0,
- "gecmis": []
+ "sonraki": 1,
+ "gecmis": [
+  {
+   "tarih": "2026-12-23",
+   "id": "2026-12-23-gonderi-2",
+   "stil": "scifi-toon"
+  }
+ ]
 }
