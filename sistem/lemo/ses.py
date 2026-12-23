@@ -113,13 +113,19 @@ def parazit_sustur(y, sr=24000):
 uyari = []
 for l in SAT:
     x = oku(l["_cache"])
-    segs, _ = wm.transcribe(x, language=l["dil"], word_timestamps=True, beam_size=5, vad_filter=False)
+    # 23 Aralık 2026: ses 24 kHz, Whisper 16 kHz bekler. Çevirmeden verilince kelime zamanları 1,5 kat kayıyor ve
+    # satır başındaki ilk kelime kırpılıyordu (Metin: "cümle kesik başlıyor").
+    x16 = np.interp(np.arange(0, len(x), 1.5), np.arange(len(x)), x).astype(np.float32)
+    segs, _ = wm.transcribe(x16, language=l["dil"], word_timestamps=True, beam_size=5, vad_filter=False)
     kel = [{"w": w.word.strip(), "t0": round(w.start, 3), "t1": round(w.end, 3)} for s in segs for w in (s.words or [])]
     if not kel:
         uyari.append(f"{l['id']}: whisper hiç kelime duymadı")
         bas, son = 0.0, len(x) / 24000
     else:
         bas = max(0.0, kel[0]["t0"] - 0.08)
+        _n = 240; _e = [_db(x[i:i + _n]) for i in range(0, len(x) - _n, _n)]
+        _ilk = next((i for i, v in enumerate(_e) if v > -42), 0) * _n / 24000
+        bas = max(0.0, min(bas, _ilk - 0.06))  # sesin gerçekten başladığı yerden sonra asla kırpma
         son = min(len(x) / 24000, kel[-1]["t1"] + (0.22 if os.path.exists(l["_cache"] + ".kirp") else 0.35))
     y = x[int(bas * 24000):int(son * 24000)]
     n = min(len(y), 240); y[:n] *= np.linspace(0, 1, n); y[len(y) - n:] *= np.linspace(1, 0, n)
