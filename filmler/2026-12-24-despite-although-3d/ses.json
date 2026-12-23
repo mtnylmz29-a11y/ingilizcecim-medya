@@ -1,0 +1,87 @@
+{
+ "satirlar": [
+  {
+   "id": "s01",
+   "dil": "tr",
+   "metin": "Yıl 1453. Bir ordu, gemilerini denizden değil, karadan yürütüyor.",
+   "okunus": "Yıl bin dört yüz elli üç. Bir ordu, gemilerini denizden değil, karadan yürütüyor."
+  },
+  {
+   "id": "s02",
+   "dil": "tr",
+   "metin": "Çünkü Haliç'in girişinde dev bir zincir var."
+  },
+  {
+   "id": "s03",
+   "dil": "tr",
+   "metin": "Sultan Mehmed tepeyi gösteriyor; gemiler yağlı kütüklerin üstünden Haliç'e iniyor."
+  },
+  {
+   "id": "s04",
+   "dil": "tr",
+   "metin": "Zincire rağmen gemiler Haliç'e girdi. Bunu İngilizcede iki yolla söyleriz."
+  },
+  {
+   "id": "s05",
+   "dil": "en",
+   "metin": "Despite the chain, the ships entered the Golden Horn."
+  },
+  {
+   "id": "s06",
+   "dil": "en",
+   "metin": "Although there was a chain, the ships entered the Golden Horn."
+  },
+  {
+   "id": "s07",
+   "dil": "tr",
+   "metin": "İkisi de aynı anlama geliyor: rağmen. Peki, aralarındaki fark ne?"
+  },
+  {
+   "id": "s08",
+   "dil": "tr",
+   "metin": "Despite'tan sonra isim gelir: the chain. Ya da fiilin -ing hâli.",
+   "okunus": "Despite'tan sonra isim gelir: the chain. Ya da fiilin ing hâli."
+  },
+  {
+   "id": "s09",
+   "dil": "tr",
+   "metin": "Although'dan sonra tam bir cümle gelir, öznesi ve fiiliyle: there was a chain."
+  },
+  {
+   "id": "s10",
+   "dil": "tr",
+   "metin": "YDT tuzağı: Despite there was a chain. Yanlış! Despite'tan hemen sonra özne ve fiil gelmez.",
+   "okunus": "Ye De Te tuzağı: Despite there was a chain. Yanlış! Despite'tan hemen sonra özne ve fiil gelmez."
+  },
+  {
+   "id": "s11",
+   "dil": "tr",
+   "metin": "Sıra sende. Boşluğa hangisi gelir?"
+  },
+  {
+   "id": "s12",
+   "dil": "tr",
+   "metin": "Although! Çünkü it was raining tam bir cümle."
+  },
+  {
+   "id": "s13",
+   "dil": "tr",
+   "metin": "Unutma: despite artı isim, although artı cümle."
+  }
+ ],
+ "bas": 0.4,
+ "ara": 0.15,
+ "son": 2.2,
+ "araliklar": {
+  "s04": 0.3,
+  "s05": 0.35,
+  "s06": 0.4,
+  "s07": 0.35,
+  "s08": 2.4,
+  "s09": 0.3,
+  "s10": 0.35,
+  "s11": 0.4,
+  "s12": 3.2,
+  "s13": 0.5
+ }
+}
