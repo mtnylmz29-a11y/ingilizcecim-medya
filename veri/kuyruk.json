@@ -1658,7 +1658,7 @@
       "https://islamansiklopedisi.org.tr/istanbul#2"
     ],
     "onerilen_dilim": "20:30",
-    "durum": "onay_bekliyor",
+    "durum": "onaylandi",
     "duzeltme_gecmisi": [
       {
         "not": "[Metin] Başta cümle kesik başlıyor; kaldırım taşları gelip gidiyor; yeniden düzenle.",
@@ -1667,7 +1667,9 @@
         "zaman": "2026-12-25 01:35"
       }
     ],
-    "film": "filmler/2026-12-24-despite-although-3d"
+    "film": "filmler/2026-12-24-despite-although-3d",
+    "onay": "Metin (sohbet, 2026-12-25 02:01)",
+    "yayin_plani": "2026-12-26"
   },
   {
     "id": "2026-12-23-gonderi-2",
