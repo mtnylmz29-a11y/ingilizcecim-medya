@@ -1,0 +1,1226 @@
+{
+ "dur": 113.451,
+ "satirlar": [
+  {
+   "id": "s01",
+   "dil": "tr",
+   "metin": "Kar, otobüsün kalkmasını engelledi. İngilizcede bu iki cümleden hangisi doğru?",
+   "t0": 0.4,
+   "t1": 5.76,
+   "kelimeler": [
+    {
+     "w": "Kar",
+     "t0": 0.4,
+     "t1": 0.855
+    },
+    {
+     "w": "otobüsün",
+     "t0": 0.855,
+     "t1": 1.618
+    },
+    {
+     "w": "kalkmasını",
+     "t0": 1.618,
+     "t1": 2.182
+    },
+    {
+     "w": "engelledi.",
+     "t0": 2.182,
+     "t1": 2.836
+    },
+    {
+     "w": "İngilizce",
+     "t0": 3.055,
+     "t1": 3.727
+    },
+    {
+     "w": "de",
+     "t0": 3.727,
+     "t1": 3.873
+    },
+    {
+     "w": "bu",
+     "t0": 3.873,
+     "t1": 4.073
+    },
+    {
+     "w": "iki",
+     "t0": 4.073,
+     "t1": 4.345
+    },
+    {
+     "w": "cümleden",
+     "t0": 4.345,
+     "t1": 4.855
+    },
+    {
+     "w": "hangisi",
+     "t0": 4.855,
+     "t1": 5.255
+    },
+    {
+     "w": "doğru?",
+     "t0": 5.255,
+     "t1": 5.436
+    }
+   ],
+   "duyulan": "Kar otobüsün kalkmasını engelledi. İngilizce de bu iki cümleden hangisi doğru?"
+  },
+  {
+   "id": "s02",
+   "dil": "en",
+   "metin": "Bad news. The snow prevented the bus from leaving.",
+   "t0": 6.36,
+   "t1": 9.448,
+   "kelimeler": [
+    {
+     "w": "Bad",
+     "t0": 6.36,
+     "t1": 6.742
+    },
+    {
+     "w": "news,",
+     "t0": 6.742,
+     "t1": 7.033
+    },
+    {
+     "w": "the",
+     "t0": 7.524,
+     "t1": 7.633
+    },
+    {
+     "w": "snow",
+     "t0": 7.633,
+     "t1": 7.851
+    },
+    {
+     "w": "prevented",
+     "t0": 7.851,
+     "t1": 8.215
+    },
+    {
+     "w": "the",
+     "t0": 8.215,
+     "t1": 8.487
+    },
+    {
+     "w": "bus",
+     "t0": 8.487,
+     "t1": 8.705
+    },
+    {
+     "w": "from",
+     "t0": 8.705,
+     "t1": 8.905
+    },
+    {
+     "w": "leaving.",
+     "t0": 8.905,
+     "t1": 9.124
+    }
+   ],
+   "duyulan": "Bad news, the snow prevented the bus from leaving."
+  },
+  {
+   "id": "s03",
+   "dil": "tr",
+   "metin": "Otobüs yola çıktı mı?",
+   "t0": 9.748,
+   "t1": 11.224,
+   "kelimeler": [
+    {
+     "w": "Otobüs",
+     "t0": 9.748,
+     "t1": 10.312
+    },
+    {
+     "w": "yolaçın",
+     "t0": 10.312,
+     "t1": 10.693
+    },
+    {
+     "w": "tamam.",
+     "t0": 10.693,
+     "t1": 10.893
+    }
+   ],
+   "duyulan": "Otobüs yolaçın tamam."
+  },
+  {
+   "id": "s04",
+   "dil": "tr",
+   "metin": "Hayır. Prevent… from, bir işin olmasına engel olmak demek. O iş gerçekleşmedi.",
+   "t0": 14.224,
+   "t1": 19.735,
+   "kelimeler": [
+    {
+     "w": "Hayır,",
+     "t0": 14.224,
+     "t1": 14.66
+    },
+    {
+     "w": "prevent",
+     "t0": 15.079,
+     "t1": 15.46
+    },
+    {
+     "w": "from,",
+     "t0": 15.46,
+     "t1": 15.951
+    },
+    {
+     "w": "bir",
+     "t0": 16.206,
+     "t1": 16.369
+    },
+    {
+     "w": "işin",
+     "t0": 16.369,
+     "t1": 16.642
+    },
+    {
+     "w": "olmasına",
+     "t0": 16.642,
+     "t1": 17.06
+    },
+    {
+     "w": "engel",
+     "t0": 17.06,
+     "t1": 17.388
+    },
+    {
+     "w": "olmak",
+     "t0": 17.388,
+     "t1": 17.606
+    },
+    {
+     "w": "demek,",
+     "t0": 17.606,
+     "t1": 17.915
+    },
+    {
+     "w": "o",
+     "t0": 18.26,
+     "t1": 18.442
+    },
+    {
+     "w": "iş",
+     "t0": 18.442,
+     "t1": 18.624
+    },
+    {
+     "w": "gerçekleşmedi.",
+     "t0": 18.624,
+     "t1": 19.406
+    }
+   ],
+   "duyulan": "Hayır, prevent from, bir işin olmasına engel olmak demek, o iş gerçekleşmedi."
+  },
+  {
+   "id": "s05",
+   "dil": "tr",
+   "metin": "Cümleyi parçalayalım. The snow: engelleyen. Prevented: engelledi. The bus: engellenen.",
+   "t0": 20.335,
+   "t1": 21.961,
+   "kelimeler": [
+    {
+     "w": "Cümleyi",
+     "t0": 20.335,
+     "t1": 21.008
+    },
+    {
+     "w": "parçalayalım.",
+     "t0": 21.008,
+     "t1": 21.626
+    }
+   ],
+   "duyulan": "Cümleyi parçalayalım."
+  },
+  {
+   "id": "s06",
+   "dil": "tr",
+   "metin": "Sonra from gelir ve fiil -ing alır: leaving.",
+   "t0": 22.261,
+   "t1": 26.363,
+   "kelimeler": [
+    {
+     "w": "Sonra",
+     "t0": 22.261,
+     "t1": 22.843
+    },
+    {
+     "w": "from",
+     "t0": 22.843,
+     "t1": 23.497
+    },
+    {
+     "w": "gelir",
+     "t0": 23.497,
+     "t1": 23.861
+    },
+    {
+     "w": "ve",
+     "t0": 23.861,
+     "t1": 24.316
+    },
+    {
+     "w": "feel",
+     "t0": 24.316,
+     "t1": 24.625
+    },
+    {
+     "w": "ing",
+     "t0": 24.625,
+     "t1": 25.134
+    },
+    {
+     "w": "alır,",
+     "t0": 25.134,
+     "t1": 25.516
+    },
+    {
+     "w": "living.",
+     "t0": 25.752,
+     "t1": 26.043
+    }
+   ],
+   "duyulan": "Sonra from gelir ve feel ing alır, living."
+  },
+  {
+   "id": "s07",
+   "dil": "tr",
+   "metin": "Kalıp şu: özne, prevent, kişi ya da şey, from, fiil -ing.",
+   "t0": 26.663,
+   "t1": 32.668,
+   "kelimeler": [
+    {
+     "w": "Kalıp",
+     "t0": 26.663,
+     "t1": 27.227
+    },
+    {
+     "w": "şu,",
+     "t0": 27.227,
+     "t1": 27.463
+    },
+    {
+     "w": "Özne,",
+     "t0": 27.99,
+     "t1": 28.427
+    },
+    {
+     "w": "Prevent,",
+     "t0": 28.936,
+     "t1": 29.445
+    },
+    {
+     "w": "Kişi",
+     "t0": 29.863,
+     "t1": 30.172
+    },
+    {
+     "w": "ya",
+     "t0": 30.172,
+     "t1": 30.263
+    },
+    {
+     "w": "da",
+     "t0": 30.263,
+     "t1": 30.39
+    },
+    {
+     "w": "Şey,",
+     "t0": 30.39,
+     "t1": 30.608
+    },
+    {
+     "w": "From,",
+     "t0": 30.972,
+     "t1": 31.281
+    },
+    {
+     "w": "Feel,",
+     "t0": 31.772,
+     "t1": 31.954
+    },
+    {
+     "w": "Inc.",
+     "t0": 32.136,
+     "t1": 32.336
+    }
+   ],
+   "duyulan": "Kalıp şu, Özne, Prevent, Kişi ya da Şey, From, Feel, Inc."
+  },
+  {
+   "id": "s08",
+   "dil": "tr",
+   "metin": "From bir edat; edattan sonra fiil -ing'le gelir. Bu yüzden to leave değil, from leaving.",
+   "t0": 32.968,
+   "t1": 39.788,
+   "kelimeler": [
+    {
+     "w": "From",
+     "t0": 32.968,
+     "t1": 33.55
+    },
+    {
+     "w": "bir",
+     "t0": 33.55,
+     "t1": 33.95
+    },
+    {
+     "w": "edat.",
+     "t0": 33.95,
+     "t1": 34.386
+    },
+    {
+     "w": "Edattan",
+     "t0": 34.659,
+     "t1": 35.204
+    },
+    {
+     "w": "sonra",
+     "t0": 35.204,
+     "t1": 35.55
+    },
+    {
+     "w": "fil,",
+     "t0": 35.55,
+     "t1": 35.95
+    },
+    {
+     "w": "ingle",
+     "t0": 36.095,
+     "t1": 36.568
+    },
+    {
+     "w": "gelir.",
+     "t0": 36.568,
+     "t1": 36.786
+    },
+    {
+     "w": "Bu",
+     "t0": 37.223,
+     "t1": 37.368
+    },
+    {
+     "w": "yüzden",
+     "t0": 37.368,
+     "t1": 37.659
+    },
+    {
+     "w": "to",
+     "t0": 37.659,
+     "t1": 38.004
+    },
+    {
+     "w": "live",
+     "t0": 38.004,
+     "t1": 38.223
+    },
+    {
+     "w": "değil,",
+     "t0": 38.223,
+     "t1": 38.477
+    },
+    {
+     "w": "from",
+     "t0": 38.859,
+     "t1": 39.095
+    },
+    {
+     "w": "living.",
+     "t0": 39.095,
+     "t1": 39.459
+    }
+   ],
+   "duyulan": "From bir edat. Edattan sonra fil, ingle gelir. Bu yüzden to live değil, from living."
+  },
+  {
+   "id": "s09",
+   "dil": "tr",
+   "metin": "İngiliz İngilizcesinde from bazen düşer, ama sınavda from'lu hâli bekle.",
+   "t0": 40.088,
+   "t1": 45.636,
+   "kelimeler": [
+    {
+     "w": "İngiliz",
+     "t0": 40.088,
+     "t1": 40.724
+    },
+    {
+     "w": "İngilizcesinde",
+     "t0": 40.724,
+     "t1": 41.597
+    },
+    {
+     "w": "from",
+     "t0": 41.597,
+     "t1": 42.106
+    },
+    {
+     "w": "bazen",
+     "t0": 42.106,
+     "t1": 42.833
+    },
+    {
+     "w": "düşer",
+     "t0": 42.833,
+     "t1": 43.215
+    },
+    {
+     "w": "ama",
+     "t0": 43.215,
+     "t1": 43.615
+    },
+    {
+     "w": "sınavda",
+     "t0": 43.615,
+     "t1": 44.161
+    },
+    {
+     "w": "fromlu",
+     "t0": 44.161,
+     "t1": 44.797
+    },
+    {
+     "w": "hali",
+     "t0": 44.797,
+     "t1": 45.07
+    },
+    {
+     "w": "bekle.",
+     "t0": 45.07,
+     "t1": 45.397
+    }
+   ],
+   "duyulan": "İngiliz İngilizcesinde from bazen düşer ama sınavda fromlu hali bekle."
+  },
+  {
+   "id": "s10",
+   "dil": "tr",
+   "metin": "Olumsuz:",
+   "t0": 46.236,
+   "t1": 47.282,
+   "kelimeler": [
+    {
+     "w": "Oğuzun",
+     "t0": 46.236,
+     "t1": 46.71
+    },
+    {
+     "w": "Sız.",
+     "t0": 46.71,
+     "t1": 46.963
+    }
+   ],
+   "duyulan": "Oğuzun Sız."
+  },
+  {
+   "id": "s11",
+   "dil": "en",
+   "metin": "The snow didn't prevent the bus from leaving.",
+   "t0": 47.582,
+   "t1": 50.402,
+   "kelimeler": [
+    {
+     "w": "The",
+     "t0": 47.582,
+     "t1": 47.964
+    },
+    {
+     "w": "snow",
+     "t0": 47.964,
+     "t1": 48.291
+    },
+    {
+     "w": "didn't",
+     "t0": 48.291,
+     "t1": 48.855
+    },
+    {
+     "w": "prevent",
+     "t0": 48.855,
+     "t1": 49.091
+    },
+    {
+     "w": "the",
+     "t0": 49.091,
+     "t1": 49.327
+    },
+    {
+     "w": "bus",
+     "t0": 49.327,
+     "t1": 49.564
+    },
+    {
+     "w": "from",
+     "t0": 49.564,
+     "t1": 49.818
+    },
+    {
+     "w": "leaving.",
+     "t0": 49.818,
+     "t1": 50.073
+    }
+   ],
+   "duyulan": "The snow didn't prevent the bus from leaving."
+  },
+  {
+   "id": "s12",
+   "dil": "tr",
+   "metin": "Soru:",
+   "t0": 50.702,
+   "t1": 51.574,
+   "kelimeler": [
+    {
+     "w": "Sürü",
+     "t0": 50.702,
+     "t1": 51.247
+    }
+   ],
+   "duyulan": "Sürü"
+  },
+  {
+   "id": "s13",
+   "dil": "en",
+   "metin": "Did the snow prevent the bus from leaving?",
+   "t0": 51.874,
+   "t1": 54.055,
+   "kelimeler": [
+    {
+     "w": "Did",
+     "t0": 51.874,
+     "t1": 51.965
+    },
+    {
+     "w": "the",
+     "t0": 51.965,
+     "t1": 52.11
+    },
+    {
+     "w": "snow",
+     "t0": 52.11,
+     "t1": 52.438
+    },
+    {
+     "w": "prevent",
+     "t0": 52.438,
+     "t1": 52.892
+    },
+    {
+     "w": "the",
+     "t0": 52.892,
+     "t1": 53.11
+    },
+    {
+     "w": "bus",
+     "t0": 53.11,
+     "t1": 53.329
+    },
+    {
+     "w": "from",
+     "t0": 53.329,
+     "t1": 53.565
+    },
+    {
+     "w": "leading?",
+     "t0": 53.565,
+     "t1": 53.856
+    }
+   ],
+   "duyulan": "Did the snow prevent the bus from leading?"
+  },
+  {
+   "id": "s14",
+   "dil": "tr",
+   "metin": "Engellenen değişebilir:",
+   "t0": 54.355,
+   "t1": 55.843,
+   "kelimeler": [
+    {
+     "w": "engellenen",
+     "t0": 54.355,
+     "t1": 55.046
+    },
+    {
+     "w": "değişebilir.",
+     "t0": 55.046,
+     "t1": 55.628
+    }
+   ],
+   "duyulan": "engellenen değişebilir."
+  },
+  {
+   "id": "s15",
+   "dil": "en",
+   "metin": "The snow prevented us from leaving.",
+   "t0": 56.143,
+   "t1": 57.97,
+   "kelimeler": [
+    {
+     "w": "The",
+     "t0": 56.143,
+     "t1": 56.288
+    },
+    {
+     "w": "snow",
+     "t0": 56.288,
+     "t1": 56.579
+    },
+    {
+     "w": "prevented",
+     "t0": 56.579,
+     "t1": 56.998
+    },
+    {
+     "w": "us",
+     "t0": 56.998,
+     "t1": 57.288
+    },
+    {
+     "w": "from",
+     "t0": 57.288,
+     "t1": 57.452
+    },
+    {
+     "w": "leaving.",
+     "t0": 57.452,
+     "t1": 57.761
+    }
+   ],
+   "duyulan": "The snow prevented us from leaving."
+  },
+  {
+   "id": "s16",
+   "dil": "tr",
+   "metin": "From ve -ing yerinde kalır. Stop da aynı kalıbı alır:",
+   "t0": 58.27,
+   "t1": 61.451,
+   "kelimeler": [
+    {
+     "w": "From",
+     "t0": 58.27,
+     "t1": 58.561
+    },
+    {
+     "w": "ve",
+     "t0": 58.561,
+     "t1": 58.815
+    },
+    {
+     "w": "in",
+     "t0": 58.815,
+     "t1": 59.07
+    },
+    {
+     "w": "yerinde",
+     "t0": 59.07,
+     "t1": 59.452
+    },
+    {
+     "w": "kalır.",
+     "t0": 59.452,
+     "t1": 59.779
+    },
+    {
+     "w": "Stop",
+     "t0": 60.015,
+     "t1": 60.343
+    },
+    {
+     "w": "da",
+     "t0": 60.343,
+     "t1": 60.561
+    },
+    {
+     "w": "aynı",
+     "t0": 60.561,
+     "t1": 60.688
+    },
+    {
+     "w": "kalıbı",
+     "t0": 60.688,
+     "t1": 61.034
+    },
+    {
+     "w": "alır.",
+     "t0": 61.034,
+     "t1": 61.27
+    }
+   ],
+   "duyulan": "From ve in yerinde kalır. Stop da aynı kalıbı alır."
+  },
+  {
+   "id": "s17",
+   "dil": "en",
+   "metin": "The fog stopped the plane from landing.",
+   "t0": 61.751,
+   "t1": 63.823,
+   "kelimeler": [
+    {
+     "w": "The",
+     "t0": 61.751,
+     "t1": 61.806
+    },
+    {
+     "w": "fog",
+     "t0": 61.806,
+     "t1": 62.133
+    },
+    {
+     "w": "stopped",
+     "t0": 62.133,
+     "t1": 62.569
+    },
+    {
+     "w": "the",
+     "t0": 62.569,
+     "t1": 62.824
+    },
+    {
+     "w": "plane",
+     "t0": 62.824,
+     "t1": 63.078
+    },
+    {
+     "w": "from",
+     "t0": 63.078,
+     "t1": 63.26
+    },
+    {
+     "w": "landing.",
+     "t0": 63.26,
+     "t1": 63.642
+    }
+   ],
+   "duyulan": "The fog stopped the plane from landing."
+  },
+  {
+   "id": "s18",
+   "dil": "tr",
+   "metin": "Sıra sende.",
+   "t0": 64.523,
+   "t1": 65.332,
+   "kelimeler": [
+    {
+     "w": "Sıra",
+     "t0": 64.523,
+     "t1": 64.796
+    },
+    {
+     "w": "sende",
+     "t0": 64.796,
+     "t1": 65.178
+    }
+   ],
+   "duyulan": "Sıra sende"
+  },
+  {
+   "id": "s19",
+   "dil": "en",
+   "metin": "Heavy rain prevented the players… the match. To finish, from finishing, from finish?",
+   "t0": 65.632,
+   "t1": 72.904,
+   "kelimeler": [
+    {
+     "w": "Heavy",
+     "t0": 65.632,
+     "t1": 65.887
+    },
+    {
+     "w": "Rain",
+     "t0": 65.887,
+     "t1": 66.141
+    },
+    {
+     "w": "prevented",
+     "t0": 66.141,
+     "t1": 66.577
+    },
+    {
+     "w": "the",
+     "t0": 66.577,
+     "t1": 66.741
+    },
+    {
+     "w": "players",
+     "t0": 66.741,
+     "t1": 67.232
+    },
+    {
+     "w": "the",
+     "t0": 67.232,
+     "t1": 69.214
+    },
+    {
+     "w": "match",
+     "t0": 69.214,
+     "t1": 69.687
+    },
+    {
+     "w": "to",
+     "t0": 69.687,
+     "t1": 70.687
+    },
+    {
+     "w": "finish",
+     "t0": 70.687,
+     "t1": 71.032
+    },
+    {
+     "w": "from",
+     "t0": 71.032,
+     "t1": 71.45
+    },
+    {
+     "w": "finishing",
+     "t0": 71.45,
+     "t1": 71.977
+    },
+    {
+     "w": "from",
+     "t0": 71.977,
+     "t1": 72.323
+    },
+    {
+     "w": "finish.",
+     "t0": 72.323,
+     "t1": 72.687
+    }
+   ],
+   "duyulan": "Heavy Rain prevented the players the match to finish from finishing from finish."
+  },
+  {
+   "id": "s20",
+   "dil": "tr",
+   "metin": "Cevap b, from finishing. From edat, ardından fiil -ing alır.",
+   "t0": 75.904,
+   "t1": 80.758,
+   "kelimeler": [
+    {
+     "w": "Cevap",
+     "t0": 75.904,
+     "t1": 76.322
+    },
+    {
+     "w": "B,",
+     "t0": 76.322,
+     "t1": 76.504
+    },
+    {
+     "w": "from",
+     "t0": 76.795,
+     "t1": 77.049
+    },
+    {
+     "w": "finishing,",
+     "t0": 77.049,
+     "t1": 77.522
+    },
+    {
+     "w": "from",
+     "t0": 77.868,
+     "t1": 78.286
+    },
+    {
+     "w": "edat,",
+     "t0": 78.286,
+     "t1": 78.759
+    },
+    {
+     "w": "ardından",
+     "t0": 78.922,
+     "t1": 79.449
+    },
+    {
+     "w": "fiil",
+     "t0": 79.449,
+     "t1": 79.831
+    },
+    {
+     "w": "ayenciye",
+     "t0": 79.831,
+     "t1": 80.395
+    },
+    {
+     "w": "alır.",
+     "t0": 80.395,
+     "t1": 80.577
+    }
+   ],
+   "duyulan": "Cevap B, from finishing, from edat, ardından fiil ayenciye alır."
+  },
+  {
+   "id": "s21",
+   "dil": "tr",
+   "metin": "Şimdi kendin kur: Gürültü uyumamı engelledi.",
+   "t0": 81.058,
+   "t1": 83.164,
+   "kelimeler": [
+    {
+     "w": "gürültü",
+     "t0": 81.058,
+     "t1": 81.822
+    },
+    {
+     "w": "uyumamı",
+     "t0": 81.822,
+     "t1": 82.294
+    },
+    {
+     "w": "engelledi.",
+     "t0": 82.294,
+     "t1": 82.949
+    }
+   ],
+   "duyulan": "gürültü uyumamı engelledi."
+  },
+  {
+   "id": "s22",
+   "dil": "en",
+   "metin": "The noise prevented me from sleeping.",
+   "t0": 86.164,
+   "t1": 88.454,
+   "kelimeler": [
+    {
+     "w": "The",
+     "t0": 86.164,
+     "t1": 86.546
+    },
+    {
+     "w": "noise",
+     "t0": 86.546,
+     "t1": 86.891
+    },
+    {
+     "w": "prevented",
+     "t0": 86.891,
+     "t1": 87.309
+    },
+    {
+     "w": "me",
+     "t0": 87.309,
+     "t1": 87.655
+    },
+    {
+     "w": "from",
+     "t0": 87.655,
+     "t1": 87.819
+    },
+    {
+     "w": "sleeping.",
+     "t0": 87.819,
+     "t1": 88.273
+    }
+   ],
+   "duyulan": "The noise prevented me from sleeping."
+  },
+  {
+   "id": "s23",
+   "dil": "tr",
+   "metin": "Engelleyen gürültü, engellenen ben, sonra from ve -ing.",
+   "t0": 88.754,
+   "t1": 94.322,
+   "kelimeler": [
+    {
+     "w": "Engeliyen",
+     "t0": 88.754,
+     "t1": 89.699
+    },
+    {
+     "w": "gürültü,",
+     "t0": 89.699,
+     "t1": 90.354
+    },
+    {
+     "w": "engellenen",
+     "t0": 90.663,
+     "t1": 91.372
+    },
+    {
+     "w": "ben,",
+     "t0": 91.372,
+     "t1": 91.59
+    },
+    {
+     "w": "sonra",
+     "t0": 92.009,
+     "t1": 92.354
+    },
+    {
+     "w": "from",
+     "t0": 92.354,
+     "t1": 92.954
+    },
+    {
+     "w": "ve",
+     "t0": 92.954,
+     "t1": 93.445
+    },
+    {
+     "w": "inc.",
+     "t0": 93.445,
+     "t1": 94.118
+    }
+   ],
+   "duyulan": "Engeliyen gürültü, engellenen ben, sonra from ve inc."
+  },
+  {
+   "id": "s24",
+   "dil": "tr",
+   "metin": "Özet: Bir işin olmasına engel olunduğunu söylerken prevent kullanırsın. Kalıp: özne, prevent, kişi ya da şey, from, fiil -ing.",
+   "t0": 95.022,
+   "t1": 106.357,
+   "kelimeler": [
+    {
+     "w": "Özet,",
+     "t0": 95.022,
+     "t1": 95.604
+    },
+    {
+     "w": "bir",
+     "t0": 96.077,
+     "t1": 96.295
+    },
+    {
+     "w": "işin",
+     "t0": 96.295,
+     "t1": 96.567
+    },
+    {
+     "w": "olmasına",
+     "t0": 96.567,
+     "t1": 97.058
+    },
+    {
+     "w": "engel",
+     "t0": 97.058,
+     "t1": 97.44
+    },
+    {
+     "w": "olunduğunu",
+     "t0": 97.44,
+     "t1": 97.949
+    },
+    {
+     "w": "söylerken",
+     "t0": 97.949,
+     "t1": 98.586
+    },
+    {
+     "w": "Prevent",
+     "t0": 98.586,
+     "t1": 99.186
+    },
+    {
+     "w": "kullanırsın.",
+     "t0": 99.186,
+     "t1": 99.822
+    },
+    {
+     "w": "Kalıp,",
+     "t0": 100.167,
+     "t1": 100.677
+    },
+    {
+     "w": "Özne,",
+     "t0": 100.986,
+     "t1": 101.422
+    },
+    {
+     "w": "Prevent,",
+     "t0": 101.84,
+     "t1": 102.367
+    },
+    {
+     "w": "Kişi",
+     "t0": 102.804,
+     "t1": 103.167
+    },
+    {
+     "w": "ya",
+     "t0": 103.167,
+     "t1": 103.258
+    },
+    {
+     "w": "da",
+     "t0": 103.258,
+     "t1": 103.404
+    },
+    {
+     "w": "Şey,",
+     "t0": 103.404,
+     "t1": 103.604
+    },
+    {
+     "w": "From,",
+     "t0": 104.04,
+     "t1": 104.367
+    },
+    {
+     "w": "Fil,",
+     "t0": 104.84,
+     "t1": 105.149
+    },
+    {
+     "w": "INC.",
+     "t0": 105.677,
+     "t1": 106.149
+    }
+   ],
+   "duyulan": "Özet, bir işin olmasına engel olunduğunu söylerken Prevent kullanırsın. Kalıp, Özne, Prevent, Kişi ya da Şey, From, Fil, INC."
+  },
+  {
+   "id": "s25",
+   "dil": "tr",
+   "metin": "Açılıştaki sorunun cevabı: to leave değil, from leaving.",
+   "t0": 106.657,
+   "t1": 110.851,
+   "kelimeler": [
+    {
+     "w": "Açılıştaki",
+     "t0": 106.657,
+     "t1": 107.493
+    },
+    {
+     "w": "sorunun",
+     "t0": 107.493,
+     "t1": 107.857
+    },
+    {
+     "w": "cevabı.",
+     "t0": 107.857,
+     "t1": 108.53
+    },
+    {
+     "w": "To",
+     "t0": 108.748,
+     "t1": 109.021
+    },
+    {
+     "w": "live",
+     "t0": 109.021,
+     "t1": 109.293
+    },
+    {
+     "w": "değil,",
+     "t0": 109.293,
+     "t1": 109.584
+    },
+    {
+     "w": "from",
+     "t0": 110.112,
+     "t1": 110.33
+    },
+    {
+     "w": "living.",
+     "t0": 110.33,
+     "t1": 110.657
+    }
+   ],
+   "duyulan": "Açılıştaki sorunun cevabı. To live değil, from living."
+  }
+ ],
+ "uyarilar": []
+}
