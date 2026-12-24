@@ -59,7 +59,7 @@ jobs:
           mkdir -p public/fonts parca && curl -sSfL -o public/fonts/Rubik.ttf "https://raw.githubusercontent.com/google/fonts/main/ofl/rubik/Rubik%5Bwght%5D.ttf"
           P=${{ matrix.parca }}; A=${P%-*}
           for d in 1 2 3; do
-            timeout 55m npx remotion render src/index.ts HalicShort "parca/p_$(printf %05d $A).mp4" --frames "$P" --concurrency 2 --codec h264 --crf 15 --muted \
+            C=2; [ $d -gt 1 ] && C=1; timeout 58m npx remotion render src/index.ts HalicShort "parca/p_$(printf %05d $A).mp4" --frames "$P" --concurrency $C --codec h264 --crf 15 --muted \
               --gl swangle --browser-executable "$(which google-chrome)" --timeout 600000 --log error && break; pkill -f chrome || true
           done
           ls -la parca/*.mp4
