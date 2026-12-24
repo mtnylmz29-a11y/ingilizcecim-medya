@@ -88,3 +88,15 @@
 - **Kenney sitesi** curl'e 403 veriyor: `media.githubusercontent.com/media/series-ai/jam-ready-assets/...` (LFS) kullan.
 - **Gemini TTS kotası** (429): ses.py kendi kendine başka modele geçer; satırlar `E:\ingilizcecim\tmp\ses_cache`'te önbellekte.
 - **Disk:** her bundle `E:\remotion-tmp`'ye ~1,3 GB kopyalar. Proje bitince oradaki `remotion-webpack-bundle-*` klasörlerini sil.
+
+## 5. Dersler: Despite/Although v2 (24 Aralık 2026, Metin'in düzeltmeleri)
+
+Örnek alınacak film artık bu sürüm: `filmler/2026-12-24-despite-although-3d/` (bilgisayarda `E:\ingilizcecim-3d\src\videos\halic`).
+- **Titreyen zemin:** iki yüzey aynı yükseklikteyse kareden kareye biri öne çıkar. Yüzeyler arasında en az birkaç cm bırak. Durağan kare bunu göstermez: her çekimden ardışık 5–10 kareyi yan yana kontrol et.
+- **Kesik başlangıç:** `ses.py` düzeltildi (Whisper 16 kHz, satır başı kırpılmıyor). Kelime zamanları artık doğru: eski `story.ts` kopyalarındaki `/ 1.5` bölmesi KALDIRILMALI.
+- **Görünmeyen güverte:** üçgenlerin sırası ters olunca yüzey üstten görünmez. Yeni nesneye yukarıdan ve yandan bak.
+- **Havada duran karakter:** yer yüksekliği rıhtımın dışında da rıhtım yüksekliğini verir; karakterleri gerçek zeminin üstüne koy, altlarına `blob` gölgesi ekle.
+- **Söz ile görüntü aynı olmalı:** "yağlıyor" denirken çekiç olmaz.
+- **Anlatım:** hikâye en çok ~15 sn. Türkçe cümle + iki İngilizce cümle kartta BÜTÜN ve renkli durur; altyazı y≈1405, yüz ve ağız kapanmaz; sonda geri sayımlı soru.
+- **Bulutta render (bilgisayar kapalıyken):** `Cartoon 3D render` iş akışı (film, cikti) kareleri 45'lik parçalara böler, 18 iş paralel çalışır; 69 sn'lik film ~2 saat. Kapak: `Cartoon 3D kapak` (kare no).
+
