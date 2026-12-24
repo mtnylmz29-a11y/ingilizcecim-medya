@@ -145,3 +145,17 @@ export const Captions: React.FC = () => {
   );
 };
 export const CAPTION_END = DUR;
+
+/** cover (inputProps { kapak: true }): title inside the middle 1080x1350, over the launch shot */
+export const Kapak: React.FC = () => {
+  const st: React.CSSProperties = { WebkitTextStroke: "26px #14101f", paintOrder: "stroke fill", textShadow: "0 12px 0 rgba(0,0,0,.5)" };
+  return (
+    <AbsoluteFill style={{ fontFamily: FONT, textAlign: "center" }}>
+      <style>{css}</style>
+      <div style={{ position: "absolute", left: 0, right: 0, top: 1190, whiteSpace: "nowrap", fontWeight: 900, fontSize: 128, lineHeight: 1.1 }}>
+        <div style={{ ...st, color: Y }}>Despite mı,</div><div style={{ ...st, color: WH }}>Although mu?</div>
+      </div>
+      <div style={{ position: "absolute", left: 0, right: 0, top: 1490 }}><span style={{ display: "inline-block", padding: "12px 34px 14px", borderRadius: 24, background: Y, color: "#14101f", fontWeight: 800, fontSize: 50 }}>Dilbilgisi · YDT / YDS</span></div>
+    </AbsoluteFill>
+  );
+};

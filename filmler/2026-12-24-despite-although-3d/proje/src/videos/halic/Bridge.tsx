@@ -14,7 +14,7 @@ import { useThree } from "@react-three/fiber";
 import { EffectComposer } from "@react-three/postprocessing";
 import { BlendFunction, BloomEffect, ToneMappingEffect, ToneMappingMode } from "postprocessing";
 import { World } from "./world";
-import { Captions } from "./Captions";
+import { Captions, Kapak } from "./Captions";
 import { InkPass, noInkFallback } from "./ink";
 import { LensBlur, GrainEffect } from "./lensblur";
 import { GradeEffect, GRADES, GRADE_STRENGTH, gradeFor } from "./grade";
@@ -106,7 +106,7 @@ export const BridgeShort: React.FC = () => {
     <AbsoluteFill style={{ background: "#cfe3f2" }}>
       {layersAt(f).map((l, i) => <ShotView key={i ? "over" : "base"} id={l.id} kit={kit} alpha={l.alpha} />)}
       {flash > 0 && <AbsoluteFill style={{ background: "#ffffff", opacity: flash }} />}
-      {!(getInputProps() as { kapak?: boolean }).kapak && <Captions />}
+      {(getInputProps() as { kapak?: boolean }).kapak ? <Kapak /> : <Captions />}
     </AbsoluteFill>
   );
 };
