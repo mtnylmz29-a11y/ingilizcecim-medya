@@ -1,5 +1,5 @@
 {
- "dur": 54.14,
+ "dur": 79.112,
  "satirlar": [
   {
    "id": "s01",
@@ -560,6 +560,226 @@
     }
    ],
    "duyulan": "Olduğdan sonra tam bir cümle gelir, öznesi ve fiili ile. There was a chain."
+  },
+  {
+   "id": "s10",
+   "dil": "tr",
+   "metin": "YDT tuzağı: Despite there was a chain. Yanlış! Despite'tan hemen sonra özne ve fiil gelmez.",
+   "t0": 52.29,
+   "t1": 61.13,
+   "kelimeler": [
+    {
+     "w": "YDT",
+     "t0": 52.29,
+     "t1": 53.27
+    },
+    {
+     "w": "tuzağı",
+     "t0": 53.27,
+     "t1": 53.97
+    },
+    {
+     "w": "Despite",
+     "t0": 53.97,
+     "t1": 54.79
+    },
+    {
+     "w": "there",
+     "t0": 54.79,
+     "t1": 55.25
+    },
+    {
+     "w": "was",
+     "t0": 55.25,
+     "t1": 55.43
+    },
+    {
+     "w": "a",
+     "t0": 55.43,
+     "t1": 55.63
+    },
+    {
+     "w": "chain",
+     "t0": 55.63,
+     "t1": 56.03
+    },
+    {
+     "w": "Yanlış",
+     "t0": 56.03,
+     "t1": 57.11
+    },
+    {
+     "w": "Despitetan",
+     "t0": 57.11,
+     "t1": 58.27
+    },
+    {
+     "w": "hemen",
+     "t0": 58.27,
+     "t1": 58.57
+    },
+    {
+     "w": "sonra",
+     "t0": 58.57,
+     "t1": 59.03
+    },
+    {
+     "w": "Özne",
+     "t0": 59.03,
+     "t1": 59.81
+    },
+    {
+     "w": "ve",
+     "t0": 59.81,
+     "t1": 60.07
+    },
+    {
+     "w": "fiil",
+     "t0": 60.07,
+     "t1": 60.45
+    },
+    {
+     "w": "gelmez",
+     "t0": 60.45,
+     "t1": 60.91
+    }
+   ],
+   "duyulan": "YDT tuzağı Despite there was a chain Yanlış Despitetan hemen sonra Özne ve fiil gelmez"
+  },
+  {
+   "id": "s11",
+   "dil": "tr",
+   "metin": "Sıra sende. Boşluğa hangisi gelir?",
+   "t0": 61.53,
+   "t1": 64.43,
+   "kelimeler": [
+    {
+     "w": "Sıra",
+     "t0": 61.53,
+     "t1": 62.11
+    },
+    {
+     "w": "sende.",
+     "t0": 62.11,
+     "t1": 62.61
+    },
+    {
+     "w": "Boşluğa",
+     "t0": 63.01,
+     "t1": 63.49
+    },
+    {
+     "w": "hangisi",
+     "t0": 63.49,
+     "t1": 63.99
+    },
+    {
+     "w": "gelir?",
+     "t0": 63.99,
+     "t1": 64.21
+    }
+   ],
+   "duyulan": "Sıra sende. Boşluğa hangisi gelir?"
+  },
+  {
+   "id": "s12",
+   "dil": "tr",
+   "metin": "Although! Çünkü it was raining tam bir cümle.",
+   "t0": 67.63,
+   "t1": 71.801,
+   "kelimeler": [
+    {
+     "w": "Although",
+     "t0": 67.63,
+     "t1": 68.27
+    },
+    {
+     "w": "çünkü",
+     "t0": 68.27,
+     "t1": 68.97
+    },
+    {
+     "w": "it",
+     "t0": 68.97,
+     "t1": 69.71
+    },
+    {
+     "w": "was",
+     "t0": 69.71,
+     "t1": 69.93
+    },
+    {
+     "w": "raining",
+     "t0": 69.93,
+     "t1": 70.37
+    },
+    {
+     "w": "tam",
+     "t0": 70.37,
+     "t1": 70.87
+    },
+    {
+     "w": "bir",
+     "t0": 70.87,
+     "t1": 71.09
+    },
+    {
+     "w": "cümle.",
+     "t0": 71.09,
+     "t1": 71.47
+    }
+   ],
+   "duyulan": "Although çünkü it was raining tam bir cümle."
+  },
+  {
+   "id": "s13",
+   "dil": "tr",
+   "metin": "Unutma: despite artı isim, although artı cümle.",
+   "t0": 72.301,
+   "t1": 76.912,
+   "kelimeler": [
+    {
+     "w": "Unutma.",
+     "t0": 72.301,
+     "t1": 73.021
+    },
+    {
+     "w": "Despite",
+     "t0": 73.461,
+     "t1": 73.781
+    },
+    {
+     "w": "Artı",
+     "t0": 73.781,
+     "t1": 74.481
+    },
+    {
+     "w": "isim.",
+     "t0": 74.481,
+     "t1": 74.861
+    },
+    {
+     "w": "All",
+     "t0": 75.221,
+     "t1": 75.501
+    },
+    {
+     "w": "Though",
+     "t0": 75.501,
+     "t1": 75.721
+    },
+    {
+     "w": "Artı",
+     "t0": 75.721,
+     "t1": 76.241
+    },
+    {
+     "w": "cümle.",
+     "t0": 76.241,
+     "t1": 76.601
+    }
+   ],
+   "duyulan": "Unutma. Despite Artı isim. All Though Artı cümle."
   }
  ],
  "uyarilar": []
