@@ -1,0 +1,92 @@
+# cartoon-3d (Remotion + three.js) filmi bulutta, ekran kartsiz: kareler paralel islere bolunur, sonra birlestirilir.
+# Film klasoru: ses/ (ses.py ciktisi) + ses_birlestir.py + proje/ (kaynak kod). Tarif: sistem/CARTOON3D.md
+name: Cartoon 3D render
+on:
+  workflow_dispatch:
+    inputs:
+      film: { description: "Film klasoru", required: true }
+      cikti: { description: "Cikti (gunler/<tarih>/<ad>)", required: true }
+      kapak: { description: "Kapak karesi", required: true, default: "418" }
+      kareler: { description: "bos = tum film; ornek 640-659 = yalniz deneme", required: false, default: "" }
+permissions:
+  contents: write
+concurrency: { group: cartoon3d-render, cancel-in-progress: false }
+env:
+  FILM: ${{ github.event.inputs.film }}
+  CIKTI: ${{ github.event.inputs.cikti }}
+jobs:
+  hazirla:
+    runs-on: ubuntu-latest
+    outputs: { liste: "${{ steps.l.outputs.liste }}" }
+    steps:
+      - uses: actions/checkout@v4
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg fonts-noto-color-emoji && pip install -q numpy scipy
+      - name: Ses zaman cizelgesi + miks
+        run: |
+          cd "$FILM" && python3 ses_birlestir.py && cd proje && npm install --no-audit --no-fund --silent
+          printf 'import {SPLASH_T,TOTAL} from "./src/videos/halic/story"; console.log(SPLASH_T, TOTAL);' > i.ts
+          npx esbuild i.ts --bundle --platform=node --format=cjs --outfile=i.cjs --log-level=error
+          cat > i.run.cjs <<'J'
+          global.document = { createElement: () => ({ getContext: () => new Proxy({}, { get: () => () => ({}) }) }) }; require("./i.cjs");
+          J
+          set -- $(node i.run.cjs); echo "splash $1 kare $2"; python3 audio-halic/halic_audio.py ../ses_son "$1"; echo "TOPLAM=$2" >> $GITHUB_ENV
+      - id: l
+        run: |
+          python3 - >> $GITHUB_OUTPUT <<'P'
+          import json, os
+          k = "${{ github.event.inputs.kareler }}"; n = int(os.environ["TOPLAM"])
+          a, b = map(int, k.split("-")) if k else (0, n - 1)
+          print("liste=" + json.dumps([f"{i}-{min(i+44, b)}" for i in range(a, b + 1, 45)]))
+          P
+      - uses: actions/upload-artifact@v4
+        with: { name: hazir, path: "${{ env.FILM }}/proje/src/videos/halic/zaman.json\n${{ env.FILM }}/proje/out/halic/mix.wav" }
+  render:
+    needs: hazirla
+    runs-on: ubuntu-latest
+    timeout-minutes: 180
+    strategy:
+      fail-fast: false
+      max-parallel: 18
+      matrix: { parca: "${{ fromJSON(needs.hazirla.outputs.liste) }}" }
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with: { name: hazir, path: "${{ env.FILM }}/proje" }
+      - name: Kareler
+        run: |
+          cd "$FILM/proje"; ls src/videos/halic/zaman.json out/halic/mix.wav
+          npm install --no-audit --no-fund --silent
+          mkdir -p public/fonts parca && curl -sSfL -o public/fonts/Rubik.ttf "https://raw.githubusercontent.com/google/fonts/main/ofl/rubik/Rubik%5Bwght%5D.ttf"
+          P=${{ matrix.parca }}; A=${P%-*}
+          for d in 1 2 3; do
+            timeout 55m npx remotion render src/index.ts HalicShort "parca/p_$(printf %05d $A).mp4" --frames "$P" --concurrency 2 --codec h264 --crf 15 --muted \
+              --gl swangle --browser-executable "$(which google-chrome)" --timeout 600000 --log error && break; pkill -f chrome || true
+          done
+          ls -la parca/*.mp4
+      - uses: actions/upload-artifact@v4
+        with: { name: "p_${{ matrix.parca }}", path: "${{ env.FILM }}/proje/parca" }
+  birlestir:
+    needs: [hazirla, render]
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with: { path: ind }
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+      - name: Birlestir
+        run: |
+          M=$(find ind/hazir -name mix.wav); Z=$(find ind/hazir -name zaman.json); mkdir -p "$(dirname "$CIKTI")" top
+          find ind -name 'p_*.mp4' -exec mv {} top/ \;
+          (cd top && for f in $(ls p_*.mp4 | sort); do echo "file '$f'"; done > l.txt)
+          if [ -n "${{ github.event.inputs.kareler }}" ]; then
+            ffmpeg -v error -y -f concat -safe 0 -i top/l.txt -c copy "$FILM/deneme.mp4"
+          else
+            ffmpeg -v error -y -f concat -safe 0 -i top/l.txt -i "$M" -map 0:v:0 -map 1:a:0 -c:v libx264 -preset slow -crf 19 -maxrate 6M -bufsize 12M -pix_fmt yuv420p -r 30 \
+              -af "volume=2dB,alimiter=limit=0.89" -c:a aac -b:a 192k -movflags +faststart -shortest "$CIKTI.mp4"
+            cp "$Z" "$FILM/zaman_son.json"
+          fi
+      - name: Depoya yaz
+        run: |
+          git config user.name "lemo-render"; git config user.email "actions@users.noreply.github.com"; rm -rf ind top
+          git add -A gunler "$FILM"; git commit -q -m "cartoon3d-render: $FILM"
+          for i in 1 2 3 4 5; do git pull -q --rebase && git push -q && exit 0; sleep 7; done; exit 1
