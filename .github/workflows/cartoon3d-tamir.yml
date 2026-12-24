@@ -1,0 +1,61 @@
+# "Cartoon 3D render" kosusunda takilan parcayi kucuk, tekli islerle yeniden cizer ve o kosunun diger parcalariyla birlestirir.
+name: Cartoon 3D tamir
+on:
+  workflow_dispatch:
+    inputs:
+      film: { description: "Film klasoru", required: true }
+      cikti: { description: "Cikti (gunler/<tarih>/<ad>)", required: true }
+      kosu: { description: "Asil kosunun run id'si", required: true }
+      eksik: { description: "Eksik kareler, JSON liste: [\"1575-1583\", ...]", required: true }
+      atla: { description: "Asil kosudan alinmayacak parca adi (p_01575)", required: true }
+permissions:
+  contents: write
+  actions: read
+env:
+  FILM: ${{ github.event.inputs.film }}
+  CIKTI: ${{ github.event.inputs.cikti }}
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    timeout-minutes: 80
+    strategy:
+      fail-fast: false
+      matrix: { parca: "${{ fromJSON(github.event.inputs.eksik) }}" }
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with: { name: hazir, path: "${{ env.FILM }}/proje", run-id: "${{ github.event.inputs.kosu }}", github-token: "${{ github.token }}" }
+      - run: |
+          cd "$FILM/proje"; npm install --no-audit --no-fund --silent
+          mkdir -p public/fonts parca && curl -sSfL -o public/fonts/Rubik.ttf "https://raw.githubusercontent.com/google/fonts/main/ofl/rubik/Rubik%5Bwght%5D.ttf"
+          P=${{ matrix.parca }}; A=${P%-*}
+          for d in 1 2 3; do
+            timeout 24m npx remotion render src/index.ts HalicShort "parca/p_$(printf %05d $A).mp4" --frames "$P" --concurrency 1 --codec h264 --crf 15 --muted \
+              --gl swangle --browser-executable "$(which google-chrome)" --timeout 600000 --log error && break; pkill -f chrome || true
+          done
+          ls -la parca/*.mp4
+      - uses: actions/upload-artifact@v4
+        with: { name: "p_${{ matrix.parca }}", path: "${{ env.FILM }}/proje/parca" }
+  birlestir:
+    needs: render
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with: { path: ind, run-id: "${{ github.event.inputs.kosu }}", github-token: "${{ github.token }}" }
+      - uses: actions/download-artifact@v4
+        with: { path: ind2 }
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+      - run: |
+          find ind -name "${{ github.event.inputs.atla }}.mp4" -delete
+          M=$(find ind/hazir -name mix.wav); Z=$(find ind/hazir -name zaman.json); mkdir -p "$(dirname "$CIKTI")" top
+          find ind ind2 -name 'p_*.mp4' -exec mv {} top/ \;
+          (cd top && for f in $(ls p_*.mp4 | sort); do echo "file '$f'"; done > l.txt); cat top/l.txt
+          ffmpeg -v error -y -f concat -safe 0 -i top/l.txt -i "$M" -map 0:v:0 -map 1:a:0 -c:v libx264 -preset slow -crf 19 -maxrate 6M -bufsize 12M -pix_fmt yuv420p -r 30 \
+            -af "volume=2dB,alimiter=limit=0.89" -c:a aac -b:a 192k -movflags +faststart -shortest "$CIKTI.mp4"
+          N=$(ffprobe -v error -count_packets -select_streams v -show_entries stream=nb_read_packets -of csv=p=0 "$CIKTI.mp4"); echo "kare: $N"
+          ffmpeg -v error -y -i "$CIKTI.mp4" -vf "fps=1/8.6,scale=360:-1,tile=4x2" -frames:v 1 "${CIKTI}_kareler.jpg"
+          cp "$Z" "$FILM/zaman_son.json"
+          git config user.name "lemo-render"; git config user.email "actions@users.noreply.github.com"; rm -rf ind ind2 top
+          git add "$(dirname "$CIKTI")" "$FILM/zaman_son.json"; git commit -q -m "cartoon3d-tamir: $CIKTI ($N kare)"
+          for i in 1 2 3 4 5; do git pull -q --rebase && git push -q && exit 0; sleep 7; done; exit 1
