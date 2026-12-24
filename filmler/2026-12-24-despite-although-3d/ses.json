@@ -46,6 +46,27 @@
    "id": "s09",
    "dil": "tr",
    "metin": "Although'dan sonra tam bir cümle gelir, öznesi ve fiiliyle: there was a chain."
+  },
+  {
+   "id": "s10",
+   "dil": "tr",
+   "metin": "YDT tuzağı: Despite there was a chain. Yanlış! Despite'tan hemen sonra özne ve fiil gelmez.",
+   "okunus": "Ye De Te tuzağı: Despite there was a chain. Yanlış! Despite'tan hemen sonra özne ve fiil gelmez."
+  },
+  {
+   "id": "s11",
+   "dil": "tr",
+   "metin": "Sıra sende. Boşluğa hangisi gelir?"
+  },
+  {
+   "id": "s12",
+   "dil": "tr",
+   "metin": "Although! Çünkü it was raining tam bir cümle."
+  },
+  {
+   "id": "s13",
+   "dil": "tr",
+   "metin": "Unutma: despite artı isim, although artı cümle."
   }
  ],
  "bas": 0.4,
