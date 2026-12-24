@@ -17,6 +17,9 @@ Hepsi `$LIB/styles/<ad>/` altında hazır demosuyla var: game-show, desktop-flyt
 
 Referans eşleşmeleri (ipucu): scifi-toon ↔ cizgi.anilar / cizgilianilarimiz; ipad-sketch ↔ koraygunes; midcentury-toon ↔ onurhuseyinkocak; hd-2d ↔ Clue/fidelis; flat-space-explainer ↔ ayvalik.defteri; cartoon-3d ↔ Segment Zero.
 
+### cartoon-3d (Metin 25 Aralık 2026'da beğendi: "Tarzını beğendim, bu stili kullanarak videolar yapabilirsin")
+`stil_sirasi.json`'da sıraya eklendi; artık BULUTTA da üretilir. lemo-opuscar'da yoktur: demo olarak `filmler/2026-12-24-despite-although-3d/` klasörü kopyalanır. Önce `sistem/CARTOON3D.md`'yi (özellikle §5) oku. Klasör ve kompozisyon adları (`src/videos/halic`, `HalicShort`) aynı kalır, iş akışları bunlara bağlıdır; konuya göre dünya, sahne, karakter, kart metinleri ve `ses_birlestir.py` içindeki satır listesi değişir. Aynı Haliç sahnesi yeniden kullanılmaz. Render: `Cartoon 3D render` (~2 saat; üretime erken başla), takılan parça için `Cartoon 3D tamir`, kapak için `Cartoon 3D kapak`. Denetmen bu stili lemo posteri yerine Despite/Although v2 videosuyla karşılaştırır.
+
 ### Diğer
 - `stil` alanına kütüphane adını aynen yaz (örn. `scifi-toon`).
 - Ortak: yazılar kalın ve net, anahtar kelime sarı/yeşil vurgulu; Türkçe harf yaması otomatik; 15+ kitle; mantıklı hikâye; müzik kuralı (aşağıdaki bölümler hâlâ geçerli).
