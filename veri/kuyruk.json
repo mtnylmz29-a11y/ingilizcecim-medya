@@ -1728,6 +1728,13 @@
   ],
   "senaryo": "veri/senaryolar/2026-12-24.md",
   "onerilen_dilim": "20:30",
-  "durum": "denetimde"
+  "durum": "onaylandi",
+  "onay": "otomatik (Denetmen, 2026-12-24 12:53 (TSİ))",
+  "denetim": {
+   "denetci": "Denetmen",
+   "sonuc": "GECTI",
+   "notlar": "21 kare incelendi (1080×1920, 24 fps, 89.6 sn, 13.8 MB, −14 LUFS). Senaryonun 7 adımı da var: açılış (iki çeviri), otogar sahnesi + öğrenci repliği, 'Otobüs yola çıktı mı?' donma + Hayır, 5 renkli blok + genel kalıp + ✗to leave/✓from leaving + İngiliz İngilizcesi notu, olumsuz/soru/us/stopped (sis, havalimanı) değişimleri yalnız değişen blok parlayarak, 2 kontrol sorusu (stadyum seçmeli; gürültü kendin kur), özet + açılışa dönüş + ingilizcecim.com. Renk kodu baştan sona tutarlı; Türkçe harfler düzgün; ana yazılar okunaklı. Stil iso-infographic stil_sirasi'na uygun, son 10 videoda yok; dioramalar poster kalitesine yakın, dolu. Bilgi: Oxford (prevent sb/sth from doing; BrE'de from'suz) ve Cambridge blog (prevent + -ing, to'lu hâl hata) ile doğru; 'from bazen düşer' eğilim olarak verilmiş. ses_kontrol temiz (26 satır); konuşma ~2.4 kelime/sn, müzik marimba −26 dB altta. Kapak dolu, başlık büyük ve 1080×1350 alanında. Küçük notlar (DUZELT değil): süre senaryodaki 80 sn yerine 89.6 sn (90 sınırı içinde); süre için İngiliz İngilizcesi notu yalnızca ekranda, kontrol (a) gerekçesi kısaltıldı; blok altı görev etiketleri ve gri not küçük; ilk sorudaki duraklama ~2 sn.",
+   "zaman": "2026-12-24 12:53 (TSİ)"
+  }
  }
 ]
