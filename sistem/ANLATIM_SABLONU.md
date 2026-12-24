@@ -9,6 +9,15 @@ Metin: "Video tarzına dikkat et. Hedef 15+ yaş grubu. Hikâyelendirme yapılac
 - Denetmen: bu maddelere aykırı cümle ya da sahne DUZELT sebebidir; cümleyi aynen alıntıla.
 - Takvim: 23, 24, 25 Aralık dilbilgisi; kelime günleri 26, 30 Aralık ve sonrası her 4. gün (görev metinlerindeki 13, 17, 21… yerine geçer). Bekleyen kelime yoksa dilbilgisi.
 
+## 🎙️ SÖZLÜ ANLATIM KURALI (Metin, 25 Aralık 2026: "Sözlü anlatımlara daha dikkat et")
+Senaryo yazarı, üretim ve Denetmen uygular; her stil için geçerlidir.
+- **Kulağa göre yaz:** cümleler kısa (en çok ~12 kelime), tek düşünce. Metni sesli okur gibi oku; takılan, yazı dili kokan ya da emir listesi gibi duran cümleyi yeniden yaz. Ekranda "+" ve "-ing" yazılır ama sesli metne "artı", "ing hâli" gibi formül okuması konmaz: "despite artı isim" yerine "despite'tan sonra isim gelir"; "fiilin -ing hâli" yerine bir örnek söyle ("despite seeing the chain").
+- **Ekran ile ses birbirini tamamlar:** kartta yazanı kelimesi kelimesine tekrar okuma; anlatıcı nedenini söyler.
+- **İngilizce, İngilizce okunur:** tam İngilizce cümleler ayrı `dil: en` satırıdır. Türkçe cümle içinde en çok bir-iki İngilizce kelime kalır, İngilizce yazımıyla.
+- **Akış:** satırlar birbirine bağlanır (Peki, ama, çünkü), art arda kopuk bildirimler dizilmez. Hız bütün satırlarda aynı duyulur; süreyi tutturmak için hızlandırma (tempo en çok 1.15), metni kısalt.
+- **Üretimden sonra zorunlu kontrol:** `ses/zaman.json` içindeki "duyulan" alanını her satırda metinle karşılaştır. Yanlış ya da eksik duyulan kelime varsa (özellikle konunun anahtar kelimesi) `okunus` alanını düzeltip satırı yeniden üret. İlk kelimenin baştan duyulduğunu kontrol et.
+- Denetmen: kopuk, formül gibi okunan ya da yanlış telaffuz edilen satır DUZELT sebebidir; satırı alıntıla.
+
 Bu şablon "mantıklı hikâye" kuralının YERİNE geçer. Hikâye anlatmıyoruz; **öğretmen gibi** anlatıyoruz. Sahneler yalnızca hedef yapının kullanıldığı ANI göstermek içindir (kısa, gerçekçi, konunun kendisi). Robot yarışması, köprü, ip uzatma gibi konuyla ilgisiz olay örgüsü YASAK.
 
 Ton: lise İngilizce öğretmeni. Türkçe anlatım, doğal İngilizce örnekler. Terimler Türkçe ("fiilin yalın hâli"). Kullanım eğilimlerini KESİN KURALA ÇEVİRME ("I think varsa mutlaka will" gibi genellemeler yasak; "genellikle", "daha doğal" de).
