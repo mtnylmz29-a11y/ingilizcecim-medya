@@ -1704,5 +1704,30 @@
   "media_id": "18489246427117420",
   "permalink": "https://www.instagram.com/reel/DhTKm6YK5U8/",
   "yayin_saati": "2026-12-23T20:29:55+03:00"
+ },
+ {
+  "id": "2026-12-24-gonderi",
+  "tarih": "2026-12-24",
+  "kademe": "ydt+yds",
+  "sinif": "YDT · YDS",
+  "bicim": "animasyon",
+  "uretim": "bulut (lemo-opuscar, iso-infographic; ses Gemini Kore)",
+  "stil": "iso-infographic",
+  "seri": "dilbilgisi",
+  "baslik": "Prevent … from + -ing",
+  "aciklama": "\"Kar, otobüsün kalkmasını engelledi.\" İngilizcede \"prevented the bus to leave\" mi, \"prevented the bus from leaving\" mi? 🚌❄️\n\n✅ Kalıp: Özne + prevent + kişi/şey + from + fiil-ing\n• The snow prevented the bus from leaving.\n• The noise prevented me from sleeping.\n• stop da aynı kalıbı alır: The fog stopped the plane from landing.\n\n⚠️ YDT/YDS tuzağı: from bir edattır; ardından fiil -ing gelir. \"prevent … to do\" yanlıştır.\n\nKendini dene: \"Heavy rain prevented the players ___ the match.\" Cevabını yoruma yaz 👇\n\ningilizcecim.com\n\n#ingilizce #ydt #yds #yökdil #ingilizcedilbilgisi #grammar #ingilizceöğren #ingilizcecim",
+  "film": "filmler/2026-12-24-prevent-from",
+  "mp4": "https://raw.githubusercontent.com/mtnylmz29-a11y/ingilizcecim-medya/90388efc5862dd4cf13b9063e3e3b5e4710f2772/gunler/2026-12-24/prevent_from.mp4",
+  "kareler": "https://github.com/mtnylmz29-a11y/ingilizcecim-medya/blob/90388efc5862dd4cf13b9063e3e3b5e4710f2772/gunler/2026-12-24/prevent_from_kareler.jpg",
+  "kapak": "https://raw.githubusercontent.com/mtnylmz29-a11y/ingilizcecim-medya/90388efc5862dd4cf13b9063e3e3b5e4710f2772/gunler/2026-12-24/prevent_from_kapak.jpg",
+  "sure_sn": 89.6,
+  "kaynaklar": [
+   "https://www.oxfordlearnersdictionaries.com/definition/english/prevent",
+   "https://dictionaryblog.cambridge.org/2023/10/04/things-that-prevent-progress/",
+   "https://www.oxfordlearnersdictionaries.com/definition/english/stop"
+  ],
+  "senaryo": "veri/senaryolar/2026-12-24.md",
+  "onerilen_dilim": "20:30",
+  "durum": "denetimde"
  }
 ]
