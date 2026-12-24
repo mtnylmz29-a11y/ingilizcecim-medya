@@ -1,0 +1,30 @@
+# cartoon-3d filminin kapagi (Kapak bileseni) + 8 karelik ozet
+name: Cartoon 3D kapak
+on:
+  workflow_dispatch:
+    inputs:
+      film: { description: "Film klasoru", required: true }
+      cikti: { description: "Cikti (gunler/<tarih>/<ad>)", required: true }
+      kare: { description: "Kapak karesi", required: true }
+permissions:
+  contents: write
+jobs:
+  kapak:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    env:
+      FILM: ${{ github.event.inputs.film }}
+      CIKTI: ${{ github.event.inputs.cikti }}
+    steps:
+      - uses: actions/checkout@v4
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg && pip install -q numpy
+      - run: |
+          cd "$FILM" && python3 ses_birlestir.py > /dev/null && cd proje && npm install --no-audit --no-fund --silent && mkdir -p public/fonts out
+          curl -sSfL -o public/fonts/Rubik.ttf "https://raw.githubusercontent.com/google/fonts/main/ofl/rubik/Rubik%5Bwght%5D.ttf"
+          echo '{"kapak": true}' > props.json
+          for d in 1 2 3; do timeout 8m npx remotion still src/index.ts HalicShort out/kapak.jpg --frame ${{ github.event.inputs.kare }} --props props.json --image-format jpeg --jpeg-quality 92 --gl swangle --browser-executable "$(which google-chrome)" --timeout 400000 --log error && break; done
+          cd "$GITHUB_WORKSPACE" && mkdir -p "$(dirname "$CIKTI")" && cp "$FILM/proje/out/kapak.jpg" "${CIKTI}_kapak.jpg"
+          if [ -f "$CIKTI.mp4" ]; then ffmpeg -v error -y -i "$CIKTI.mp4" -vf "fps=1/8.6,scale=360:-1,tile=4x2" -frames:v 1 "${CIKTI}_kareler.jpg"; fi
+          git config user.name "lemo-render"; git config user.email "actions@users.noreply.github.com"
+          git add "$(dirname "$CIKTI")"; git commit -q -m "cartoon3d-kapak: $CIKTI"; git stash -q -u || true
+          for i in 1 2 3 4 5; do git pull -q --rebase && git push -q && exit 0; sleep 7; done; exit 1
