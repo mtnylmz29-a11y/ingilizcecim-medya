@@ -1,0 +1,4 @@
+Engine: lemo-opuscar (lemomo-ai), styles/ipad-sketch demo page code, MIT licence — cut down into engine.js.
+Fonts: Caveat (SIL OFL 1.1, Google Fonts) · Fredoka (SIL OFL 1.1, lemo core/fonts).
+Voice: Gemini TTS "Kore". Music: sistem/lemo/mix.py (ukulele, synthesised) + synthesised pencil foley (mix.py).
+Map: hand-traced rough coastline sketch (no map data used).
