@@ -1750,5 +1750,33 @@
     "media_id": "18145972120619716",
     "permalink": "https://www.instagram.com/reel/DhVvZYnhu2d/",
     "yayin_saati": "2026-12-24T20:30:01+03:00"
+  },
+  {
+    "id": "2026-12-25-gonderi",
+    "tarih": "2026-12-25",
+    "kademe": "ydt+yds",
+    "sinif": "YDT · YDS",
+    "bicim": "animasyon",
+    "uretim": "bulut (lemo-opuscar, ipad-sketch; ses Gemini Kore)",
+    "stil": "ipad-sketch",
+    "seri": "dilbilgisi",
+    "baslik": "The former / the latter",
+    "aciklama": "İspanya ve Portekiz 1494'te dünyayı ikiye böldü: \"The former took the west, and the latter took the east.\" Peki batıyı kim aldı? 🗺️\n\n📌 the former = ilk anılan · the latter = ikinci anılan\n📌 Anlamı sıra belirler: isimlerin yeri değişirse gönderme de değişir.\n📌 Üç ve daha fazla isimde genellikle the first / the last ya da ismin kendisi.\n\nYDT okuma parçalarında sık karşına çıkar. Yorumlara yaz: \"Edison and Tesla… ___ supported direct current.\" The former mı, the latter mı?\n\ningilizcecim.com\n\n#ydt #yds #ingilizce #ingilizcedilbilgisi #theformer #thelatter #ingilizcecim",
+    "film": "filmler/2026-12-25-former-latter",
+    "mp4": "https://raw.githubusercontent.com/mtnylmz29-a11y/ingilizcecim-medya/dde6815ac01a8afd98a0adb70016d32c361b1986/gunler/2026-12-25/former_latter.mp4",
+    "kareler": "https://github.com/mtnylmz29-a11y/ingilizcecim-medya/blob/dde6815ac01a8afd98a0adb70016d32c361b1986/gunler/2026-12-25/former_latter_kareler.jpg",
+    "kapak": "https://raw.githubusercontent.com/mtnylmz29-a11y/ingilizcecim-medya/dde6815ac01a8afd98a0adb70016d32c361b1986/gunler/2026-12-25/former_latter_kapak.jpg",
+    "sure_sn": 89.8,
+    "kaynaklar": [
+      "https://www.merriam-webster.com/grammar/former-and-latter-usage",
+      "https://www.merriam-webster.com/dictionary/the%20latter",
+      "https://www.dictionary.com/e/former-vs-latter/",
+      "https://www.worldhistory.org/Treaty_of_Tordesillas/",
+      "https://www.let.rug.nl/usa/documents/before-1600/the-treaty-of-tordesillas-june-7-1494.php"
+    ],
+    "senaryo": "veri/senaryolar/2026-12-25.md",
+    "onerilen_dilim": "20:30",
+    "durum": "denetimde",
+    "uretim_notu": "Stil: sıradaki comic-history görüntü üreteciyle kukla parça sayfaları ister (STYLE.md §10); ücretsiz üreteç yok (ElevenLabs görüntü ~1218 kredi/görsel, ses yedeğini tüketir), STILLER kuralıyla bir sonrakiyle (ipad-sketch) yer değiştirildi. Süre: senaryo metni 110.8 sn çıktı; 90 sn için s08, s09, s13, s14, s18, s19 satırları yalnızca ekranda (kart/not olarak) bırakıldı, tempo 1.15, bekleme 2.2 sn. Ses: s25 için ses_kontrol uyarısı yanlış alarmdı ('kuşattı'daki tt kapanma sessizliği; son hece 138 Hz sesli konuşma) — mikste hecenin kesilmemesi için 100 ms boşluğa −40 dB oda sesi eklendi. Whisper s06'yı 'Batu Yuki moz' duydu (kısa satır); ses dalgası 3 hece grubu, 1.5 sn, normal görünüyor — dinleyerek kontrol edin."
   }
 ]

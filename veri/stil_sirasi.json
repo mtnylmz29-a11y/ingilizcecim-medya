@@ -3,8 +3,8 @@
  "stiller": [
   "scifi-toon",
   "iso-infographic",
-  "comic-history",
   "ipad-sketch",
+  "comic-history",
   "game-show",
   "crayon-world",
   "midcentury-toon",
@@ -22,7 +22,7 @@
   "crayon-book",
   "scratch-film"
  ],
- "sonraki": 2,
+ "sonraki": 3,
  "gecmis": [
   {
    "tarih": "2026-12-23",
@@ -38,6 +38,11 @@
    "tarih": "2026-12-26",
    "id": "2026-12-23-gonderi",
    "stil": "cartoon-3d"
+  },
+  {
+   "tarih": "2026-12-25",
+   "id": "2026-12-25-gonderi",
+   "stil": "ipad-sketch"
   }
  ]
 }
