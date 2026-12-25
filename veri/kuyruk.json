@@ -1776,7 +1776,14 @@
     ],
     "senaryo": "veri/senaryolar/2026-12-25.md",
     "onerilen_dilim": "20:30",
-    "durum": "denetimde",
-    "uretim_notu": "Stil: sıradaki comic-history görüntü üreteciyle kukla parça sayfaları ister (STYLE.md §10); ücretsiz üreteç yok (ElevenLabs görüntü ~1218 kredi/görsel, ses yedeğini tüketir), STILLER kuralıyla bir sonrakiyle (ipad-sketch) yer değiştirildi. Süre: senaryo metni 110.8 sn çıktı; 90 sn için s08, s09, s13, s14, s18, s19 satırları yalnızca ekranda (kart/not olarak) bırakıldı, tempo 1.15, bekleme 2.2 sn. Ses: s25 için ses_kontrol uyarısı yanlış alarmdı ('kuşattı'daki tt kapanma sessizliği; son hece 138 Hz sesli konuşma) — mikste hecenin kesilmemesi için 100 ms boşluğa −40 dB oda sesi eklendi. Whisper s06'yı 'Batu Yuki moz' duydu (kısa satır); ses dalgası 3 hece grubu, 1.5 sn, normal görünüyor — dinleyerek kontrol edin."
+    "durum": "onaylandi",
+    "uretim_notu": "Stil: sıradaki comic-history görüntü üreteciyle kukla parça sayfaları ister (STYLE.md §10); ücretsiz üreteç yok (ElevenLabs görüntü ~1218 kredi/görsel, ses yedeğini tüketir), STILLER kuralıyla bir sonrakiyle (ipad-sketch) yer değiştirildi. Süre: senaryo metni 110.8 sn çıktı; 90 sn için s08, s09, s13, s14, s18, s19 satırları yalnızca ekranda (kart/not olarak) bırakıldı, tempo 1.15, bekleme 2.2 sn. Ses: s25 için ses_kontrol uyarısı yanlış alarmdı ('kuşattı'daki tt kapanma sessizliği; son hece 138 Hz sesli konuşma) — mikste hecenin kesilmemesi için 100 ms boşluğa −40 dB oda sesi eklendi. Whisper s06'yı 'Batu Yuki moz' duydu (kısa satır); ses dalgası 3 hece grubu, 1.5 sn, normal görünüyor — dinleyerek kontrol edin.",
+    "onay": "otomatik (Denetmen, 2026-12-25 13:13 (TR))",
+    "denetim": {
+      "denetci": "Denetmen",
+      "sonuc": "GECTI",
+      "notlar": "18 kare + tam çözünürlüklü 6 kare incelendi. Senaryonun 7 adımı var (açılış iki çeviri, 1494 Tordesillas haritası + replik, 'Batıyı kim aldı?' donma, parçalar + renkli oklar + kalıp kartı, sıra değişimi ✗ ve 3+ isim notu ekranda, Edison/Tesla seçme + Fatih/Kanuni kurma, özet + açılışa dönüş ✓). Bilgi doğru (MW iki sayfa + Dictionary.com; 3+ isim 'genellikle', yazı dili 'çoğunlukla' — kesin kural değil). Stil ipad-sketch sırayla uyumlu, son 10'da yok; çizim posterle aynı dil, renk kodu (mavi=1., yeşil=2.) tutarlı, Türkçe harfler düzgün. Ses: ses_kontrol temiz, fon ukulele -26 dB. Teknik: 89.8 sn, 1080×1920, 42.3 MB; kapak dolu, başlık 1080×1350 alanda. Küçük notlar (DUZELT değil): s22 ve s23 sessizlik olmadan doğrudan başlıyor, Whisper s23'teki 'The former' ve s06'yı eksik/bozuk duydu (dalga normal, dinleyerek teyit önerilir); süre senaryodaki 85 yerine 89.8 sn (90 sınırı içinde).",
+      "zaman": "2026-12-25 13:13 (TR)"
+    }
   }
 ]
