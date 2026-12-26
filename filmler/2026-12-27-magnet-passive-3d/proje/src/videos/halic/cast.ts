@@ -4,9 +4,9 @@
 // the sun, painted crescent in the drawing); standing ones get a soft multiply contact blob. Effects are unlit cards.
 // Cards, effects and blobs live on the NOINK layer so the world ink pass never outlines their quads.
 import * as THREE from "three";
-import { Pen, bodyFront, bodySide, yeniceri, levent, BIZANS, SULTAN, PASA, fxSplash, fxShadow, fxContact, Outfit, Expr, FrontOpts, SideOpts } from "./toon";
-import { FPS, D0, SHOTS, V3, clamp01, BridgeState, SLIDE, SLIDE_CUT, SPLASH_T } from "./story";
-import { trackPose, TRACK, groundY, CHX, SHIP, TENT, WALK_Y, FLOAT_Y } from "./halic";
+import { Pen, bodyFront, bodySide, WORKER, fxPulse, fxSpark, fxPuff, fxShadow, fxContact, Outfit, Expr, FrontOpts, SideOpts } from "./toon";
+import { FPS, SHOTS, clamp01, CUE, smooth } from "./story";
+import { X, sparksAt } from "./factory";
 import { LIGHTS } from "./lights";
 import { NOINK } from "./ink";
 import { cardShade, blobMaterial, CARD_K } from "./cardshade";
@@ -212,140 +212,48 @@ const blob = (out: Stage, x: number, y: number, z: number, sc = 1, k = 1) => {
     w: 0.52 * sc, h: 0.4 * sc, flat: true, rot });
 };
 
-// ---------------- crowd by shot (Haliç 1453) ----------------
+// ---------------- crew by shot ----------------
 export type Stage = { places: Place[]; fx: FxPlace[] };
-type ShipPose = { x: number; y: number; z: number; yaw: number; pitch: number; roll?: number };
-export type Fleet = { ships: ShipPose[]; ropes: [V3, V3][] };
-
-const OTTO = [0, 1, 2, 3].map((v) => yeniceri(v));
-const LEV = [0, 1, 2].map((v) => levent(v));
-const BIZ = [0, 1, 2].map((v) => BIZANS(v));
-const fwdOf = (yaw: number) => [Math.sin(yaw), Math.cos(yaw)] as const;
-/** a point in a ship's local frame (x right, y up from keel, z toward the bow) -> world */
-const onShip = (p: ShipPose, lx: number, ly: number, lz: number): V3 => {
-  const [fx, fz] = fwdOf(p.yaw), cp = Math.cos(p.pitch), sp = Math.sin(p.pitch);
-  const y = ly * cp - lz * sp, zz = lz * cp + ly * sp;
-  return [p.x + fx * zz + fz * lx, p.y + y, p.z + fz * zz - fx * lx];
+const CREW = [0, 1, 2, 3].map((v) => WORKER(v));
+type Spot = { i: number; v: number; x: number; z: number; expr: Expr; facing?: -1 | 0 | 1; look?: number; wave?: number; y?: number; headTilt?: number };
+const put = (out: Stage, cam: CamInfo, t: number, s: Spot) => {
+  const y = s.y ?? 0;
+  out.places.push(person(cam, { i: s.i, o: CREW[s.v], okey: `w${s.v}` }, s.x, y, s.z, { side: false, mirror: false },
+    { mode: "stand", expr: s.expr, facing: s.facing ?? 0, look: s.look ?? 0, wave: s.wave, headTilt: s.headTilt ?? 0, blink: lidAt(t, s.i) }, {}));
+  blob(out, s.x, y, s.z);
 };
-const AFLOAT = FLOAT_Y;
-const INSIDE: [number, number, number][] = [[-8, -6, 0.2], [14, 8, -0.15], [-30, 12, 0.1], [36, -12, 0.25], [6, 18, -0.3], [-18, -18, 0.05]];
-const OUTSIDE: [number, number, number][] = [[-74, -4, 0], [-82, 14, 0.15], [-90, -16, -0.1], [-104, 4, 0.05], [-112, -22, 0.2], [-120, 20, -0.1]];
-const bobPose = (x: number, z: number, yaw: number, t: number, i: number): ShipPose => ({ x, y: AFLOAT + 0.06 * Math.sin(t * 1.3 + i), z, yaw, pitch: 0.012 * Math.sin(t * 1.1 + i * 2), roll: 0.02 * Math.sin(t * 0.9 + i) });
-
-/** the slipway ship's progress u per shot (story time), see halic.ts trackPose */
-const slideU = (id: number, t: number) => {
-  const s = SHOTS[id - 1], k = clamp01((t - s.a / FPS) / Math.max(0.1, (s.b - s.a) / FPS));
-  if (s.crowd === "haul") return 0.405 + 0.03 * k;
-  if (s.crowd === "work") return 0.03;
-  if (s.crowd === "slide") return SLIDE(k);
-  return -1;
-};
-export const fleetAt = (id: number, t: number): Fleet => {
-  const s = SHOTS[id - 1], out: Fleet = { ships: [], ropes: [] };
-  const u = slideU(id, t);
-  const inside = s.fleet === "inside" || s.fleet === "both", outside = s.fleet === "outside" || s.fleet === "both";
-  if (u >= 0) {
-    const p = trackPose(u), afloat = u >= 1.0699;
-    out.ships.push(afloat ? bobPose(p.x, p.z, p.yaw, t, 0) : { x: p.x, y: p.y, z: p.z, yaw: p.yaw, pitch: p.pitch, roll: 0.01 * Math.sin(t * 6) });
-    if (s.crowd === "haul" || s.crowd === "slide") for (const side of [-1, 1]) for (const k of [0, 1]) {
-      const a = onShip(out.ships[0], side * 1.6, SHIP.D - 0.3, 6.5 - k * 6);
-      const [fx, fz] = fwdOf(p.yaw), lead = 9 + k * 3;
-      const bx = a[0] + fx * lead + fz * side * 2.2, bz = a[2] + fz * lead - fx * side * 2.2;
-      // once the galley goes down the ramp the ropes run back to the men on the quay (they brake it)
-      if (s.crowd === "slide" && t >= SLIDE_CUT) { if (k) out.ropes.push([onShip(out.ships[0], side * 1.4, SHIP.D - 0.2, -6.5), [26 + side * 6.4, D0 + 1.05, 32.6]]); continue; }
-      out.ropes.push([a, [bx, groundY(bx, bz) + 1.05, bz]]);
-    }
-  }
-  if (s.fleet === "chain") out.ships.push(bobPose(CHX - 10.2, 2, Math.PI / 2, t, 1), bobPose(CHX - 22, -12, Math.PI / 2 + 0.1, t, 2), bobPose(CHX - 30, 10, Math.PI / 2 - 0.1, t, 3));
-  if (inside) INSIDE.slice(0, s.fleet === "both" ? 6 : 4).forEach(([x, z, dy], i) => out.ships.push(bobPose(x + 0.6 * (t - s.a / FPS), z, Math.PI / 2 + dy, t, i + 4)));
-  if (outside) OUTSIDE.slice(0, 4).forEach(([x, z, dy], i) => out.ships.push(bobPose(x, z, Math.PI / 2 + dy, t, i + 10)));
-  return out;
-};
-
-/** crews hauling the slipway ship: two files beside the path ahead of the bow, leaning into the ropes */
-const haulers = (id: number, t: number, cam: CamInfo, out: Stage, cheer: boolean) => {
-  const s = SHOTS[id - 1], u = slideU(id, t), p = trackPose(u), [fx, fz] = fwdOf(p.yaw);
-  for (let i = 0; i < 24; i++) {
-    const side = i % 2 ? 1 : -1, k = i >> 1, lead = 10.5 + k * 1.25 + (hh(i) - 0.5) * 0.4, lat = side * (2.4 + (k % 2) * 0.9 + hh(i, 2) * 0.3);
-    const ship = onShip({ ...p, pitch: 0 }, 0, 0, 0);
-    const quay = s.crowd === "slide" && t >= SLIDE_CUT; // launching: everyone stands on the quay, both sides of the ramp
-    const x = quay ? 26 + side * (5.2 + k * 1.35 + hh(i, 4) * 0.4) : ship[0] + fx * lead + fz * lat;
-    const z = quay ? 32.0 + (k % 3) * 1.1 + hh(i, 5) * 0.4 : ship[2] + fz * lead - fx * lat, y = groundY(x, z);
-    const who: Who = { i, o: OTTO[vOf(i)], okey: `y${vOf(i)}` };
-    const expr: Expr = cheer ? (["laugh", "grin", "relief_open"] as Expr[])[i % 3] : (["pained", "stern", "pained", "grin"] as Expr[])[i % 4];
-    const ph = q(((t * 0.9 + hh(i, 3)) % 1), 60);
-    const fo: FrontOpts = cheer ? { mode: "stand", expr, wave: i % 3 ? q(Math.sin(t * 9 + i), 30) : undefined, blink: lidAt(t, i) }
-      : { mode: "march", phase: ph, lift: 30, expr, tilt: -6 * side, blink: lidAt(t, i) };
-    const view = viewOf(cam, x, z, fx, fz);
-    const so: SideOpts = { mode: "march", phase: ph, expr, stomp: 0.7, stride: 0.5 * view.fs, blink: lidAt(t, i) };
-    out.places.push(person(cam, who, x, y, z, cheer ? { side: false, mirror: false } : view, fo, so));
-    blob(out, x, y, z);
-  }
-};
-/** workers laying and greasing the logs along the slipway (hammer swings + a few carrying buckets) */
-const workers = (t: number, cam: CamInfo, out: Stage) => {
-  for (let i = 0; i < 18; i++) {
-    const u = 0.1 + i * 0.012, pt = TRACK.getPointAt(u), tg = TRACK.getTangentAt(u), side = i % 2 ? 1 : -1;
-    const x = pt.x + tg.z * side * 3.1, z = pt.z - tg.x * side * 3.1, y = groundY(x, z);
-    const who: Who = { i: i + 40, o: OTTO[vOf(i + 1)], okey: `y${vOf(i + 1)}` };
-    const hit = i % 3 !== 2, k = hit ? q(0.5 + 0.5 * Math.sin(t * 5.5 + i * 1.7), 20) : 0;
-    const fo: FrontOpts = { mode: "stand", expr: (["stern", "grin", "pained"] as Expr[])[i % 3], prop: hit ? ["hammer", k] : null, facing: side > 0 ? -1 : 1, blink: lidAt(t, i + 40) };
-    out.places.push(person(cam, who, x, y, z, { side: false, mirror: false }, fo, {}));
-    blob(out, x, y, z);
-  }
-};
-/** sailors on the bow of the galley stopped at the chain */
-const sailors = (t: number, cam: CamInfo, out: Stage, fl: Fleet, tShot: number) => {
-  const sh = fl.ships[0];
-  [[-0.9, 5.6], [0.8, 4.4], [-0.3, 2.6], [1.0, 0.6]].forEach(([lx, lz], i) => {
-    const [x, y, z] = onShip(sh, lx, SHIP.D - 0.12, lz);
-    const inHorn = sh.x > CHX; // stopped at the chain: worried; inside the Horn: relieved
-    const expr: Expr = inHorn ? (["grin", "laugh", "smile", "grin"] as Expr[])[i] : (["nervous", "stern", "stern", "nervous"] as Expr[])[i];
-    blob(out, x, y, z);
-    out.places.push(person(cam, { i: i + 60, o: LEV[i % 3], okey: `l${i % 3}` }, x, y, z, { side: false, mirror: false }, { mode: "stand", expr, blink: lidAt(t, i + 60), look: i % 2 ? 1 : -1 }, {}));
-  });
-};
-/** the Sultan's council at the map table */
-const council = (id: number, t: number, cam: CamInfo, out: Stage) => {
-  const [tx, , tz] = TENT, y = groundY(tx, tz), s = SHOTS[id - 1], tl = t - s.a / FPS, point = s.cue !== undefined && t >= s.cue - LEAD;
-  const fo: FrontOpts = { mode: "stand", expr: point ? "smile" : "stern", wave: point ? 1 : undefined, facing: point ? 1 : 0, blink: lidAt(t, 90) };
-  out.places.push(person(cam, { i: 90, o: SULTAN, okey: "sultan" }, tx + 0.2, y, tz - 11.0, { side: false, mirror: false }, fo, {}, 1.04));
-  blob(out, tx + 0.2, y, tz - 11.0, 1.1);
-  ([[-1.25, -10.7, "p", "nervous"], [1.35, -10.6, "p2", "stern"], [-2.3, -9.6, "g", "stern"], [2.7, -9.4, "g2", "stern"]] as const).forEach(([dx, dz, k, e], i) => {
-    const o = k.startsWith("p") ? PASA : OTTO[i % 4], expr: Expr = point && k.startsWith("p") ? "shock" : tl < 0.6 ? "stern" : e;
-    out.places.push(person(cam, { i: 91 + i, o, okey: k }, tx + dx, groundY(tx + dx, tz + dz), tz + dz, { side: false, mirror: false }, { mode: "stand", expr, blink: lidAt(t, 91 + i), facing: dx < 0 ? 1 : -1 }, {}));
-    blob(out, tx + dx, groundY(tx + dx, tz + dz), tz + dz);
-  });
-};
-/** Byzantine guards on the sea wall walkway, watching the Horn */
-const guards = (t: number, cam: CamInfo, out: Stage, expr: Expr) => {
-  for (let i = 0; i < 9; i++) {
-    const x = -3 + i * 2.6, z = -34.9, y = WALK_Y;
-    out.places.push(person(cam, { i: 120 + i, o: BIZ[i % 3], okey: `b${i % 3}` }, x, y, z, { side: false, mirror: false },
-      { mode: "stand", expr: i % 3 === 1 ? "nervous" : expr, blink: lidAt(t, 120 + i), look: i % 2 ? -1 : 1 }, {}));
-    blob(out, x, y, z);
-  }
-};
-
-/** everything with a face in shot `id` at time t */
-export const stage = (id: number, t: number, _b: BridgeState, cam: CamInfo): Stage => {
+/** everything with a face (and the drawn effects) in shot `id` at time t */
+export const stage = (id: number, t: number, cam: CamInfo): Stage => {
   const out: Stage = { places: [], fx: [] };
-  const s = SHOTS[id - 1], tl = t - s.a / FPS;
+  const s = SHOTS[id - 1];
   LNAME = s.light;
   findSun(cam, SUN);
-  const fl = fleetAt(id, t);
-  if (s.crowd === "haul") haulers(id, t, cam, out, false);
-  if (s.crowd === "slide") {
-    haulers(id, t, cam, out, t >= SPLASH_T - 0.25);
-    const p = trackPose(slideU(id, t)), su = (t - SPLASH_T) / 0.85, [fx, fz] = fwdOf(p.yaw);
-    if (su > 0 && su < 1) for (const [side, sc] of [[-1, 0.9], [1, 1]] as const) // spray thrown up on both sides of the bow, outside the hull
-      out.fx.push({ key: `splash${q(su, 30)}`, cw: 800, ch: 800, draw: (pp) => fxSplash(pp, q(su, 30)), x: p.x + fx * 6 + fz * side * 4.2, y: 2.0 * sc, z: p.z + fz * 6 - fx * side * 4.2, w: 5.4 * sc, h: 5.4 * sc });
+  const P = (o: Spot) => put(out, cam, t, o);
+  const hall = (e: (i: number) => Expr, look: number) => { // two people at every station, seen along the hall
+    X.forEach((x, k) => { P({ i: 200 + k, v: k % 4, x: x - 1.6, z: 1.0, expr: e(k), look, facing: look > 0 ? 1 : 0 }); P({ i: 210 + k, v: (k + 1) % 4, x: x + 2.3, z: 1.5, expr: e(k + 3), look }); });
+  };
+  if (s.set === "hero") { if (t < CUE.hallCut) { P({ i: 1, v: 3, x: X[4] - 1.62, z: -0.5, expr: "neutral", look: 1 });  } else hall((i) => (["smile", "neutral", "grin"] as Expr[])[i % 3], 0); }
+  if (s.set === "melt") {
+    P({ i: 10, v: 0, x: X[0] - 2.2, z: -0.4, expr: t < CUE.pour ? "neutral" : "smile", facing: 1, look: 1 });
   }
-  if (s.crowd === "work") workers(t, cam, out);
-  if (s.crowd === "sailors") sailors(t, cam, out, fl, tl);
-  if (s.crowd === "council") council(id, t, cam, out);
-  if (s.crowd === "guards") guards(t, cam, out, "shock");
-  if (s.crowd === "victory") { council(id, t, cam, out); }
+  if (s.set === "mill") { P({ i: 20, v: 2, x: X[1] - 2.3, z: -0.2, expr: t < CUE.fine ? "neutral" : "smile", facing: 1, look: 1 });
+    if (t > CUE.grind) for (let k = 0; k < 3; k++) { const u = ((t * 0.9 + k / 3) % 1); out.fx.push({ key: `puff${q(u, 20)}`, cw: 300, ch: 300, draw: (p) => fxPuff(p, q(u, 20)), x: X[1] + 1.75 + 0.25 * (k - 1), y: 1.0 + 0.35 * u, z: -0.9, w: 0.9, h: 0.9, soft: true }); } }
+  if (s.set === "press") P({ i: 30, v: 1, x: X[2] - 2.25, z: 0.6, expr: "neutral", facing: 1, look: 1 });
+  if (s.set === "formula") P({ i: 30, v: 1, x: X[2] - 2.2, z: 0.6, expr: "smile", facing: 1, look: 1 });
+  if (s.set === "trap") P({ i: 30, v: 1, x: X[2] - 1.75, z: 1.2, expr: t < CUE.wrong ? "neutral" : t < CUE.right ? "shock" : "relief", facing: 1, look: 1 });
+  if (s.set === "cut") { P({ i: 40, v: 2, x: X[3] + 2.15, z: -1.35, expr: "stern", facing: -1, look: -1 }); 
+    for (const k of sparksAt(t)) out.fx.push({ key: `spark${q(k.u, 12)}_${k.n}`, cw: 500, ch: 500, draw: (p) => fxSpark(p, q(k.u, 12), k.n), x: k.x, y: k.y, z: k.z, w: 1.25, h: 1.25, rot: k.n * 0.7 }); }
+  if (s.set === "magnetize") {
+    P({ i: 50, v: 3, x: X[4] - 2.2, z: -0.6, expr: t < CUE.flash ? "stern" : t < CUE.flash + 0.7 ? "shock" : "laugh", facing: 1, look: 1 });
+    const u = (t - CUE.flash) / 0.5; if (u >= 0 && u < 1) out.fx.push({ key: `flash${q(u, 15)}`, cw: 500, ch: 500, soft: true, draw: (p) => fxPulse(p, q(u, 15)), x: X[4], y: 2.15, z: 0.2, w: 4.6, h: 4.6 });
+  }
+  if (s.set === "ask") hall((i) => (["neutral", "stern", "neutral", "smile_closed"] as Expr[])[i % 4], 0);
+  if (s.set === "block") P({ i: 60, v: 0, x: X[4] + 2.95, z: -3.4, expr: "neutral", look: -1 });
+  if (s.set === "test") {
+    P({ i: 70, v: 3, x: X[5] - 1.6, z: -1.5, expr: t < CUE.answer ? "stern" : "smile", facing: 1, look: 1 });
+  }
+  if (s.set === "end") hall((i) => (["smile", "grin", "laugh"] as Expr[])[i % 3], 0);
+  void smooth; void clamp01;
   return out;
 };
 export { FPS };
