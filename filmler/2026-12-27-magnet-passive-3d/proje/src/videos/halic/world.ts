@@ -2,29 +2,15 @@
 // backstays, anchors, bunting, flags) deformed every frame from the story physics, the park swing, smoke, clouds
 // and the cast. update(id, f, camera) poses everything for shot `id` at frame f (pure function of id + f).
 import * as THREE from "three";
-import { Batch, Strand, boxGeo, V, lam, buildTown, Kit, Ray, kitClone, setTrackSamples } from "./build";
-import { northBank, slipLogs, chainFloats, cityWalls, city, galata, tent, mapCard, makeShip, CHAIN_PTS, TRACK, groundY } from "./halic";
-import { bed, rep, ctex, stoneHD, cobbleHD, grassHD, chainHD, waterNear, waterFar, cloudHD } from "./paint";
-import { Pen } from "./toon";
+import { Kit, V } from "./build";
+import { hallStatic, Machines } from "./factory";
+import { ctex, cloudHD } from "./paint";
 import { LIGHTS, LOOK, LightPreset } from "./lights";
-import { TONE, CHAR, LFB, twoTone, untone } from "./shade";
+import { TONE, CHAR, untone } from "./shade";
 import { NOINK } from "./ink";
-import { Pool, Actor, Fx, stage, fleetAt } from "./cast";
-import { FPS, D0, SHOTS, camAt, bridgeState, FOREGROUND, ShotDef } from "./story";
+import { Pool, Actor, Fx, stage } from "./cast";
+import { FPS, SHOTS, camAt, ShotDef } from "./story";
 
-// ---------------- assets ----------------
-const KENNEY = ["tree_oak", "tree_default", "tree_detailed", "tree_fat", "tree_cone", "tree-high-round", "tree", "plant_bushLarge", "plant_bushDetailed",
-  "plant_bush", "hedge", "flower_redA", "flower_yellowA", "flower_purpleA", "grass_large", "grass", "lily_large", "lantern", "cart", "stall-red",
-  "stall-green", "stall-bench", "banner-red", "banner-green", "windmill", "canoe"];
-// shortcut: no GLB loading here (it hung renders at random); trees/bushes are procedural (build.ts VEG). Re-add if a kit prop is needed.
-export const loadKit = () => Promise.resolve({} as Kit);
-
-const beamBetween = (a: THREE.Vector3, b: THREE.Vector3, th: number) => {
-  const g = new THREE.BoxGeometry(th, a.distanceTo(b), th);
-  const m = new THREE.Matrix4().compose(a.clone().add(b).multiplyScalar(0.5),
-    new THREE.Quaternion().setFromUnitVectors(V(0, 1, 0), b.clone().sub(a).normalize()), V(1, 1, 1));
-  return g.applyMatrix4(m);
-};
 /** sun disc (solid, soft rim) and the flat golden halo (lighting.md 6 / depth.md 6.4: r50 13-26 % of the frame width) */
 const discTex = () => ctex("sunDisc", 128, 128, (g) => {
   const gr = g.createRadialGradient(64, 64, 58, 64, 64, 64); gr.addColorStop(0, "rgba(255,255,255,1)"); gr.addColorStop(1, "rgba(255,255,255,0)");
@@ -41,29 +27,7 @@ const haloTex = () => ctex("sunHalo", 256, 256, (g) => {
 });
 /** per-shot sun override (lighting.md 9.1 notes: front-light the town wide); story.ts ShotDef sunAz/sunEl win if present */
 // shot 12: the park is ringed by trees and houses, so a low sun ahead-right puts the whole lawn in their shadow
-const SUN_SHOT: Record<number, { az?: number; el?: number }> = { 2: { az: 120 }, 11: { az: -70, el: 8 }, 13: { az: -30, el: 18 } };
-const smokeTex = () => ctex("smoke", 256, 256, (g) => {
-  const p = new Pen(g);
-  for (const [x, y, r, c] of [[90, 150, 60, "#8f8d96"], [150, 120, 70, "#a3a1aa"], [170, 165, 55, "#8f8d96"], [120, 100, 50, "#b4b2ba"]] as const) p.ell(x, y, r, r * 0.85, c, 0);
-});
-
-/** every lens position of the film looking at its subject: centre, sides and top of frame (houses there are left out) */
-const sightLines = (): Ray[] => {
-  const out: Ray[] = [];
-  for (const s of SHOTS) for (let f = s.a - 8; f < s.b + 8; f += 2) {
-    const c = camAt(s.id, Math.max(0, f)), o = V(...c.pos), look = V(...c.look);
-    const fw = look.clone().sub(o), len = fw.length();
-    fw.normalize();
-    const rt = fw.clone().cross(V(0, 1, 0)).normalize(), up = rt.clone().cross(fw);
-    const ty = Math.tan((c.fov * Math.PI) / 360), tx = ty * (9 / 16);
-    for (const [sx, sy] of [[0, 0], [-0.6, 0], [0.6, 0], [0, 0.6], [0, -0.4]])
-      out.push({ o, d: fw.clone().addScaledVector(rt, sx * tx).addScaledVector(up, sy * ty), len, core: sx === 0 && sy === 0 });
-  }
-  return out;
-};
-
-type Mats = Record<string, THREE.Material>;
-
+const SUN_SHOT: Record<number, { az?: number; el?: number }> = {};
 export class World {
   root = new THREE.Group();
   private pool = new Pool();
@@ -72,18 +36,16 @@ export class World {
   private hemi: THREE.HemisphereLight; private sun: THREE.DirectionalLight; private fill: THREE.DirectionalLight;
   private sky: THREE.Mesh; private skyMat: THREE.ShaderMaterial;
   private fog = new THREE.Fog("#bccbec", 25, 420);
-  private WU: Record<string, THREE.IUniform>;
+  private machines: Machines;
   private sunDisc: THREE.Sprite; private sunHalo: THREE.Sprite;
   private sunCache = new Map<number, THREE.Vector3>();
   private cloudMaps: Record<"day" | "golden", THREE.Texture[]>;
-  private fgs: { o: THREE.Object3D; a: number; b: number }[] = [];
-  private ships: THREE.Group[] = []; private ropes: Strand[] = [];
   private clouds: THREE.Mesh[] = [];
   private frustum = new THREE.Frustum();
   private m4 = new THREE.Matrix4(); private v = new THREE.Vector3(); private sph = new THREE.Sphere();
 
   constructor(kit: Kit) {
-    const R = this.root, M: Mats = {};
+    const R = this.root; void kit;
     // ---- sky + light ----
     // sky: 5 colour stops by elevation (textures.md 5.2 #5 + depth.md 2/6.5), written as tone-map-inverted linear values
     this.skyMat = new THREE.ShaderMaterial({
@@ -123,68 +85,8 @@ export class World {
       this.clouds.push(m); R.add(m);
     }
 
-    // ---- ground, Horn, quays, Galata hill, slipway, chain, walls, city (static batch) ----
-    const b = new Batch();
-    M.grass = lam("grassHD", () => ({ map: grassHD() }));
-    M.cobble = lam("cobbleHD", () => ({ map: cobbleHD() }));
-    M.wall = lam("wallHD", () => ({ map: stoneHD("wallHD", ["#c9bcaa", "#bfb19f", "#d1c5b4", "#b8aa97"], "#958776") }));
-    M.cope = lam("copeHD", () => ({ map: stoneHD("copeHD", ["#e6dccd", "#ddd3c3", "#ece4d6", "#d6cbba"], "#aea293") }));
-    M.bed = lam("bed", () => ({ map: bed() }));
-    // south bank (city) flat; north bank = Galata hill heightfield
-    b.add(quadUp(-900, 900, -900, -30, 450, 217.5), M.grass);
-    b.add(quadUp(-900, 900, -36.5, -30, 450, 1.625, 0.012), M.cobble);
-    b.add(quadUp(-900, 900, 30, 36.5, 450, 1.625, 0.012), M.cobble);
-    b.add(quadUp(-900, 900, 330, 900, 450, 140), M.grass);
-    northBank(b);
-    for (const s of [-1, 1]) {
-      b.add(s < 0 ? wallQuad(-900, 900, -30, 1) : wallQuad(900, -900, 30, -1), M.wall);
-      b.add(boxGeo(V(-600, D0 - 0.05, s < 0 ? -30.6 : 29.4), V(600, D0 + 0.02, s < 0 ? -29.4 : 30.6), 2), M.cope);
-    }
-    b.add(quadUp(-900, 900, -30, 30, 225, 7.5, -0.6 - D0), M.bed);
-    slipLogs(b); chainFloats(b); cityWalls(b); city(b); galata(b); tent(b);
-    b.build(R);
-    setTrackSamples(Array.from({ length: 80 }, (_, i) => { const q = TRACK.getPointAt(i / 79); return [q.x, q.z] as [number, number]; }));
-    buildTown(R, kit, sightLines(), groundY);
-    R.add(mapCard());
-    const chainM = twoTone(lam("chainHD", () => ({ map: rep(chainHD(), 1, 1), side: THREE.DoubleSide })) as THREE.MeshLambertMaterial, 0.15);
-    const boom = new Strand(81, 0.3, 0.55, chainM, 2); boom.set(CHAIN_PTS()); R.add(boom.mesh);
-    for (let i = 0; i < 9; i++) { const sh = makeShip(i); sh.visible = false; this.ships.push(sh); R.add(sh); }
-    const ropeM = lam("rope", () => ({ color: "#c9a46a" }));
-    for (let i = 0; i < 8; i++) { const s = new Strand(12, 0.07, 0.07, ropeM, 1); s.mesh.visible = false; this.ropes.push(s); R.add(s.mesh); }
-
-    // water: its own mesh so the ripples can drift
-    // river: depression-angle gradient + sparse marks (textures.md 5.2 #4), sun visibility captured for the bridge shadow
-    const wNear = waterNear(), wFar = waterFar();
-    for (const t of [wNear, wFar]) { t.colorSpace = THREE.NoColorSpace; t.anisotropy = 16; t.needsUpdate = true; }
-    this.WU = {
-      wNearC: { value: new THREE.Color() }, wMidC: { value: new THREE.Color() }, wFarC: { value: new THREE.Color() },
-      wCrest: { value: new THREE.Color() }, wTrough: { value: new THREE.Color() }, wGlint: { value: new THREE.Color() },
-      wShade: { value: new THREE.Vector3(0.5, 0.56, 0.72) }, wNearTex: { value: wNear }, wFarTex: { value: wFar }, wTime: { value: 0 },
-    };
-    const waterM = new THREE.MeshLambertMaterial({ color: 0xffffff });
-    waterM.onBeforeCompile = (sh) => {
-      Object.assign(sh.uniforms, this.WU);
-      sh.vertexShader = sh.vertexShader
-        .replace("#include <common>", "#include <common>\nvarying vec3 vWP;")
-        .replace("#include <project_vertex>", "#include <project_vertex>\nvWP = (modelMatrix * vec4(transformed, 1.0)).xyz;");
-      sh.fragmentShader = sh.fragmentShader
-        .replace("#include <common>", WATER_DECL)
-        .replace("#include <map_fragment>", WATER_COL)
-        .replace("#include <lights_fragment_begin>", "float sunVis = 1.0;\n" + LFB)
-        .replace("#include <lights_fragment_end>", "#include <lights_fragment_end>\n  reflectedLight.directDiffuse = diffuseColor.rgb * mix(wShade, vec3(1.0), sunVis);\n  reflectedLight.indirectDiffuse = vec3(0.0);");
-    };
-    waterM.customProgramCacheKey = () => "river1";
-    const wm = new THREE.Mesh(quadUp(-900, 900, -30, 30, 1, 1, -D0), waterM);
-    wm.receiveShadow = true;
-    R.add(wm);
-
-    // the CAM agent's near framing objects: built once, never passed through the sight-line filter, toggled per frame
-    for (const fg of FOREGROUND) {
-      const o = kitClone(kit, fg.kit, fg.s ?? 1);
-      if (!o) continue;
-      o.position.set(...fg.pos); o.rotation.y = fg.yaw ?? 0; o.visible = false;
-      this.fgs.push({ o, a: fg.a, b: fg.b }); R.add(o);
-    }
+    hallStatic(R);
+    this.machines = new Machines(R);
   }
 
   /** camera-relative sun, frozen per shot: the shot's mean view direction turned by az toward screen right, lifted by el */
@@ -209,7 +111,7 @@ export class World {
   private fx(i: number) { while (this.fxs.length <= i) this.fxs.push(new Fx(this.root)); return this.fxs[i]; }
 
   update(id: number, f: number, cam: THREE.PerspectiveCamera, scene: THREE.Scene) {
-    const t = f / FPS, s = SHOTS[id - 1], tau = s.tau(t), b = bridgeState(id, t), L = LIGHTS[s.light];
+    const t = f / FPS, s = SHOTS[id - 1], L = LIGHTS[s.light];
     // ---- camera ----
     const c = camAt(id, f);
     cam.position.set(...c.pos); cam.up.set(0, 1, 0); cam.lookAt(...c.look); cam.rotateZ(c.roll);
@@ -252,30 +154,10 @@ export class World {
       m.lookAt(cam.position.x, m.position.y, cam.position.z);
       mat.map = this.cloudMaps[s.light][i % 4];
     }
-    // ---- river colours (on-screen targets, tone-map-inverted) ----
-    const W = this.WU, wc = K.water;
-    untone(wc.near, W.wNearC.value); untone(wc.mid, W.wMidC.value); untone(wc.far, W.wFarC.value);
-    untone(wc.crest, W.wCrest.value); untone(wc.trough, W.wTrough.value); untone(wc.glint, W.wGlint.value);
-    W.wShade.value.set(...wc.shade); W.wTime.value = t;
-    // ---- foreground framing objects: inside their frames AND their own shot (so a crossfade layer never shows them) ----
-    for (const g of this.fgs) g.o.visible = f >= g.a && f < g.b && g.a < s.b && g.b > s.a;
-    // ---- galleys + hauling ropes ----
-    const fl = fleetAt(id, t);
-    this.ships.forEach((sh, i) => {
-      const p = fl.ships[i];
-      sh.visible = !!p;
-      if (!p) return;
-      sh.position.set(p.x, p.y, p.z); sh.rotation.set(p.pitch, p.yaw, p.roll ?? 0, "YXZ");
-      const oars = sh.getObjectByName("oars"); if (oars) oars.visible = p.y < 0.3; // shipped oars on land
-    });
-    this.ropes.forEach((r, i) => {
-      const rp = fl.ropes[i];
-      r.mesh.visible = !!rp;
-      if (rp) r.set(Array.from({ length: 12 }, (_, k) => { const u = k / 11; return V(rp[0][0] + (rp[1][0] - rp[0][0]) * u, rp[0][1] + (rp[1][1] - rp[0][1]) * u - 0.25 * 4 * u * (1 - u), rp[0][2] + (rp[1][2] - rp[0][2]) * u); }));
-    });
+    this.machines.update(id, t);
     // ---- cast + effects ----
     const right = V(0, 0, 0).setFromMatrixColumn(cam.matrixWorld, 0);
-    const st = stage(id, t, b, { pos: cam.position, right });
+    const st = stage(id, t, { pos: cam.position, right });
     this.frustum.setFromProjectionMatrix(this.m4.multiplyMatrices(cam.projectionMatrix, cam.matrixWorldInverse));
     const tint = s.light === "golden" ? "#ffcf9e" : "#ffffff";
     let ai = 0;
@@ -317,38 +199,3 @@ export class World {
   }
 }
 
-const WATER_DECL = `#include <common>
-varying vec3 vWP;
-uniform vec3 wNearC, wMidC, wFarC, wCrest, wTrough, wGlint, wShade;
-uniform sampler2D wNearTex, wFarTex;
-uniform float wTime;`;
-const WATER_COL = `
-  vec3 wV = vWP - cameraPosition;
-  float wd = length(wV);
-  float wDep = asin(clamp(-wV.y / wd, 0.0, 1.0));       // depression angle of the view ray
-  float wf = 1.0 - smoothstep(0.0, 0.42, wDep);         // 1 at the horizon .. 0 at 24 deg down
-  vec3 wc = mix(mix(wNearC, wMidC, smoothstep(0.0, 0.55, wf)), wFarC, smoothstep(0.55, 1.0, wf));
-  vec2 wp = vWP.xz + vec2(0.35 * wTime, 0.0);           // slow river along +x
-  vec4 mk = mix(texture2D(wNearTex, wp / 8.0), texture2D(wFarTex, wp / 40.0 + 0.37), smoothstep(25.0, 90.0, wd));
-  wc = mix(wc, wTrough, mk.g * 0.6);
-  wc = mix(wc, wCrest, mk.r * 0.7);
-  wc = mix(wc, wGlint, mk.b * (0.3 + 0.5 * wf));
-  diffuseColor.rgb = wc;`;
-
-/** horizontal quad facing up at height D0 + dy covering x0..x1, z0..z1 (z0 < z1) */
-function quadUp(x0: number, x1: number, z0: number, z1: number, u: number, v: number, dy = 0) {
-  const y = D0 + dy, g = new THREE.BufferGeometry();
-  g.setAttribute("position", new THREE.Float32BufferAttribute([x0, y, z1, x1, y, z1, x1, y, z0, x0, y, z1, x1, y, z0, x0, y, z0], 3));
-  g.setAttribute("normal", new THREE.Float32BufferAttribute([0, 1, 0, 0, 1, 0, 0, 1, 0, 0, 1, 0, 0, 1, 0, 0, 1, 0], 3));
-  g.setAttribute("uv", new THREE.Float32BufferAttribute([0, 0, u, 0, u, v, 0, 0, u, v, 0, v], 2));
-  return g;
-}
-/** embankment wall from the river bed to the bank top at z, facing +z (dir 1) or -z (dir -1) */
-function wallQuad(x0: number, x1: number, z: number, dir: number) {
-  const g = new THREE.BufferGeometry(), y0 = -0.6, y1 = D0;
-  g.setAttribute("position", new THREE.Float32BufferAttribute([x0, y0, z, x1, y0, z, x1, y1, z, x0, y0, z, x1, y1, z, x0, y1, z], 3));
-  g.setAttribute("normal", new THREE.Float32BufferAttribute(Array(6).fill([0, 0, dir]).flat(), 3));
-  const u = Math.abs(x1 - x0) / 4, v = (y1 - y0) / 4;
-  g.setAttribute("uv", new THREE.Float32BufferAttribute([0, 0, u, 0, u, v, 0, 0, u, v, 0, v], 2));
-  return g;
-}

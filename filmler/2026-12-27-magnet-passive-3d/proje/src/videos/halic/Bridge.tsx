@@ -6,9 +6,9 @@
 // source; the grade is display-referred, so it comes after tone mapping. Every pixel-sized parameter is specified at
 // 1080x1920 and scaled with the output size, so stills at --scale 0.5 and the 1440x2560 final match.
 // Place changes crossfade by stacking a second canvas for the fade frames; the hook ends on a 4-frame white flash.
-import React, { useEffect, useMemo } from "react";
+import React, { useEffect, useMemo, useState } from "react";
 import * as THREE from "three";
-import { AbsoluteFill, getInputProps, useCurrentFrame } from "remotion";
+import { AbsoluteFill, continueRender, delayRender, getInputProps, staticFile, useCurrentFrame } from "remotion";
 import { ThreeCanvas } from "@remotion/three";
 import { useThree } from "@react-three/fiber";
 import { EffectComposer } from "@react-three/postprocessing";
@@ -98,7 +98,16 @@ const ShotView: React.FC<{ id: number; kit: Kit; alpha: number }> = ({ id, kit, 
   </AbsoluteFill>
 );
 
+/** the painted number boards and element symbols need the caption font BEFORE the world is built */
+let fontReady = false;
+const fontP = typeof FontFace === "undefined" ? Promise.resolve() : new FontFace("RubikCap", `url(${staticFile("fonts/Rubik.ttf")})`, { weight: "300 900" }).load().then((f) => { (document.fonts as unknown as { add: (x: FontFace) => void }).add(f); fontReady = true; });
 export const BridgeShort: React.FC = () => {
+  const [ready, setReady] = useState(fontReady);
+  const [handle] = useState(() => (fontReady ? null : delayRender("font")));
+  useEffect(() => { if (handle === null) return; fontP.then(() => { setReady(true); continueRender(handle); }); }, [handle]);
+  return ready ? <Film /> : null;
+};
+const Film: React.FC = () => {
   const f = useCurrentFrame();
   const kit = KIT;
   const flash = f >= FLASH_AT && f < FLASH_AT + 4 ? [1, 0.75, 0.45, 0.2][f - FLASH_AT] : 0;
