@@ -1658,7 +1658,7 @@
    "https://islamansiklopedisi.org.tr/istanbul#2"
   ],
   "onerilen_dilim": "20:30",
-  "durum": "onaylandi",
+  "durum": "yayinlandi",
   "duzeltme_gecmisi": [
    {
     "not": "[Metin] Başta cümle kesik başlıyor; kaldırım taşları gelip gidiyor; yeniden düzenle.",
@@ -1669,7 +1669,10 @@
   ],
   "film": "filmler/2026-12-24-despite-although-3d",
   "onay": "Metin (sohbet, 2026-12-25 02:01)",
-  "yayin_plani": "2026-12-26"
+  "yayin_plani": "2026-12-26",
+  "media_id": "18160431940547817",
+  "permalink": "https://www.instagram.com/reel/Dha46r_tCoz/",
+  "yayin_saati": "2026-12-26T20:30:00+03:00"
  },
  {
   "id": "2026-12-23-gonderi-2",
