@@ -52,7 +52,7 @@ function drawMap(g, labels) {
   { const km = KS / 111.2, [x0, y0] = P(52, -37), L1 = 1000 * km; g.save(); g.fillStyle = C.ink; g.strokeStyle = C.ink; g.lineWidth = 1;
     for (let i = 0; i < 4; i++) { const xa = x0 + i * L1 / 2; i % 2 ? g.strokeRect(xa, y0, L1 / 2, 6) : g.fillRect(xa, y0, L1 / 2, 6); }
     g.font = '15px OldStd'; g.textAlign = 'center'; g.textBaseline = 'bottom';
-    ['0', '1000', '2000'].forEach((k, i) => g.fillText(k, x0 + i * L1, y0 - 4)); g.font = 'italic 16px "IM Fell English"'; g.textAlign = 'left'; g.fillText('km', x0 + 2 * L1 + 10, y0 - 4); g.restore(); }
+    ['0', '1000', '2000'].forEach((k, i) => g.fillText(k, x0 + i * L1, y0 - 4)); g.font = 'italic 16px "IM Fell English"'; g.textAlign = 'left'; g.fillText('km', x0 + 2 * L1 + 34, y0 - 4); g.restore(); }
   // ports: London and Bombay (1869 names), ink dots
   for (const [n, lo, la, dx, dy] of [['london', -0.1, 51.5, 12, -16], ['bombay', 72.8, 18.95, -96, 20], ['port said', 32.3, 31.26, -118, -10]]) {
     const [x, y] = P(lo, la); g.fillStyle = C.ink; g.beginPath(); g.arc(x, y, 4, 0, Math.PI * 2); g.fill();
@@ -682,7 +682,7 @@ window.render = render;
 async function boot() {
   Z = await (await fetch('ses/zaman.json')).json();
   Z.satirlar.forEach(l => { LN[l.id] = l; });
-  GEO = await (await fetch('harita.json')).json();
+  GEO = window.HARITA;
   FULL = Z.dur - 0.75; TO = +(QS.get('to') || FULL); window.DUR = TO - FROM;
   await Promise.all(['600 40px Fredoka', 'italic 600 40px Fredoka', '40px "Lilita One"', '40px FellSC', 'italic 40px "IM Fell English"', '40px OldStd', '40px OldStdB'].map(f => document.fonts.load(f, 'AğŞİ1869')));
   TEX = makePaper(1200, 1200, 7);
