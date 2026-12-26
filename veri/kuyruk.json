@@ -1801,10 +1801,10 @@
   "baslik": "Very shorter mı, much shorter mı?",
   "aciklama": "1869'da Süveyş Kanalı açıldı ve Avrupa'dan Asya'ya deniz yolu yaklaşık 6.000 km kısaldı: \"The new route was much shorter than the old one.\" Peki neden \"very shorter\" değil? 🚢\n📌 Karşılaştırmayı güçlendirmek için: much / far / a lot + shorter\n📌 Uzun sıfatta: much more expensive\n📌 very yalın sıfatla kalır: very short (very shorter ✗)\n📌 Fark küçükse: slightly / a bit · olumsuzda not much = fark az\nYDT boşluk doldurmada \"very + comparative\" şıkkı sık tuzaktır. Yorumlara yaz: \"A plane is ___ faster than a train.\" very mi, far mı?\n\ningilizcecim.com\n\n#ydt #yds #ingilizce #ingilizcedilbilgisi #comparatives #muchbetter #ingilizcecim",
   "film": "filmler/2026-12-26-much-shorter",
-  "mp4": "https://raw.githubusercontent.com/mtnylmz29-a11y/ingilizcecim-medya/0ffe0be8fabe1acd8eed7b7d824676f9a83989cb/gunler/2026-12-26/much_shorter.mp4",
-  "kareler": "https://github.com/mtnylmz29-a11y/ingilizcecim-medya/blob/0ffe0be8fabe1acd8eed7b7d824676f9a83989cb/gunler/2026-12-26/much_shorter_kareler.jpg",
-  "kapak": "https://raw.githubusercontent.com/mtnylmz29-a11y/ingilizcecim-medya/0ffe0be8fabe1acd8eed7b7d824676f9a83989cb/gunler/2026-12-26/much_shorter_kapak.jpg",
-  "sure_sn": 90.0,
+  "mp4": "https://raw.githubusercontent.com/mtnylmz29-a11y/ingilizcecim-medya/6fca60caa7aaced8374a1da12ba6d3551912a086/gunler/2026-12-26/much_shorter.mp4",
+  "kareler": "https://github.com/mtnylmz29-a11y/ingilizcecim-medya/blob/6fca60caa7aaced8374a1da12ba6d3551912a086/gunler/2026-12-26/much_shorter_kareler.jpg",
+  "kapak": "https://raw.githubusercontent.com/mtnylmz29-a11y/ingilizcecim-medya/6fca60caa7aaced8374a1da12ba6d3551912a086/gunler/2026-12-26/much_shorter_kapak.jpg",
+  "sure_sn": 90.9,
   "kaynaklar": [
    "https://learnenglish.britishcouncil.org/free-resources/grammar/b1-b2/modifying-comparatives",
    "https://dictionaryblog.cambridge.org/2018/06/06/its-nowhere-near-as-good-modifying-comparisons/",
@@ -1814,9 +1814,8 @@
   ],
   "senaryo": "veri/senaryolar/2026-12-26.md",
   "onerilen_dilim": "20:30",
-  "durum": "duzeltme_istendi",
+  "durum": "denetimde",
   "uretim_notu": "Stil sıradaki comic-history; kukla yok (senaryo kuklasız yazıldı): basılı 1869 haritası (Natural Earth kara, kıta renkleri), kâğıt gemi, makas Süveyş'i keser, mavi deniz yaması tokatlanır; demo motorunun kâğıt fiş/makas/sayfa kamerası parçaları üzerine kuruldu, görüntü üreteci kullanılmadı. Süre: senaryo sesi 118.7 sn çıktı; 90 sn için s05, s06, s13, s16, s17, s22, s28, s30, s31 yalnızca ekranda (harita, kart ve fişlerde) bırakıldı, tempo 1.15, donma beklemeleri 2.2 sn. s26 'Şimdi kendin kur' Gemini'de düşmüştü: ayrı satır (s26a) olarak üretildi. Whisper s24'ü 'verimi, formu' ve s01'in sonunu 'kızaygı' duydu (kısa satırlar) — dinleyerek kontrol edin. IM FELL SC / Old Standard yazı tipleri jsDelivr'den yükleniyor (kareler kontrol edildi, 1869 düz rakam).",
-  "duzeltme_notu": "[Denetmen] 1. tur — (1) SES: zaman.json'da iki satır yanlış duyulmuş ve yeniden üretilmemiş (ANLATIM_SABLONU sözlü anlatım kuralı): s01 'Yeni yol çok daha kısaydı.' → 'kızaygı'; s24 'Very mi, far mı?' → 'verimi, formu' (anahtar kelime far). okunus'u düzeltip ('Yeni yol, çok daha kısaydı.' / 'Veri mi? Far mı?') iki satırı yeniden üret, duyulan doğru çıkana dek kontrol et; s18 başında boşluk yok (Whisper 'Hiç sıfat uzunsa' duydu) — başa ~0.2 sn sessizlik koy, temiz değilse yeniden üret. (2) RENK KODU: alt altyazı kutularında sarı vurgu konuyla ilgisiz kelimelere düşüyor: 'Yeni yol', 'biri', 'Şimdi', 'gelir.', 'başına', 'telefonun', 'Sıfat uzunsa'; EN satırlarda 'is' ve 'than' sarı (than = yeşil olmalı). Sarı yalnızca değişen parça içindir; altyazıda yalnızca much/far/a lot (turuncu), karşılaştırma sıfatı (mavi), than… (yeşil) renklensin, diğer vurguları kaldır. (3) GÖRÜNTÜ: 29–62 sn parça/kalıp ekranlarında ve 0–6 sn açılışta ekranın alt yarısı (kartlarla altyazı arası) solgun boş harita; poster.jpg'ye göre belirgin boş. Parça kartlarını ve kalıp/fiş kartlarını büyütüp dikeyde yay ya da alt yarıda kâğıt gemi/makas/harita parçasını (Süveyş kesiti) canlı tut. (4) Senaryodaki '✗ much expensiver' fişi (4b) ekranda yok; 'much more expensive' kartının yanına ekle. Bunlar dışında senaryo 7 adımı, bilgi (much/far/a lot + comparative; Süveyş 1869, ~6.000 km), stil sırası, 1080×1920, 90 sn, 17 MB, kapak uygun.",
   "denetim_turu": 1,
   "denetim": {
    "denetci": "Denetmen",
@@ -1824,6 +1823,14 @@
    "notlar": "[Denetmen] 1. tur — (1) SES: zaman.json'da iki satır yanlış duyulmuş ve yeniden üretilmemiş (ANLATIM_SABLONU sözlü anlatım kuralı): s01 'Yeni yol çok daha kısaydı.' → 'kızaygı'; s24 'Very mi, far mı?' → 'verimi, formu' (anahtar kelime far). okunus'u düzeltip ('Yeni yol, çok daha kısaydı.' / 'Veri mi? Far mı?') iki satırı yeniden üret, duyulan doğru çıkana dek kontrol et; s18 başında boşluk yok (Whisper 'Hiç sıfat uzunsa' duydu) — başa ~0.2 sn sessizlik koy, temiz değilse yeniden üret. (2) RENK KODU: alt altyazı kutularında sarı vurgu konuyla ilgisiz kelimelere düşüyor: 'Yeni yol', 'biri', 'Şimdi', 'gelir.', 'başına', 'telefonun', 'Sıfat uzunsa'; EN satırlarda 'is' ve 'than' sarı (than = yeşil olmalı). Sarı yalnızca değişen parça içindir; altyazıda yalnızca much/far/a lot (turuncu), karşılaştırma sıfatı (mavi), than… (yeşil) renklensin, diğer vurguları kaldır. (3) GÖRÜNTÜ: 29–62 sn parça/kalıp ekranlarında ve 0–6 sn açılışta ekranın alt yarısı (kartlarla altyazı arası) solgun boş harita; poster.jpg'ye göre belirgin boş. Parça kartlarını ve kalıp/fiş kartlarını büyütüp dikeyde yay ya da alt yarıda kâğıt gemi/makas/harita parçasını (Süveyş kesiti) canlı tut. (4) Senaryodaki '✗ much expensiver' fişi (4b) ekranda yok; 'much more expensive' kartının yanına ekle. Bunlar dışında senaryo 7 adımı, bilgi (much/far/a lot + comparative; Süveyş 1869, ~6.000 km), stil sırası, 1080×1920, 90 sn, 17 MB, kapak uygun.",
    "zaman": "2026-12-26 13:07",
    "mp4_sha1": "e864bf804dd9c31b0afff2157bb5506e8e65237a"
-  }
+  },
+  "duzeltme_gecmisi": [
+   {
+    "tur": 1,
+    "not": "[Denetmen] 1. tur — (1) SES: zaman.json'da iki satır yanlış duyulmuş ve yeniden üretilmemiş (ANLATIM_SABLONU sözlü anlatım kuralı): s01 'Yeni yol çok daha kısaydı.' → 'kızaygı'; s24 'Very mi, far mı?' → 'verimi, formu' (anahtar kelime far). okunus'u düzeltip ('Yeni yol, çok daha kısaydı.' / 'Veri mi? Far mı?') iki satırı yeniden üret, duyulan doğru çıkana dek kontrol et; s18 başında boşluk yok (Whisper 'Hiç sıfat uzunsa' duydu) — başa ~0.2 sn sessizlik koy, temiz değilse yeniden üret. (2) RENK KODU: alt altyazı kutularında sarı vurgu konuyla ilgisiz kelimelere düşüyor: 'Yeni yol', 'biri', 'Şimdi', 'gelir.', 'başına', 'telefonun', 'Sıfat uzunsa'; EN satırlarda 'is' ve 'than' sarı (than = yeşil olmalı). Sarı yalnızca değişen parça içindir; altyazıda yalnızca much/far/a lot (turuncu), karşılaştırma sıfatı (mavi), than… (yeşil) renklensin, diğer vurguları kaldır. (3) GÖRÜNTÜ: 29–62 sn parça/kalıp ekranlarında ve 0–6 sn açılışta ekranın alt yarısı (kartlarla altyazı arası) solgun boş harita; poster.jpg'ye göre belirgin boş. Parça kartlarını ve kalıp/fiş kartlarını büyütüp dikeyde yay ya da alt yarıda kâğıt gemi/makas/harita parçasını (Süveyş kesiti) canlı tut. (4) Senaryodaki '✗ much expensiver' fişi (4b) ekranda yok; 'much more expensive' kartının yanına ekle. Bunlar dışında senaryo 7 adımı, bilgi (much/far/a lot + comparative; Süveyş 1869, ~6.000 km), stil sırası, 1080×1920, 90 sn, 17 MB, kapak uygun.",
+    "zaman": "2026-12-26 13:58",
+    "uygulanan": "s01/s24/s18 okunus + yeniden uretim (Whisper duyulan dogru), altyazi renk kodu (sari vurgu kaldirildi; much/far/lot turuncu, karsilastirma sifati mavi, than yesil), parca/kalip kartlari dikeyde yayildi + canli harita/gemi, much expensiver fisi gorunur"
+   }
+  ]
  }
 ]
