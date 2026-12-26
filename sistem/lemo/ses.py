@@ -139,6 +139,9 @@ for l in SAT:
         r = subprocess.run(["ffmpeg", "-loglevel", "error", "-f", "f32le", "-ar", "24000", "-ac", "1", "-i", "-", "-af", f"atempo={TEMPO}", "-f", "f32le", "-ar", "24000", "-ac", "1", "-"],
                            input=np.asarray(y, dtype=np.float32).tobytes(), capture_output=True, check=True)
         y = np.frombuffer(r.stdout, dtype=np.float32).copy()
+    _ob = float(S.get("on_bosluk", {}).get(l["id"], 0))  # satır başına sessizlik (sn): ilk hecenin kesik duyulmasını önler
+    if _ob:
+        y = np.concatenate([np.zeros(int(_ob * 24000), dtype=np.float32), y]); bas -= _ob * TEMPO
     l["_x"] = y
     l["kelimeler"] = [{"w": k["w"], "t0": round((k["t0"] - bas) / TEMPO, 3), "t1": round((k["t1"] - bas) / TEMPO, 3)} for k in kel]
     duyulan = " ".join(k["w"] for k in kel)

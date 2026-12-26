@@ -119,7 +119,7 @@ function smoke(g, x, y, t, s) {
 }
 
 // ---------------------------------------------------------------- caption box (narration; the style's comic caption)
-const KEYC = { much: C.intf, far: C.intf, lot: C.intf, slightly: C.intf, bit: C.intf, shorter: C.comp, 'shorter.': C.comp, faster: C.comp, longer: C.comp, cheaper: C.comp, expensive: C.comp, 'expensive.': C.comp, more: C.comp, very: C.red };
+const KEYC = { much: C.intf, far: C.intf, lot: C.intf, shorter: C.comp, faster: C.comp, longer: C.comp, cheaper: C.comp, expensive: C.comp, more: C.comp, than: C.than };
 function chunks(line) {   // groups of words for the caption: ≤ 26 characters per row, ≤ 2 rows
   const ws = line.kelimeler, txt = line.metin.split(/\s+/);
   let words;
@@ -149,10 +149,8 @@ function caption(g, t) {
   page.forEach((r, ri) => {
     let cx = 540 - rw[ri] / 2; const yy = y + 58 + ri * 62;
     r.forEach(k => {
-      const ww = g.measureText(k.w).width, key = k.w.toLowerCase().replace(/[^a-z.]/g, '');
-      if (t >= k.t0 && t < k.t1 + 0.08) { g.fillStyle = 'rgba(246,210,74,.85)'; g.fillRect(cx - 4, yy - 40, ww + 8, 52); }
-      g.fillStyle = (en || /^[a-z.]+$/.test(key) && KEYC[key]) ? (KEYC[key] || C.ink) : C.ink;
-      if (!en && !(c.l.metin.match(/[A-Za-z]/) && KEYC[key])) g.fillStyle = C.ink;
+      const ww = g.measureText(k.w).width, key = k.w.toLowerCase().replace(/[^a-z]/g, '');
+      g.fillStyle = KEYC[key] || C.ink;
       g.fillText(k.w, cx, yy); cx += ww + g.measureText(' ').width;
     });
   });
@@ -183,10 +181,10 @@ function label(g, x, y, text, a = 1) {   // a small printed slip under a piece (
 function panelOpen(g, t) {
   g.fillStyle = C.page; g.fillRect(0, 0, W, H); paperOver(g, 0, 0, W, H, .5);
   // collage underlay: a torn corner of the printed map, and the scissors resting on the page
-  g.save(); g.translate(150, 1180); g.rotate(-8 * D2R); shadowOn(g, 0); g.fillStyle = C.paper; g.fillRect(-14, -14, 560, 370); shadowOff(g);
+  g.save(); g.translate(150, 1060); g.rotate(-8 * D2R); g.scale(1.25, 1.25); shadowOn(g, 0); g.fillStyle = C.paper; g.fillRect(-14, -14, 560, 370); shadowOff(g);
   g.beginPath(); g.rect(0, 0, 532, 342); g.clip(); g.drawImage(MAPF, (P(18, 38)[0] - MB.x0) * MS, (P(18, 38)[1] - MB.y0) * MS, 532 * MS / 0.9, 342 * MS / 0.9, 0, 0, 532, 342); g.restore();
-  tape(g, 160, 1170, -40, 80); tape(g, 660, 1150, 35, 80);
-  ship(g, 740, 1335, 0, 1.5, 0.25, true);
+  tape(g, 160, 1050, -40, 80); tape(g, 760, 1030, 35, 80);
+  ship(g, 880, 1290, t * 2, 1.9, 0.25, true);
   const tS = Math.min(t, T1('s02') + 0.4);
   // the Turkish sentence card, slapped down at 0.15 s
   const a = slapAt(t, 0.15, -240, -9, -1.5);
@@ -363,18 +361,19 @@ let TG;
 function gramTimes() {
   TG = { in: T0('s09') - 0.1, cut0: T0('s09') + 0.5, cut1: T0('s09') + 1.9, spread: T0('s09') + 2.0, col: WT('s09', 'karşılaştırma') - 0.1,
     pat: T0('s11') + 0.2, very: T0('s12') + 0.3, veryX: T1('s12') + 0.1, tear: T1('s14') - 0.25,
-    far: WT('s15', 'far'), alot: T1('s15') + 0.1, small: T1('s15') + 0.75, back: T0('s18'), mini: WT('s18', 'more') - 0.2, more: T0('s19'), expX: T1('s19') + 0.1,
-    clear: T0('s20') - 0.1, bus: T0('s20') + 0.3, busG: T0('s21'), notmuch: T1('s21') - 0.4 };
+    far: WT('s15', 'far'), alot: T1('s15') + 0.1, small: T1('s15') + 0.75, back: T0('s18'), mini: WT('s18', 'more') - 0.2, more: T0('s19'), expX: T0('s19') + 0.9,
+    clear: T0('s20') + 0.25, bus: T0('s20') + 0.6, busG: T0('s21'), notmuch: T1('s21') - 0.4 };
 }
 const ROWS = [   // the five pieces and where they settle
-  { t: 'The new route', c: C.subj, lab: 'özne', x: 60, y: 300 }, { t: 'was', c: C.verb, lab: 'fiil', x: 640, y: 300 },
-  { t: 'much', c: C.intf, lab: 'güçlendirici', x: 60, y: 470 }, { t: 'shorter', c: C.comp, lab: 'karşılaştırma sıfatı', x: 430, y: 470 },
-  { t: 'than the old one', c: C.than, lab: 'karşılaştırılan', x: 60, y: 640 }];
+  { t: 'The new route', c: C.subj, lab: 'özne', x: 60, y: 330 }, { t: 'was', c: C.verb, lab: 'fiil', x: 640, y: 330 },
+  { t: 'much', c: C.intf, lab: 'güçlendirici', x: 60, y: 540 }, { t: 'shorter', c: C.comp, lab: 'karşılaştırma sıfatı', x: 430, y: 540 },
+  { t: 'than the old one', c: C.than, lab: 'karşılaştırılan', x: 60, y: 750 }];
 function panelGram(g, t) {
   g.fillStyle = C.page; g.fillRect(0, 0, W, H);
-  // a faint printed atlas page underneath (the canal close-up), like the back of the map sheet
-  g.save(); g.globalAlpha = .22; g.drawImage(MAPZ, 0, 0, MAPZ.width, MAPZ.height, -200, 220, 1480, 1480 * MAPZ.height / MAPZ.width); g.restore();
-  paperOver(g, 0, 0, W, H, .5);
+  // a printed atlas page underneath (the canal close-up), like the back of the map sheet
+  g.save(); g.globalAlpha = .55; g.drawImage(MAPZ, 0, 0, MAPZ.width, MAPZ.height, -200, 220, 1480, 1480 * MAPZ.height / MAPZ.width); g.restore();
+  paperOver(g, 0, 0, W, H, .3);
+  ship(g, 150 + ((t * 38) % 840), 1350 + Math.sin(t * 2) * 6, t * 2, 1.25, 0.2);
   // header slip
   slipRect(g, 60, 186, 470, 70, { rot: -1.5, frame: false, draw: (q, w, h) => { q.fillStyle = C.ink; q.font = '600 34px Fredoka'; q.textAlign = 'center'; q.textBaseline = 'middle'; q.fillText('Cümleyi parçalayalım', 0, 3); } });
   const u = prog(t, TG.spread, 0.7), colU = prog(t, TG.col, 0.5);
@@ -409,7 +408,7 @@ function panelGram(g, t) {
   const tornK = prog(t, TG.tear, 0.5);
   if (t >= TG.pat && tornK < 1) {
     const s = slapAt(t, TG.pat, -160, -4, -1); g.save(); g.translate(lerp(0, -1300, EASE.i(tornK)), lerp(0, -200, EASE.i(tornK))); g.rotate(-0.25 * tornK);
-    slipRect(g, 50, 820 + s.dy, 980, 170, { rot: s.rot, h: Math.max(s.h, tornK), double: true, draw: (q, w, h) => {
+    slipRect(g, 50, 1000 + s.dy, 980, 170, { rot: s.rot, h: Math.max(s.h, tornK), double: true, draw: (q, w, h) => {
       q.textAlign = 'center'; q.textBaseline = 'alphabetic';
       richFill(q, [['much / far / a lot', C.intf], [' + ', C.ink], ['karşılaştırma sıfatı', C.comp]], 0, -h / 2 + 76, '600 44px Fredoka', 'center');
       richFill(q, [['(+ ', C.ink], ['than …', C.than], [')', C.ink]], 0, -h / 2 + 136, '600 40px Fredoka', 'center');
@@ -417,21 +416,21 @@ function panelGram(g, t) {
   }
   if (t >= TG.very && tornK < 1) {
     const s = slapAt(t, TG.very, -120, 3, 1); g.save(); g.translate(lerp(0, 1300, EASE.i(tornK)), lerp(0, -150, EASE.i(tornK))); g.rotate(0.2 * tornK);
-    slipRect(g, 80, 1020 + s.dy, 920, 110, { rot: s.rot, h: Math.max(s.h, tornK), frame: false, draw: (q, w, h) => {
+    slipRect(g, 80, 1215 + s.dy, 920, 110, { rot: s.rot, h: Math.max(s.h, tornK), frame: false, draw: (q, w, h) => {
       q.textAlign = 'left'; q.textBaseline = 'middle';
       richFill(q, [['very', C.ink], [' + yalın sıfat: ', C.ink], ['very short', C.ink]], -w / 2 + 30, 2, '600 40px Fredoka');
       checkMark(q, w / 2 - 350, 0, .8, C.than, t, TG.very + 0.4);
       richFill(q, [['very shorter', C.ink]], w / 2 - 305, 2, '600 40px Fredoka');
       q.strokeStyle = C.red; q.lineWidth = 4; const sw = 200 * prog(t, TG.veryX, 0.2); q.beginPath(); q.moveTo(w / 2 - 309, 2); q.lineTo(w / 2 - 309 + sw * 1.15, 2); q.stroke();
     } });
-    stampX(g, 980, 1075, .7, t, TG.veryX + 0.1); g.restore();
+    stampX(g, 980, 1270, .7, t, TG.veryX + 0.1); g.restore();
   }
   if (t >= TG.tear && t < TG.tear + 0.5) flecks(g, t, TG.tear, [540, 960], [C.slip, C.paper, C.intf], 16, 1.2);
   // change (a): a small difference
   if (t >= TG.small && t < TG.clear + 0.5) {
     const cl = prog(t, TG.clear, 0.45), s = slapAt(t, TG.small, -120, -3, -1);
     g.save(); g.translate(lerp(0, -1300, EASE.i(cl)), 0);
-    slipRect(g, 60, 830 + s.dy, 960, 100, { rot: s.rot, h: Math.max(s.h, cl), fill: C.caption, frame: false, draw: (q, w, h) => {
+    slipRect(g, 60, 1010 + s.dy, 960, 100, { rot: s.rot, h: Math.max(s.h, cl), fill: C.caption, frame: false, draw: (q, w, h) => {
       q.textAlign = 'center'; q.textBaseline = 'middle'; richFill(q, [['küçük fark: ', C.ink], ['slightly / a bit', C.intf], [' shorter', C.comp]], 0, 3, '600 42px Fredoka', 'center'); } });
     g.restore();
   }
@@ -439,7 +438,7 @@ function panelGram(g, t) {
   if (t >= TG.mini && t < TG.clear + 0.5) {
     const cl = prog(t, TG.clear, 0.45), s = slapAt(t, TG.mini, -120, 2, 0.5);
     g.save(); g.translate(lerp(0, 1300, EASE.i(cl)), 0);
-    const y = 965 + s.dy; let x = 70;
+    const y = 1140 + s.dy; let x = 70;
     x += piece(g, x, y, 'much', C.intf, { font: '54px "Lilita One"', h: 90, lift: s.h }) + 16;
     if (t < TG.more) piece(g, x, y, 'shorter', C.comp, { font: '54px "Lilita One"', h: 90, lift: s.h });
     else {
@@ -449,14 +448,14 @@ function panelGram(g, t) {
     }
     if (t >= TG.expX) {
       const s2 = slapAt(t, TG.expX, -80, 4, 2);
-      slipRect(g, 600, 1090 + s2.dy, 400, 84, { rot: s2.rot, h: s2.h, frame: false, draw: (q, w, h) => { q.textAlign = 'center'; q.textBaseline = 'middle'; q.fillStyle = C.ink; q.font = '600 38px Fredoka'; q.fillText('much expensiver', 0, 3); } });
-      stampX(g, 960, 1128, .62, t, TG.expX + 0.35);
+      slipRect(g, 520, 1250 + s2.dy, 500, 90, { rot: s2.rot, h: s2.h, frame: false, draw: (q, w, h) => { q.textAlign = 'center'; q.textBaseline = 'middle'; q.fillStyle = C.ink; q.font = '600 44px Fredoka'; q.fillText('much expensiver', 0, 3); } });
+      stampX(g, 990, 1250, .62, t, TG.expX + 0.35);
     }
     g.restore();
   }
   // change (c): the negative
   if (t >= TG.bus) {
-    const s = slapAt(t, TG.bus, -120, -2, -0.5), y = 860 + s.dy; let x = 40; const f = { font: '46px "Lilita One"', h: 84, lift: s.h };
+    const s = slapAt(t, TG.bus, -120, -2, -0.5), y = 960 + s.dy; let x = 40; const f = { font: '46px "Lilita One"', h: 84, lift: s.h };
     const gl = clamp(1 - prog(t, TG.busG + 1.6, 0.8), 0, 1) * (t >= TG.busG ? 1 : 0);
     x += piece(g, x, y, 'The bus', C.subj, f) + 12;
     x += piece(g, x, y, "isn't", C.verb, { ...f, glow: gl }) + 12;
@@ -464,7 +463,7 @@ function panelGram(g, t) {
     piece(g, x, y, 'cheaper', C.comp, f);
     piece(g, 300, y + 100, 'than the train.', C.than, f);
     if (t >= TG.notmuch) { const n = slapAt(t, TG.notmuch, -100, -4, -1.5);
-      slipRect(g, 220, 1080 + n.dy, 640, 96, { rot: n.rot, h: n.h, fill: C.caption, double: true, draw: (q, w, h) => { q.textAlign = 'center'; q.textBaseline = 'middle'; richFill(q, [['not much', C.intf], [' = fark az', C.ink]], 0, 3, '600 44px Fredoka', 'center'); } }); }
+      slipRect(g, 220, 1230 + n.dy, 640, 96, { rot: n.rot, h: n.h, fill: C.caption, double: true, draw: (q, w, h) => { q.textAlign = 'center'; q.textBaseline = 'middle'; richFill(q, [['not much', C.intf], [' = fark az', C.ink]], 0, 3, '600 44px Fredoka', 'center'); } }); }
   }
 }
 function CUTX(g) {   // x positions (from the strip's text start) of the four cuts between the word groups
