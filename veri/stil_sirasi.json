@@ -22,7 +22,7 @@
   "crayon-book",
   "scratch-film"
  ],
- "sonraki": 3,
+ "sonraki": 4,
  "gecmis": [
   {
    "tarih": "2026-12-23",
@@ -43,6 +43,11 @@
    "tarih": "2026-12-25",
    "id": "2026-12-25-gonderi",
    "stil": "ipad-sketch"
+  },
+  {
+   "tarih": "2026-12-26",
+   "id": "2026-12-26-gonderi",
+   "stil": "comic-history"
   }
  ]
 }

@@ -1788,5 +1788,33 @@
     "media_id": "18061683668816950",
     "permalink": "https://www.instagram.com/reel/DhYUIkHJhcY/",
     "yayin_saati": "2026-12-25T20:29:12+03:00"
+  },
+  {
+    "id": "2026-12-26-gonderi",
+    "tarih": "2026-12-26",
+    "kademe": "ydt+yds",
+    "sinif": "YDT · YDS",
+    "bicim": "animasyon",
+    "uretim": "bulut (lemo-opuscar, comic-history; ses Gemini Kore)",
+    "stil": "comic-history",
+    "seri": "dilbilgisi",
+    "baslik": "Very shorter mı, much shorter mı?",
+    "aciklama": "1869'da Süveyş Kanalı açıldı ve Avrupa'dan Asya'ya deniz yolu yaklaşık 6.000 km kısaldı: \"The new route was much shorter than the old one.\" Peki neden \"very shorter\" değil? 🚢\n📌 Karşılaştırmayı güçlendirmek için: much / far / a lot + shorter\n📌 Uzun sıfatta: much more expensive\n📌 very yalın sıfatla kalır: very short (very shorter ✗)\n📌 Fark küçükse: slightly / a bit · olumsuzda not much = fark az\nYDT boşluk doldurmada \"very + comparative\" şıkkı sık tuzaktır. Yorumlara yaz: \"A plane is ___ faster than a train.\" very mi, far mı?\n\ningilizcecim.com\n\n#ydt #yds #ingilizce #ingilizcedilbilgisi #comparatives #muchbetter #ingilizcecim",
+    "film": "filmler/2026-12-26-much-shorter",
+    "mp4": "https://raw.githubusercontent.com/mtnylmz29-a11y/ingilizcecim-medya/0ffe0be8fabe1acd8eed7b7d824676f9a83989cb/gunler/2026-12-26/much_shorter.mp4",
+    "kareler": "https://github.com/mtnylmz29-a11y/ingilizcecim-medya/blob/0ffe0be8fabe1acd8eed7b7d824676f9a83989cb/gunler/2026-12-26/much_shorter_kareler.jpg",
+    "kapak": "https://raw.githubusercontent.com/mtnylmz29-a11y/ingilizcecim-medya/0ffe0be8fabe1acd8eed7b7d824676f9a83989cb/gunler/2026-12-26/much_shorter_kapak.jpg",
+    "sure_sn": 90.0,
+    "kaynaklar": [
+      "https://learnenglish.britishcouncil.org/free-resources/grammar/b1-b2/modifying-comparatives",
+      "https://dictionaryblog.cambridge.org/2018/06/06/its-nowhere-near-as-good-modifying-comparisons/",
+      "https://www.englishgrammar.org/much-better-any-longer-comparative-structures",
+      "https://transportgeography.org/contents/chapter1/emergence-of-mechanized-transportation-systems/suez-panama-canal-geography-impacts/",
+      "https://www.smithsonianmag.com/smart-news/how-the-groundbreaking-suez-canal-forever-transformed-the-worlds-shipping-routes-180985273/"
+    ],
+    "senaryo": "veri/senaryolar/2026-12-26.md",
+    "onerilen_dilim": "20:30",
+    "durum": "denetimde",
+    "uretim_notu": "Stil sıradaki comic-history; kukla yok (senaryo kuklasız yazıldı): basılı 1869 haritası (Natural Earth kara, kıta renkleri), kâğıt gemi, makas Süveyş'i keser, mavi deniz yaması tokatlanır; demo motorunun kâğıt fiş/makas/sayfa kamerası parçaları üzerine kuruldu, görüntü üreteci kullanılmadı. Süre: senaryo sesi 118.7 sn çıktı; 90 sn için s05, s06, s13, s16, s17, s22, s28, s30, s31 yalnızca ekranda (harita, kart ve fişlerde) bırakıldı, tempo 1.15, donma beklemeleri 2.2 sn. s26 'Şimdi kendin kur' Gemini'de düşmüştü: ayrı satır (s26a) olarak üretildi. Whisper s24'ü 'verimi, formu' ve s01'in sonunu 'kızaygı' duydu (kısa satırlar) — dinleyerek kontrol edin. IM FELL SC / Old Standard yazı tipleri jsDelivr'den yükleniyor (kareler kontrol edildi, 1869 düz rakam)."
   }
 ]
