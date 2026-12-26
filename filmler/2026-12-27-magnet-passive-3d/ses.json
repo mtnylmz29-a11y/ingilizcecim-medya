@@ -1,0 +1,123 @@
+{
+ "satirlar": [
+  {
+   "id": "s01",
+   "dil": "tr",
+   "metin": "Bu metal parçası henüz mıknatıs değil. Mıknatıs olması için beş aşamadan geçecek."
+  },
+  {
+   "id": "s02",
+   "dil": "tr",
+   "metin": "Önce neodimyum, demir ve bor birlikte eritilir."
+  },
+  {
+   "id": "s03",
+   "dil": "en",
+   "metin": "Neodymium, iron and boron are melted together."
+  },
+  {
+   "id": "s04",
+   "dil": "tr",
+   "metin": "Soğuyan metal, alyuvardan küçük tanecikler hâline getirilir."
+  },
+  {
+   "id": "s05",
+   "dil": "en",
+   "metin": "The metal is ground into a fine powder."
+  },
+  {
+   "id": "s06",
+   "dil": "tr",
+   "metin": "Toz, manyetik alanın içinde sıkıştırılır. Böylece tanecikler aynı yöne bakar."
+  },
+  {
+   "id": "s07",
+   "dil": "en",
+   "metin": "The powder is pressed in a magnetic field."
+  },
+  {
+   "id": "s08",
+   "dil": "tr",
+   "metin": "Fırından çıkan sert parçaya son şekli verilir."
+  },
+  {
+   "id": "s09",
+   "dil": "en",
+   "metin": "The block is heated and cut into shape."
+  },
+  {
+   "id": "s10",
+   "dil": "tr",
+   "metin": "Ama hâlâ mıknatıs değil! Son adımda çok güçlü bir manyetik alana sokulur."
+  },
+  {
+   "id": "s11",
+   "dil": "en",
+   "metin": "Finally, it is magnetized."
+  },
+  {
+   "id": "s12",
+   "dil": "tr",
+   "metin": "Beş cümle duydun, hiçbirinde işi yapan kişi yoktu. Sence neden?"
+  },
+  {
+   "id": "s13",
+   "dil": "tr",
+   "metin": "Çünkü önemli olan kimin yaptığı değil, metale ne yapıldığı. İngilizcede bunu passive ile anlatırız."
+  },
+  {
+   "id": "s14",
+   "dil": "tr",
+   "metin": "Cümleye işlemden geçen şeyle başla: the powder. Sonra is, ardından fiilin üçüncü hâli gelir: pressed."
+  },
+  {
+   "id": "s15",
+   "dil": "tr",
+   "metin": "Peki şöyle desek?"
+  },
+  {
+   "id": "s16",
+   "dil": "en",
+   "metin": "The powder is pressing."
+  },
+  {
+   "id": "s17",
+   "dil": "tr",
+   "metin": "Bu sefer sıkıştırma işini tozun kendisi yapar! Doğrusu:"
+  },
+  {
+   "id": "s18",
+   "dil": "en",
+   "metin": "The powder is pressed."
+  },
+  {
+   "id": "s19",
+   "dil": "tr",
+   "metin": "Sıra sende. \"Mıknatıslar test edilir\" nasıl denir?",
+   "okunus": "Sıra sende. Mıknatıslar test edilir, nasıl denir?"
+  },
+  {
+   "id": "s20",
+   "dil": "en",
+   "metin": "The magnets are tested."
+  },
+  {
+   "id": "s21",
+   "dil": "tr",
+   "metin": "Mıknatıslar çoğul, o yüzden are."
+  },
+  {
+   "id": "s22",
+   "dil": "tr",
+   "metin": "YDT'de bir üretim süreci okurken bu yapıyı sık göreceksin.",
+   "okunus": "Ye De Te'de bir üretim süreci okurken bu yapıyı sık göreceksin."
+  }
+ ],
+ "bas": 0.4,
+ "ara": 0.2,
+ "son": 2.2,
+ "araliklar": {
+  "s13": 3.0,
+  "s20": 3.0
+ }
+}
