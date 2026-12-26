@@ -73,6 +73,13 @@ export const PASA: Outfit = { jacket: "#8a3a5a", pants: "#3b3f52", boots: "#5a3b
 /** Byzantine wall guard: steel helmet, red tunic, spear */
 export const BIZANS = (v = 0): Outfit => ({ jacket: ["#8c2f3a", "#6a2f5a", "#9a5a2a"][v % 3], pants: "#5a4a3a", boots: "#3a2a20", hat: "helmet", belt: "#c9a25a",
   rifle: true, spear: true, skin: ["#f5c9a0", "#ecd0b6", "#ffe2c2"][v % 3], moustache: v % 3 === 1 ? "#4a3426" : undefined });
+/** factory crew: hard hat, overalls, hi-vis straps; v 3 = engineer in a white coat */
+export const WORKER = (v = 0): Outfit => ([
+  { jacket: "#2f6fa8", pants: "#2c4a6e", boots: "#3a2a20", hat: "hardhat", cap: "#f2b632", belt: "#ffd23c", skin: "#f5c9a0", moustache: "#4a3426" },
+  { jacket: "#d8692c", pants: "#3b4a5c", boots: "#3a2a20", hat: "hardhat", cap: "#f4f1ea", belt: "#ffe98a", skin: "#e3b48a" },
+  { jacket: "#3f8a5a", pants: "#2f4a44", boots: "#3a2a20", hat: "hardhat", cap: "#e2553c", belt: "#ffd23c", skin: "#ecd0b6", moustache: "#2a201a" },
+  { jacket: "#f1efe8", pants: "#3b3f52", boots: "#4a3426", hat: "hardhat", cap: "#5aa0d8", sash: "#5aa0d8", buttons: "#8a93a0", skin: "#ffe2c2" },
+] as Outfit[])[v % 4];
 export const SKINS = [SKIN, "#f5c9a0", "#ecd0b6", "#c99067"];
 
 export const soldier = (v = 0, extra: Partial<Outfit> = {}): Outfit => {
@@ -453,6 +460,12 @@ const hatOn = (p: Pen, o: Outfit, hp: P2[], H: Blob, cx: number, hc: number, lig
     p.ell(tx, ty - 0.12 * HH, 15 * u, 0.2 * HH, "#c0352f", ow * 0.8, 0, 360, deg); // red crown
     p.ell(tx, ty, 0.66 * W, 0.3 * HH, "#fbf7ee", ow, 0, 360, deg);
     for (const k of [-1, 0, 1]) p.arc(tx + k * 12 * u, ty + 0.02 * HH, 0.5 * W, 0.2 * HH, 200 + k * 6, 340 + k * 6, 1.6 * u, "#b9b2a2");
+  } else if (o.hat === "hardhat") { // modern safety helmet: dome, centre rib, short peak
+    const [hx3, hy3] = R([[cx + (side ? 4 * u : 0), crown + 0.25 * HH]])[0], dg = (a * 180) / Math.PI, col = o.cap ?? "#f2b632";
+    p.ell(hx3, hy3, 0.53 * W, 0.36 * HH, col, ow, 180, 360, dg);
+    p.ell(hx3 - 0.16 * W, hy3 - 0.14 * HH, 0.12 * W, 0.12 * HH, mix(col, "#ffffff", 0.45), 0, 0, 360, dg);
+    p.ell(hx3, hy3 - 0.18 * HH, 0.075 * W, 0.19 * HH, mix(col, "#ffffff", 0.22), 1.6 * u, 0, 360, dg);
+    p.ell(hx3, hy3 + 0.01 * HH, 0.6 * W, 0.055 * HH, shade(col, 0.88), ow * 0.8, 0, 360, dg);
   } else if (o.hat === "helmet") {
     const [hx2, hy2] = R([[cx + (side ? 4 * u : 0), crown + 0.24 * HH]])[0], deg = (a * 180) / Math.PI;
     p.ell(hx2, hy2, 0.55 * W, 0.4 * HH, "#a7b0ba", ow, 180, 360, deg);
@@ -815,6 +828,24 @@ export const fxBurst = (p: Pen, t: number, col = "#fff3b0", rays = 10, r0 = 40, 
       [c + r0 * 0.5 * Math.cos(a - 0.18), c + r0 * 0.5 * Math.sin(a - 0.18)]], col, Math.max(3, 8 * (1 - t)));
   }
   if (t < 0.5) p.ell(c, c, r0 * (1.4 - t), r0 * (1.4 - t), WHITE, 8);
+};
+
+/** magnetizing pulse: two thin light rings and short rays, no ink */
+export const fxPulse = (p: Pen, t: number) => {
+  const g = p.g; g.save(); g.globalAlpha = Math.max(0, 1 - t);
+  for (const k of [0, 0.35]) { const r = 90 + 150 * Math.max(0, t - k * 0.5) ; p.ell(250, 250, r, r, null, 0); p.arc(250, 250, r, r, 0, 360, 9 * (1 - 0.6 * t), k ? "#9fd8ff" : "#ffffff"); }
+  for (let i = 0; i < 14; i++) { const a = rad(i * 25.7 + 6), r0 = 110 + 90 * t, r1 = r0 + (i % 2 ? 34 : 58) * (1 - 0.5 * t); p.stroke([[250 + r0 * Math.cos(a), 250 + r0 * Math.sin(a)], [250 + r1 * Math.cos(a), 250 + r1 * Math.sin(a)]], 8 * (1 - 0.5 * t), i % 2 ? "#bfe6ff" : "#ffffff"); }
+  g.restore();
+};
+
+/** grinding sparks: a fan of thin bright streaks flying to the left, no ink */
+export const fxSpark = (p: Pen, t: number, n = 0) => {
+  for (let i = 0; i < 16; i++) {
+    const a = rad(150 + 75 * rnd(i + 1, 3 + n)), d = (60 + 190 * rnd(i + 1, 5 + n)) * (0.25 + 0.75 * t), l = 26 + 40 * rnd(i + 1, 7 + n) * (1 - t);
+    const x = 300 + d * Math.cos(a), y = 260 - d * Math.sin(a) * 0.7 + 90 * t * t;
+    p.stroke([[x, y], [x + l * Math.cos(a), y - l * Math.sin(a) * 0.7 + 10 * t]], 9 * (1 - 0.6 * t), i % 3 ? "#ffb02e" : "#fff0a8");
+  }
+  p.dot(300, 260, 16 * (1 - 0.5 * t), "#fff6cf");
 };
 
 /** water splash crown on an 800 x 800 canvas; t in 0..1 */
