@@ -1,0 +1,1396 @@
+{
+ "dur": 118.727,
+ "satirlar": [
+  {
+   "id": "s01",
+   "dil": "tr",
+   "metin": "Yeni yol çok daha kısaydı.",
+   "t0": 0.4,
+   "t1": 2.63,
+   "kelimeler": [
+    {
+     "w": "Yeni",
+     "t0": 0.4,
+     "t1": 0.982
+    },
+    {
+     "w": "yol",
+     "t0": 0.982,
+     "t1": 1.182
+    },
+    {
+     "w": "çok",
+     "t0": 1.182,
+     "t1": 1.564
+    },
+    {
+     "w": "daha",
+     "t0": 1.564,
+     "t1": 1.782
+    },
+    {
+     "w": "kızaygı!",
+     "t0": 1.782,
+     "t1": 2.4
+    }
+   ],
+   "duyulan": "Yeni yol çok daha kızaygı!"
+  },
+  {
+   "id": "s02",
+   "dil": "tr",
+   "metin": "Bu iki çeviriden biri yanlış; hangisi?",
+   "t0": 2.85,
+   "t1": 5.877,
+   "kelimeler": [
+    {
+     "w": "Bu",
+     "t0": 2.85,
+     "t1": 3.286
+    },
+    {
+     "w": "iki",
+     "t0": 3.286,
+     "t1": 3.577
+    },
+    {
+     "w": "çeviriden",
+     "t0": 3.577,
+     "t1": 4.159
+    },
+    {
+     "w": "biri",
+     "t0": 4.159,
+     "t1": 4.395
+    },
+    {
+     "w": "yanlış",
+     "t0": 4.395,
+     "t1": 4.759
+    },
+    {
+     "w": "hangisi?",
+     "t0": 4.759,
+     "t1": 5.559
+    }
+   ],
+   "duyulan": "Bu iki çeviriden biri yanlış hangisi?"
+  },
+  {
+   "id": "s03",
+   "dil": "en",
+   "metin": "In 1869, the Suez Canal opened.",
+   "t0": 6.377,
+   "t1": 9.811,
+   "kelimeler": [
+    {
+     "w": "In",
+     "t0": 6.377,
+     "t1": 6.722
+    },
+    {
+     "w": "1869,",
+     "t0": 6.722,
+     "t1": 7.686
+    },
+    {
+     "w": "the",
+     "t0": 8.141,
+     "t1": 8.213
+    },
+    {
+     "w": "Suez",
+     "t0": 8.213,
+     "t1": 8.759
+    },
+    {
+     "w": "Canal",
+     "t0": 8.759,
+     "t1": 8.995
+    },
+    {
+     "w": "opened.",
+     "t0": 8.995,
+     "t1": 9.486
+    }
+   ],
+   "duyulan": "In 1869, the Suez Canal opened."
+  },
+  {
+   "id": "s04",
+   "dil": "en",
+   "metin": "The new route to India was much shorter than the old one.",
+   "t0": 10.031,
+   "t1": 13.491,
+   "kelimeler": [
+    {
+     "w": "The",
+     "t0": 10.031,
+     "t1": 10.413
+    },
+    {
+     "w": "new",
+     "t0": 10.413,
+     "t1": 10.631
+    },
+    {
+     "w": "route",
+     "t0": 10.631,
+     "t1": 10.886
+    },
+    {
+     "w": "to",
+     "t0": 10.886,
+     "t1": 11.067
+    },
+    {
+     "w": "India",
+     "t0": 11.067,
+     "t1": 11.395
+    },
+    {
+     "w": "was",
+     "t0": 11.395,
+     "t1": 11.758
+    },
+    {
+     "w": "much",
+     "t0": 11.758,
+     "t1": 12.086
+    },
+    {
+     "w": "shorter",
+     "t0": 12.086,
+     "t1": 12.449
+    },
+    {
+     "w": "than",
+     "t0": 12.449,
+     "t1": 12.686
+    },
+    {
+     "w": "the",
+     "t0": 12.686,
+     "t1": 12.795
+    },
+    {
+     "w": "old",
+     "t0": 12.795,
+     "t1": 12.958
+    },
+    {
+     "w": "one.",
+     "t0": 12.958,
+     "t1": 13.158
+    }
+   ],
+   "duyulan": "The new route to India was much shorter than the old one."
+  },
+  {
+   "id": "s05",
+   "dil": "tr",
+   "metin": "Gemiler artık Afrika'nın çevresini dolaşmıyordu.",
+   "t0": 13.891,
+   "t1": 17.772,
+   "kelimeler": [
+    {
+     "w": "Gemiler",
+     "t0": 13.891,
+     "t1": 14.818
+    },
+    {
+     "w": "artık",
+     "t0": 14.818,
+     "t1": 15.291
+    },
+    {
+     "w": "Afrika",
+     "t0": 15.291,
+     "t1": 15.855
+    },
+    {
+     "w": "'nın",
+     "t0": 15.855,
+     "t1": 16.073
+    },
+    {
+     "w": "çevresini",
+     "t0": 16.073,
+     "t1": 16.655
+    },
+    {
+     "w": "dolaşmıyordu.",
+     "t0": 16.655,
+     "t1": 17.473
+    }
+   ],
+   "duyulan": "Gemiler artık Afrika 'nın çevresini dolaşmıyordu."
+  },
+  {
+   "id": "s06",
+   "dil": "tr",
+   "metin": "Avrupa'dan Asya'ya deniz yolu yaklaşık altı bin kilometre kısaldı.",
+   "t0": 17.992,
+   "t1": 22.236,
+   "kelimeler": [
+    {
+     "w": "Avrupa'dan",
+     "t0": 17.992,
+     "t1": 18.81
+    },
+    {
+     "w": "Asya",
+     "t0": 18.81,
+     "t1": 19.21
+    },
+    {
+     "w": "'ya",
+     "t0": 19.21,
+     "t1": 19.319
+    },
+    {
+     "w": "deniz",
+     "t0": 19.319,
+     "t1": 19.683
+    },
+    {
+     "w": "yolu",
+     "t0": 19.683,
+     "t1": 19.992
+    },
+    {
+     "w": "yaklaşık",
+     "t0": 19.992,
+     "t1": 20.537
+    },
+    {
+     "w": "6000",
+     "t0": 20.537,
+     "t1": 20.81
+    },
+    {
+     "w": "kilometre",
+     "t0": 20.81,
+     "t1": 21.501
+    },
+    {
+     "w": "kısaldı.",
+     "t0": 21.501,
+     "t1": 22.01
+    }
+   ],
+   "duyulan": "Avrupa'dan Asya 'ya deniz yolu yaklaşık 6000 kilometre kısaldı."
+  },
+  {
+   "id": "s07",
+   "dil": "tr",
+   "metin": "Buradaki \"çok\" neyi güçlendiriyor: kısayı mı, daha kısayı mı?",
+   "t0": 22.636,
+   "t1": 26.792,
+   "kelimeler": [
+    {
+     "w": "Buradaki",
+     "t0": 22.636,
+     "t1": 23.181
+    },
+    {
+     "w": "çok",
+     "t0": 23.181,
+     "t1": 23.563
+    },
+    {
+     "w": "neyi",
+     "t0": 23.563,
+     "t1": 24.018
+    },
+    {
+     "w": "güçlendiriyor?",
+     "t0": 24.018,
+     "t1": 24.745
+    },
+    {
+     "w": "Kısa",
+     "t0": 24.963,
+     "t1": 25.345
+    },
+    {
+     "w": "yı",
+     "t0": 25.345,
+     "t1": 25.491
+    },
+    {
+     "w": "mı,",
+     "t0": 25.491,
+     "t1": 25.618
+    },
+    {
+     "w": "daha",
+     "t0": 25.927,
+     "t1": 26.018
+    },
+    {
+     "w": "kısa",
+     "t0": 26.018,
+     "t1": 26.327
+    },
+    {
+     "w": "yı",
+     "t0": 26.327,
+     "t1": 26.436
+    },
+    {
+     "w": "mı?",
+     "t0": 26.436,
+     "t1": 26.545
+    }
+   ],
+   "duyulan": "Buradaki çok neyi güçlendiriyor? Kısa yı mı, daha kısa yı mı?"
+  },
+  {
+   "id": "s08",
+   "dil": "tr",
+   "metin": "Daha kısayı; yani iki yolu karşılaştırıyoruz.",
+   "t0": 29.792,
+   "t1": 33.13,
+   "kelimeler": [
+    {
+     "w": "Daha",
+     "t0": 29.792,
+     "t1": 30.228
+    },
+    {
+     "w": "kısayı,",
+     "t0": 30.228,
+     "t1": 30.828
+    },
+    {
+     "w": "yani",
+     "t0": 31.047,
+     "t1": 31.319
+    },
+    {
+     "w": "iki",
+     "t0": 31.319,
+     "t1": 31.701
+    },
+    {
+     "w": "yolu",
+     "t0": 31.701,
+     "t1": 31.956
+    },
+    {
+     "w": "karşılaştırıyoruz.",
+     "t0": 31.956,
+     "t1": 32.81
+    }
+   ],
+   "duyulan": "Daha kısayı, yani iki yolu karşılaştırıyoruz."
+  },
+  {
+   "id": "s09",
+   "dil": "tr",
+   "metin": "Cümleyi parçalayalım: shorter bir karşılaştırma sıfatı.",
+   "t0": 33.53,
+   "t1": 37.736,
+   "kelimeler": [
+    {
+     "w": "Cümleyi",
+     "t0": 33.53,
+     "t1": 34.312
+    },
+    {
+     "w": "parçalayalım.",
+     "t0": 34.312,
+     "t1": 34.985
+    },
+    {
+     "w": "Shorter",
+     "t0": 35.312,
+     "t1": 35.785
+    },
+    {
+     "w": "bir",
+     "t0": 35.785,
+     "t1": 36.275
+    },
+    {
+     "w": "karşılaştırma",
+     "t0": 36.275,
+     "t1": 37.075
+    },
+    {
+     "w": "sıfatı.",
+     "t0": 37.075,
+     "t1": 37.494
+    }
+   ],
+   "duyulan": "Cümleyi parçalayalım. Shorter bir karşılaştırma sıfatı."
+  },
+  {
+   "id": "s10",
+   "dil": "tr",
+   "metin": "Önündeki much, farkın büyük olduğunu söylüyor.",
+   "t0": 37.956,
+   "t1": 40.895,
+   "kelimeler": [
+    {
+     "w": "Önündeki",
+     "t0": 37.956,
+     "t1": 38.556
+    },
+    {
+     "w": "maç,",
+     "t0": 38.556,
+     "t1": 38.938
+    },
+    {
+     "w": "farkın",
+     "t0": 39.029,
+     "t1": 39.483
+    },
+    {
+     "w": "büyük",
+     "t0": 39.483,
+     "t1": 39.701
+    },
+    {
+     "w": "olduğunu",
+     "t0": 39.701,
+     "t1": 40.083
+    },
+    {
+     "w": "söylüyor.",
+     "t0": 40.083,
+     "t1": 40.574
+    }
+   ],
+   "duyulan": "Önündeki maç, farkın büyük olduğunu söylüyor."
+  },
+  {
+   "id": "s11",
+   "dil": "tr",
+   "metin": "Karşılaştırmayı güçlendirmek için much, far ya da a lot kullanırız.",
+   "t0": 41.115,
+   "t1": 46.519,
+   "kelimeler": [
+    {
+     "w": "Karşılaştırmayı",
+     "t0": 41.115,
+     "t1": 42.151
+    },
+    {
+     "w": "güçlendirmek",
+     "t0": 42.151,
+     "t1": 42.915
+    },
+    {
+     "w": "için",
+     "t0": 42.915,
+     "t1": 43.17
+    },
+    {
+     "w": "maç,",
+     "t0": 43.17,
+     "t1": 43.879
+    },
+    {
+     "w": "far",
+     "t0": 44.097,
+     "t1": 44.46
+    },
+    {
+     "w": "ya",
+     "t0": 44.46,
+     "t1": 44.897
+    },
+    {
+     "w": "da",
+     "t0": 44.897,
+     "t1": 45.115
+    },
+    {
+     "w": "elat",
+     "t0": 45.115,
+     "t1": 45.551
+    },
+    {
+     "w": "kullanırız.",
+     "t0": 45.551,
+     "t1": 46.242
+    }
+   ],
+   "duyulan": "Karşılaştırmayı güçlendirmek için maç, far ya da elat kullanırız."
+  },
+  {
+   "id": "s12",
+   "dil": "tr",
+   "metin": "Very ise yalın sıfatla kalır: very short.",
+   "t0": 46.739,
+   "t1": 49.594,
+   "kelimeler": [
+    {
+     "w": "veri",
+     "t0": 46.739,
+     "t1": 47.103
+    },
+    {
+     "w": "ise",
+     "t0": 47.103,
+     "t1": 47.375
+    },
+    {
+     "w": "yalın",
+     "t0": 47.375,
+     "t1": 47.794
+    },
+    {
+     "w": "sıfatla",
+     "t0": 47.794,
+     "t1": 48.212
+    },
+    {
+     "w": "kalır",
+     "t0": 48.212,
+     "t1": 48.594
+    },
+    {
+     "w": "very",
+     "t0": 48.594,
+     "t1": 49.066
+    },
+    {
+     "w": "short",
+     "t0": 49.066,
+     "t1": 49.412
+    }
+   ],
+   "duyulan": "veri ise yalın sıfatla kalır very short"
+  },
+  {
+   "id": "s13",
+   "dil": "tr",
+   "metin": "Bu yüzden very shorter demiyoruz.",
+   "t0": 49.814,
+   "t1": 51.868,
+   "kelimeler": [
+    {
+     "w": "Bu",
+     "t0": 49.814,
+     "t1": 49.941
+    },
+    {
+     "w": "yüzden",
+     "t0": 49.941,
+     "t1": 50.214
+    },
+    {
+     "w": "very",
+     "t0": 50.214,
+     "t1": 50.741
+    },
+    {
+     "w": "short",
+     "t0": 50.741,
+     "t1": 51.032
+    },
+    {
+     "w": "'ır",
+     "t0": 51.032,
+     "t1": 51.25
+    },
+    {
+     "w": "demiyoruz.",
+     "t0": 51.25,
+     "t1": 51.669
+    }
+   ],
+   "duyulan": "Bu yüzden very short 'ır demiyoruz."
+  },
+  {
+   "id": "s14",
+   "dil": "tr",
+   "metin": "Şimdi yalnızca much'ı değiştirelim.",
+   "t0": 52.268,
+   "t1": 54.231,
+   "kelimeler": [
+    {
+     "w": "Şimdi",
+     "t0": 52.268,
+     "t1": 52.45
+    },
+    {
+     "w": "yalnızca",
+     "t0": 52.45,
+     "t1": 53.195
+    },
+    {
+     "w": "maçı",
+     "t0": 53.195,
+     "t1": 53.504
+    },
+    {
+     "w": "değiştirelim.",
+     "t0": 53.504,
+     "t1": 54.05
+    }
+   ],
+   "duyulan": "Şimdi yalnızca maçı değiştirelim."
+  },
+  {
+   "id": "s15",
+   "dil": "tr",
+   "metin": "Far da doğru, biraz daha güçlü.",
+   "t0": 54.451,
+   "t1": 57.179,
+   "kelimeler": [
+    {
+     "w": "Far",
+     "t0": 54.451,
+     "t1": 54.76
+    },
+    {
+     "w": "da",
+     "t0": 54.76,
+     "t1": 55.015
+    },
+    {
+     "w": "doğru,",
+     "t0": 55.015,
+     "t1": 55.415
+    },
+    {
+     "w": "biraz",
+     "t0": 55.833,
+     "t1": 56.342
+    },
+    {
+     "w": "daha",
+     "t0": 56.342,
+     "t1": 56.596
+    },
+    {
+     "w": "güçlü.",
+     "t0": 56.596,
+     "t1": 56.996
+    }
+   ],
+   "duyulan": "Far da doğru, biraz daha güçlü."
+  },
+  {
+   "id": "s16",
+   "dil": "tr",
+   "metin": "A lot ise konuşmada sık duyulur.",
+   "t0": 57.399,
+   "t1": 59.563,
+   "kelimeler": [
+    {
+     "w": "Elat",
+     "t0": 57.399,
+     "t1": 57.726
+    },
+    {
+     "w": "ise",
+     "t0": 57.726,
+     "t1": 57.981
+    },
+    {
+     "w": "konuşmada",
+     "t0": 57.981,
+     "t1": 58.708
+    },
+    {
+     "w": "sık",
+     "t0": 58.708,
+     "t1": 58.908
+    },
+    {
+     "w": "duyulur.",
+     "t0": 58.908,
+     "t1": 59.399
+    }
+   ],
+   "duyulan": "Elat ise konuşmada sık duyulur."
+  },
+  {
+   "id": "s17",
+   "dil": "tr",
+   "metin": "Fark küçükse slightly ya da a bit kullanırız.",
+   "t0": 59.783,
+   "t1": 63.231,
+   "kelimeler": [
+    {
+     "w": "Fark",
+     "t0": 59.783,
+     "t1": 60.056
+    },
+    {
+     "w": "küçükse,",
+     "t0": 60.056,
+     "t1": 60.547
+    },
+    {
+     "w": "slightliği",
+     "t0": 60.638,
+     "t1": 61.419
+    },
+    {
+     "w": "ya",
+     "t0": 61.419,
+     "t1": 61.547
+    },
+    {
+     "w": "da",
+     "t0": 61.547,
+     "t1": 61.783
+    },
+    {
+     "w": "ebet",
+     "t0": 61.783,
+     "t1": 62.274
+    },
+    {
+     "w": "kullanırız.",
+     "t0": 62.274,
+     "t1": 63.019
+    }
+   ],
+   "duyulan": "Fark küçükse, slightliği ya da ebet kullanırız."
+  },
+  {
+   "id": "s18",
+   "dil": "tr",
+   "metin": "Sıfat uzunsa much'tan sonra more gelir.",
+   "t0": 63.531,
+   "t1": 66.159,
+   "kelimeler": [
+    {
+     "w": "Hiç",
+     "t0": 63.531,
+     "t1": 63.604
+    },
+    {
+     "w": "sıfat",
+     "t0": 63.604,
+     "t1": 63.949
+    },
+    {
+     "w": "uzunsa,",
+     "t0": 63.949,
+     "t1": 64.495
+    },
+    {
+     "w": "maçtan",
+     "t0": 64.713,
+     "t1": 65.149
+    },
+    {
+     "w": "sonra",
+     "t0": 65.149,
+     "t1": 65.422
+    },
+    {
+     "w": "mor",
+     "t0": 65.422,
+     "t1": 65.676
+    },
+    {
+     "w": "gelir.",
+     "t0": 65.676,
+     "t1": 65.949
+    }
+   ],
+   "duyulan": "Hiç sıfat uzunsa, maçtan sonra mor gelir."
+  },
+  {
+   "id": "s19",
+   "dil": "en",
+   "metin": "Much more expensive.",
+   "t0": 66.359,
+   "t1": 67.936,
+   "kelimeler": [
+    {
+     "w": "much",
+     "t0": 66.359,
+     "t1": 66.886
+    },
+    {
+     "w": "more",
+     "t0": 66.886,
+     "t1": 67.286
+    },
+    {
+     "w": "expensive.",
+     "t0": 67.286,
+     "t1": 67.723
+    }
+   ],
+   "duyulan": "much more expensive."
+  },
+  {
+   "id": "s20",
+   "dil": "tr",
+   "metin": "Olumsuz cümlede not much, farkın az olduğunu söyler.",
+   "t0": 68.156,
+   "t1": 71.919,
+   "kelimeler": [
+    {
+     "w": "Olumsuz",
+     "t0": 68.156,
+     "t1": 68.665
+    },
+    {
+     "w": "cümlede",
+     "t0": 68.665,
+     "t1": 69.411
+    },
+    {
+     "w": "nat",
+     "t0": 69.411,
+     "t1": 69.629
+    },
+    {
+     "w": "maç,",
+     "t0": 69.629,
+     "t1": 70.047
+    },
+    {
+     "w": "farkın",
+     "t0": 70.229,
+     "t1": 70.72
+    },
+    {
+     "w": "az",
+     "t0": 70.72,
+     "t1": 70.956
+    },
+    {
+     "w": "olduğunu",
+     "t0": 70.956,
+     "t1": 71.247
+    },
+    {
+     "w": "söyler.",
+     "t0": 71.247,
+     "t1": 71.738
+    }
+   ],
+   "duyulan": "Olumsuz cümlede nat maç, farkın az olduğunu söyler."
+  },
+  {
+   "id": "s21",
+   "dil": "en",
+   "metin": "The bus isn't much cheaper than the train.",
+   "t0": 72.219,
+   "t1": 74.482,
+   "kelimeler": [
+    {
+     "w": "The",
+     "t0": 72.219,
+     "t1": 72.346
+    },
+    {
+     "w": "bus",
+     "t0": 72.346,
+     "t1": 72.655
+    },
+    {
+     "w": "isn't",
+     "t0": 72.655,
+     "t1": 73.11
+    },
+    {
+     "w": "much",
+     "t0": 73.11,
+     "t1": 73.237
+    },
+    {
+     "w": "cheaper",
+     "t0": 73.237,
+     "t1": 73.637
+    },
+    {
+     "w": "than",
+     "t0": 73.637,
+     "t1": 73.855
+    },
+    {
+     "w": "the",
+     "t0": 73.855,
+     "t1": 73.983
+    },
+    {
+     "w": "train.",
+     "t0": 73.983,
+     "t1": 74.274
+    }
+   ],
+   "duyulan": "The bus isn't much cheaper than the train."
+  },
+  {
+   "id": "s22",
+   "dil": "tr",
+   "metin": "Sıra sende.",
+   "t0": 74.882,
+   "t1": 75.691,
+   "kelimeler": [
+    {
+     "w": "Sıra",
+     "t0": 74.882,
+     "t1": 75.155
+    },
+    {
+     "w": "sende.",
+     "t0": 75.155,
+     "t1": 75.537
+    }
+   ],
+   "duyulan": "Sıra sende."
+  },
+  {
+   "id": "s23",
+   "dil": "en",
+   "metin": "A plane is blank faster than a train.",
+   "t0": 75.911,
+   "t1": 78.65,
+   "kelimeler": [
+    {
+     "w": "A",
+     "t0": 75.911,
+     "t1": 76.002
+    },
+    {
+     "w": "plane",
+     "t0": 76.002,
+     "t1": 76.347
+    },
+    {
+     "w": "is",
+     "t0": 76.347,
+     "t1": 76.856
+    },
+    {
+     "w": "blank",
+     "t0": 76.856,
+     "t1": 77.293
+    },
+    {
+     "w": "faster",
+     "t0": 77.293,
+     "t1": 77.729
+    },
+    {
+     "w": "than",
+     "t0": 77.729,
+     "t1": 78.093
+    },
+    {
+     "w": "a",
+     "t0": 78.093,
+     "t1": 78.202
+    },
+    {
+     "w": "train.",
+     "t0": 78.202,
+     "t1": 78.438
+    }
+   ],
+   "duyulan": "A plane is blank faster than a train."
+  },
+  {
+   "id": "s24",
+   "dil": "tr",
+   "metin": "Very mi, far mı?",
+   "t0": 78.85,
+   "t1": 80.712,
+   "kelimeler": [
+    {
+     "w": "verimi,",
+     "t0": 78.85,
+     "t1": 79.595
+    },
+    {
+     "w": "formu",
+     "t0": 79.905,
+     "t1": 80.505
+    }
+   ],
+   "duyulan": "verimi, formu"
+  },
+  {
+   "id": "s25",
+   "dil": "tr",
+   "metin": "Far; çünkü faster bir karşılaştırma ve very onu tek başına güçlendirmez.",
+   "t0": 83.712,
+   "t1": 88.978,
+   "kelimeler": [
+    {
+     "w": "Far.",
+     "t0": 83.712,
+     "t1": 84.221
+    },
+    {
+     "w": "Çünkü",
+     "t0": 84.512,
+     "t1": 84.876
+    },
+    {
+     "w": "fester",
+     "t0": 84.876,
+     "t1": 85.476
+    },
+    {
+     "w": "bir",
+     "t0": 85.476,
+     "t1": 85.676
+    },
+    {
+     "w": "karşılaştırma",
+     "t0": 85.676,
+     "t1": 86.494
+    },
+    {
+     "w": "ve",
+     "t0": 86.494,
+     "t1": 86.894
+    },
+    {
+     "w": "veri",
+     "t0": 86.894,
+     "t1": 87.294
+    },
+    {
+     "w": "onu",
+     "t0": 87.294,
+     "t1": 87.476
+    },
+    {
+     "w": "tek",
+     "t0": 87.476,
+     "t1": 87.694
+    },
+    {
+     "w": "başına",
+     "t0": 87.694,
+     "t1": 88.076
+    },
+    {
+     "w": "güçlendirmez.",
+     "t0": 88.076,
+     "t1": 88.767
+    }
+   ],
+   "duyulan": "Far. Çünkü fester bir karşılaştırma ve veri onu tek başına güçlendirmez."
+  },
+  {
+   "id": "s26",
+   "dil": "tr",
+   "metin": "Şimdi kendin kur: yeni telefonun pili eskisinden çok daha uzun dayanıyor.",
+   "t0": 89.378,
+   "t1": 93.111,
+   "kelimeler": [
+    {
+     "w": "Yeni",
+     "t0": 89.378,
+     "t1": 89.905
+    },
+    {
+     "w": "telefonun",
+     "t0": 89.905,
+     "t1": 90.433
+    },
+    {
+     "w": "pili",
+     "t0": 90.433,
+     "t1": 90.723
+    },
+    {
+     "w": "eskisinden",
+     "t0": 90.723,
+     "t1": 91.469
+    },
+    {
+     "w": "çok",
+     "t0": 91.469,
+     "t1": 91.833
+    },
+    {
+     "w": "daha",
+     "t0": 91.833,
+     "t1": 92.105
+    },
+    {
+     "w": "uzun",
+     "t0": 92.105,
+     "t1": 92.469
+    },
+    {
+     "w": "dayanıyor.",
+     "t0": 92.469,
+     "t1": 92.905
+    }
+   ],
+   "duyulan": "Yeni telefonun pili eskisinden çok daha uzun dayanıyor."
+  },
+  {
+   "id": "s27",
+   "dil": "en",
+   "metin": "The new battery lasts much longer than the old one.",
+   "t0": 96.111,
+   "t1": 99.138,
+   "kelimeler": [
+    {
+     "w": "The",
+     "t0": 96.111,
+     "t1": 96.456
+    },
+    {
+     "w": "new",
+     "t0": 96.456,
+     "t1": 96.638
+    },
+    {
+     "w": "battery",
+     "t0": 96.638,
+     "t1": 97.038
+    },
+    {
+     "w": "lasts",
+     "t0": 97.038,
+     "t1": 97.456
+    },
+    {
+     "w": "much",
+     "t0": 97.456,
+     "t1": 97.875
+    },
+    {
+     "w": "longer",
+     "t0": 97.875,
+     "t1": 98.256
+    },
+    {
+     "w": "than",
+     "t0": 98.256,
+     "t1": 98.475
+    },
+    {
+     "w": "the",
+     "t0": 98.475,
+     "t1": 98.584
+    },
+    {
+     "w": "old",
+     "t0": 98.584,
+     "t1": 98.747
+    },
+    {
+     "w": "one.",
+     "t0": 98.747,
+     "t1": 98.929
+    }
+   ],
+   "duyulan": "The new battery lasts much longer than the old one."
+  },
+  {
+   "id": "s28",
+   "dil": "tr",
+   "metin": "Far longer ya da a lot longer da doğru.",
+   "t0": 99.358,
+   "t1": 102.879,
+   "kelimeler": [
+    {
+     "w": "far",
+     "t0": 99.358,
+     "t1": 99.831
+    },
+    {
+     "w": "longer",
+     "t0": 99.831,
+     "t1": 100.267
+    },
+    {
+     "w": "ya",
+     "t0": 100.267,
+     "t1": 100.958
+    },
+    {
+     "w": "da",
+     "t0": 100.958,
+     "t1": 101.176
+    },
+    {
+     "w": "ellat",
+     "t0": 101.176,
+     "t1": 101.722
+    },
+    {
+     "w": "longer",
+     "t0": 101.722,
+     "t1": 102.122
+    },
+    {
+     "w": "da",
+     "t0": 102.122,
+     "t1": 102.413
+    },
+    {
+     "w": "doğru.",
+     "t0": 102.413,
+     "t1": 102.667
+    }
+   ],
+   "duyulan": "far longer ya da ellat longer da doğru."
+  },
+  {
+   "id": "s29",
+   "dil": "tr",
+   "metin": "Özetle: karşılaştırmayı much, far ya da a lot güçlendirir.",
+   "t0": 103.279,
+   "t1": 109.491,
+   "kelimeler": [
+    {
+     "w": "Özetle",
+     "t0": 103.279,
+     "t1": 104.17
+    },
+    {
+     "w": "karşılaştırmayı,",
+     "t0": 104.17,
+     "t1": 105.37
+    },
+    {
+     "w": "maç,",
+     "t0": 105.697,
+     "t1": 106.279
+    },
+    {
+     "w": "far",
+     "t0": 106.588,
+     "t1": 106.952
+    },
+    {
+     "w": "ya",
+     "t0": 106.952,
+     "t1": 107.515
+    },
+    {
+     "w": "da",
+     "t0": 107.515,
+     "t1": 107.752
+    },
+    {
+     "w": "elat",
+     "t0": 107.752,
+     "t1": 108.424
+    },
+    {
+     "w": "güçlendirir.",
+     "t0": 108.424,
+     "t1": 109.279
+    }
+   ],
+   "duyulan": "Özetle karşılaştırmayı, maç, far ya da elat güçlendirir."
+  },
+  {
+   "id": "s30",
+   "dil": "tr",
+   "metin": "Very yalın sıfatla kalır.",
+   "t0": 109.711,
+   "t1": 112.036,
+   "kelimeler": [
+    {
+     "w": "Vere",
+     "t0": 109.711,
+     "t1": 110.366
+    },
+    {
+     "w": "yalın",
+     "t0": 110.366,
+     "t1": 111.056
+    },
+    {
+     "w": "sıfatla",
+     "t0": 111.056,
+     "t1": 111.529
+    },
+    {
+     "w": "kalır.",
+     "t0": 111.529,
+     "t1": 111.82
+    }
+   ],
+   "duyulan": "Vere yalın sıfatla kalır."
+  },
+  {
+   "id": "s31",
+   "dil": "tr",
+   "metin": "Açılıştaki doğru çeviri:",
+   "t0": 112.256,
+   "t1": 113.874,
+   "kelimeler": [
+    {
+     "w": "Açılıştaki",
+     "t0": 112.256,
+     "t1": 112.82
+    },
+    {
+     "w": "doğru",
+     "t0": 112.82,
+     "t1": 113.074
+    },
+    {
+     "w": "çeviri",
+     "t0": 113.074,
+     "t1": 113.511
+    },
+    {
+     "w": "şu.",
+     "t0": 113.511,
+     "t1": 113.692
+    }
+   ],
+   "duyulan": "Açılıştaki doğru çeviri şu."
+  },
+  {
+   "id": "s32",
+   "dil": "en",
+   "metin": "The new route was much shorter.",
+   "t0": 114.074,
+   "t1": 116.327,
+   "kelimeler": [
+    {
+     "w": "The",
+     "t0": 114.074,
+     "t1": 114.474
+    },
+    {
+     "w": "new",
+     "t0": 114.474,
+     "t1": 114.71
+    },
+    {
+     "w": "route",
+     "t0": 114.71,
+     "t1": 115.038
+    },
+    {
+     "w": "was",
+     "t0": 115.038,
+     "t1": 115.347
+    },
+    {
+     "w": "much",
+     "t0": 115.347,
+     "t1": 115.71
+    },
+    {
+     "w": "shorter.",
+     "t0": 115.71,
+     "t1": 116.11
+    }
+   ],
+   "duyulan": "The new route was much shorter."
+  }
+ ],
+ "uyarilar": []
+}
