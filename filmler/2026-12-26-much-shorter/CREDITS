@@ -1,0 +1,5 @@
+2026-12-26 · Very shorter mı, much shorter mı? (comic-history)
+Görüntü: lemo-opuscar comic-history demosunun motor parçaları (MIT) üzerine kodla çizildi; kukla yok, görüntü üreteci kullanılmadı.
+Harita: Natural Earth 1:50m (kamu malı), world-atlas 2.0.2 (ISC) üzerinden; kıtalar 1869 sınırları değil, yalnızca kıta renkleri.
+Yazı tipleri: IM FELL English SC, Old Standard TT (OFL, @fontsource / jsDelivr), IM FELL English, Fredoka, Lilita One (OFL, lemo core/fonts).
+Ses: Gemini TTS, ses "Kore". Müzik ve efektler: sistem/lemo/mix.py + mix.py (sentez).
