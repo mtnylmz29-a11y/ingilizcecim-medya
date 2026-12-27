@@ -7,7 +7,8 @@ on:
       cikti: { description: "Cikti (gunler/<tarih>/<ad>)", required: true }
       kosu: { description: "Asil kosunun run id'si", required: true }
       eksik: { description: "Eksik kareler, JSON liste: [\"1575-1583\", ...]", required: true }
-      atla: { description: "Asil kosudan alinmayacak parca adi (p_01575)", required: true }
+      atla: { description: "Onceki kosulardan alinmayacak parca adlari, boslukla (p_01575 p_01620)", required: true }
+      kosu2: { description: "Istege bagli: daha onceki tamir kosusunun run id'si (parcalari da alinir)", required: false, default: "" }
 permissions:
   contents: write
   actions: read
@@ -44,10 +45,13 @@ jobs:
       - uses: actions/download-artifact@v4
         with: { path: ind, run-id: "${{ github.event.inputs.kosu }}", github-token: "${{ github.token }}" }
       - uses: actions/download-artifact@v4
+        if: ${{ github.event.inputs.kosu2 != '' }}
+        with: { path: ind/tamir1, run-id: "${{ github.event.inputs.kosu2 }}", github-token: "${{ github.token }}" }
+      - uses: actions/download-artifact@v4
         with: { path: ind2 }
       - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
       - run: |
-          find ind -name "${{ github.event.inputs.atla }}.mp4" -delete
+          for a in ${{ github.event.inputs.atla }}; do find ind -name "$a.mp4" -delete; done
           M=$(find ind/hazir -name mix.wav); Z=$(find ind/hazir -name zaman.json); mkdir -p "$(dirname "$CIKTI")" top
           find ind ind2 -name 'p_*.mp4' -exec mv {} top/ \;
           (cd top && for f in $(ls p_*.mp4 | sort); do echo "file '$f'"; done > l.txt); cat top/l.txt
