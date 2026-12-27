@@ -1,0 +1,1061 @@
+{
+ "dur": 99.325,
+ "satirlar": [
+  {
+   "id": "s01",
+   "dil": "tr",
+   "metin": "Bu metal parçası henüz mıknatıs değil. Mıknatıs olması için beş aşamadan geçecek.",
+   "t0": 0.4,
+   "t1": 6.491,
+   "kelimeler": [
+    {
+     "w": "Bu",
+     "t0": 0.4,
+     "t1": 0.86
+    },
+    {
+     "w": "metal",
+     "t0": 0.86,
+     "t1": 1.2
+    },
+    {
+     "w": "parçası",
+     "t0": 1.2,
+     "t1": 1.92
+    },
+    {
+     "w": "henüz",
+     "t0": 1.92,
+     "t1": 2.34
+    },
+    {
+     "w": "mıknatis",
+     "t0": 2.34,
+     "t1": 2.86
+    },
+    {
+     "w": "değil.",
+     "t0": 2.86,
+     "t1": 3.1
+    },
+    {
+     "w": "Mıknatis",
+     "t0": 3.52,
+     "t1": 4.12
+    },
+    {
+     "w": "olması",
+     "t0": 4.12,
+     "t1": 4.38
+    },
+    {
+     "w": "için",
+     "t0": 4.38,
+     "t1": 4.82
+    },
+    {
+     "w": "beş",
+     "t0": 4.82,
+     "t1": 5.2
+    },
+    {
+     "w": "aşamadan",
+     "t0": 5.2,
+     "t1": 5.7
+    },
+    {
+     "w": "geçecek.",
+     "t0": 5.7,
+     "t1": 6.22
+    }
+   ],
+   "duyulan": "Bu metal parçası henüz mıknatis değil. Mıknatis olması için beş aşamadan geçecek."
+  },
+  {
+   "id": "s02",
+   "dil": "tr",
+   "metin": "Önce neodimyum, demir ve bor birlikte eritilir.",
+   "t0": 6.691,
+   "t1": 10.982,
+   "kelimeler": [
+    {
+     "w": "Önce",
+     "t0": 6.691,
+     "t1": 7.371
+    },
+    {
+     "w": "neodimium,",
+     "t0": 7.371,
+     "t1": 8.351
+    },
+    {
+     "w": "demir",
+     "t0": 8.631,
+     "t1": 9.031
+    },
+    {
+     "w": "ve",
+     "t0": 9.031,
+     "t1": 9.271
+    },
+    {
+     "w": "bor",
+     "t0": 9.271,
+     "t1": 9.611
+    },
+    {
+     "w": "birlikte",
+     "t0": 9.611,
+     "t1": 10.131
+    },
+    {
+     "w": "eritilir.",
+     "t0": 10.131,
+     "t1": 10.731
+    }
+   ],
+   "duyulan": "Önce neodimium, demir ve bor birlikte eritilir."
+  },
+  {
+   "id": "s03",
+   "dil": "en",
+   "metin": "Neodymium, iron and boron are melted together.",
+   "t0": 11.182,
+   "t1": 15.692,
+   "kelimeler": [
+    {
+     "w": "Neodymium,",
+     "t0": 11.182,
+     "t1": 12.362
+    },
+    {
+     "w": "iron,",
+     "t0": 12.702,
+     "t1": 13.062
+    },
+    {
+     "w": "and",
+     "t0": 13.502,
+     "t1": 13.582
+    },
+    {
+     "w": "boron",
+     "t0": 13.582,
+     "t1": 14.242
+    },
+    {
+     "w": "are",
+     "t0": 14.242,
+     "t1": 14.542
+    },
+    {
+     "w": "melted",
+     "t0": 14.542,
+     "t1": 14.922
+    },
+    {
+     "w": "together.",
+     "t0": 14.922,
+     "t1": 15.342
+    }
+   ],
+   "duyulan": "Neodymium, iron, and boron are melted together."
+  },
+  {
+   "id": "s04",
+   "dil": "tr",
+   "metin": "Soğuyan metal, alyuvardan küçük tanecikler hâline getirilir.",
+   "t0": 15.892,
+   "t1": 20.502,
+   "kelimeler": [
+    {
+     "w": "Soğuyan",
+     "t0": 15.892,
+     "t1": 16.632
+    },
+    {
+     "w": "metal,",
+     "t0": 16.632,
+     "t1": 17.072
+    },
+    {
+     "w": "al",
+     "t0": 17.372,
+     "t1": 17.552
+    },
+    {
+     "w": "yuvardan",
+     "t0": 17.552,
+     "t1": 18.092
+    },
+    {
+     "w": "küçük",
+     "t0": 18.092,
+     "t1": 18.372
+    },
+    {
+     "w": "tanecikler",
+     "t0": 18.372,
+     "t1": 19.152
+    },
+    {
+     "w": "haline",
+     "t0": 19.152,
+     "t1": 19.552
+    },
+    {
+     "w": "getirilir.",
+     "t0": 19.552,
+     "t1": 20.152
+    }
+   ],
+   "duyulan": "Soğuyan metal, al yuvardan küçük tanecikler haline getirilir."
+  },
+  {
+   "id": "s05",
+   "dil": "en",
+   "metin": "The metal is ground into a fine powder.",
+   "t0": 20.702,
+   "t1": 23.322,
+   "kelimeler": [
+    {
+     "w": "A",
+     "t0": 20.702,
+     "t1": 20.782
+    },
+    {
+     "w": "metal",
+     "t0": 20.782,
+     "t1": 21.102
+    },
+    {
+     "w": "is",
+     "t0": 21.102,
+     "t1": 21.382
+    },
+    {
+     "w": "ground",
+     "t0": 21.382,
+     "t1": 21.642
+    },
+    {
+     "w": "into",
+     "t0": 21.642,
+     "t1": 22.002
+    },
+    {
+     "w": "a",
+     "t0": 22.002,
+     "t1": 22.182
+    },
+    {
+     "w": "fine",
+     "t0": 22.182,
+     "t1": 22.602
+    },
+    {
+     "w": "powder.",
+     "t0": 22.602,
+     "t1": 23.102
+    }
+   ],
+   "duyulan": "A metal is ground into a fine powder."
+  },
+  {
+   "id": "s06",
+   "dil": "tr",
+   "metin": "Toz, manyetik alanın içinde sıkıştırılır. Böylece tanecikler aynı yöne bakar.",
+   "t0": 23.522,
+   "t1": 29.164,
+   "kelimeler": [
+    {
+     "w": "Toz,",
+     "t0": 23.522,
+     "t1": 23.862
+    },
+    {
+     "w": "manyetik",
+     "t0": 24.042,
+     "t1": 24.662
+    },
+    {
+     "w": "alanın",
+     "t0": 24.662,
+     "t1": 25.022
+    },
+    {
+     "w": "içinde",
+     "t0": 25.022,
+     "t1": 25.322
+    },
+    {
+     "w": "sıkıştırılır.",
+     "t0": 25.322,
+     "t1": 26.242
+    },
+    {
+     "w": "Böylece",
+     "t0": 26.442,
+     "t1": 27.062
+    },
+    {
+     "w": "tanecikler",
+     "t0": 27.062,
+     "t1": 27.822
+    },
+    {
+     "w": "aynı",
+     "t0": 27.822,
+     "t1": 28.262
+    },
+    {
+     "w": "yöne",
+     "t0": 28.262,
+     "t1": 28.582
+    },
+    {
+     "w": "bakar.",
+     "t0": 28.582,
+     "t1": 28.962
+    }
+   ],
+   "duyulan": "Toz, manyetik alanın içinde sıkıştırılır. Böylece tanecikler aynı yöne bakar."
+  },
+  {
+   "id": "s07",
+   "dil": "en",
+   "metin": "The powder is pressed in a magnetic field.",
+   "t0": 29.364,
+   "t1": 32.044,
+   "kelimeler": [
+    {
+     "w": "The",
+     "t0": 29.364,
+     "t1": 29.464
+    },
+    {
+     "w": "powder",
+     "t0": 29.464,
+     "t1": 29.824
+    },
+    {
+     "w": "is",
+     "t0": 29.824,
+     "t1": 30.144
+    },
+    {
+     "w": "pressed",
+     "t0": 30.144,
+     "t1": 30.564
+    },
+    {
+     "w": "in",
+     "t0": 30.564,
+     "t1": 30.904
+    },
+    {
+     "w": "a",
+     "t0": 30.904,
+     "t1": 30.984
+    },
+    {
+     "w": "magnetic",
+     "t0": 30.984,
+     "t1": 31.304
+    },
+    {
+     "w": "field.",
+     "t0": 31.304,
+     "t1": 31.824
+    }
+   ],
+   "duyulan": "The powder is pressed in a magnetic field."
+  },
+  {
+   "id": "s08",
+   "dil": "tr",
+   "metin": "Fırından çıkan sert parçaya son şekli verilir.",
+   "t0": 32.244,
+   "t1": 35.224,
+   "kelimeler": [
+    {
+     "w": "Fırından",
+     "t0": 32.244,
+     "t1": 32.684
+    },
+    {
+     "w": "çıkan",
+     "t0": 32.684,
+     "t1": 33.124
+    },
+    {
+     "w": "sert",
+     "t0": 33.124,
+     "t1": 33.404
+    },
+    {
+     "w": "parçaya",
+     "t0": 33.404,
+     "t1": 33.944
+    },
+    {
+     "w": "son",
+     "t0": 33.944,
+     "t1": 34.144
+    },
+    {
+     "w": "şekli",
+     "t0": 34.144,
+     "t1": 34.584
+    },
+    {
+     "w": "verilir.",
+     "t0": 34.584,
+     "t1": 35.004
+    }
+   ],
+   "duyulan": "Fırından çıkan sert parçaya son şekli verilir."
+  },
+  {
+   "id": "s09",
+   "dil": "en",
+   "metin": "The block is heated and cut into shape.",
+   "t0": 35.424,
+   "t1": 38.384,
+   "kelimeler": [
+    {
+     "w": "The",
+     "t0": 35.424,
+     "t1": 35.804
+    },
+    {
+     "w": "block",
+     "t0": 35.804,
+     "t1": 36.124
+    },
+    {
+     "w": "is",
+     "t0": 36.124,
+     "t1": 36.464
+    },
+    {
+     "w": "heated",
+     "t0": 36.464,
+     "t1": 36.844
+    },
+    {
+     "w": "and",
+     "t0": 36.844,
+     "t1": 37.244
+    },
+    {
+     "w": "cut",
+     "t0": 37.244,
+     "t1": 37.564
+    },
+    {
+     "w": "into",
+     "t0": 37.564,
+     "t1": 37.844
+    },
+    {
+     "w": "shape.",
+     "t0": 37.844,
+     "t1": 38.164
+    }
+   ],
+   "duyulan": "The block is heated and cut into shape."
+  },
+  {
+   "id": "s10",
+   "dil": "tr",
+   "metin": "Ama hâlâ mıknatıs değil! Son adımda çok güçlü bir manyetik alana sokulur.",
+   "t0": 38.584,
+   "t1": 44.384,
+   "kelimeler": [
+    {
+     "w": "Ama",
+     "t0": 38.584,
+     "t1": 39.064
+    },
+    {
+     "w": "hala",
+     "t0": 39.064,
+     "t1": 39.664
+    },
+    {
+     "w": "mıknatıs",
+     "t0": 39.664,
+     "t1": 40.304
+    },
+    {
+     "w": "değil,",
+     "t0": 40.304,
+     "t1": 40.584
+    },
+    {
+     "w": "son",
+     "t0": 41.124,
+     "t1": 41.464
+    },
+    {
+     "w": "adımda",
+     "t0": 41.464,
+     "t1": 41.924
+    },
+    {
+     "w": "çok",
+     "t0": 41.924,
+     "t1": 42.224
+    },
+    {
+     "w": "güçlü",
+     "t0": 42.224,
+     "t1": 42.704
+    },
+    {
+     "w": "bir",
+     "t0": 42.704,
+     "t1": 42.784
+    },
+    {
+     "w": "manyetik",
+     "t0": 42.784,
+     "t1": 43.344
+    },
+    {
+     "w": "alana",
+     "t0": 43.344,
+     "t1": 43.624
+    },
+    {
+     "w": "sokulur.",
+     "t0": 43.624,
+     "t1": 44.164
+    }
+   ],
+   "duyulan": "Ama hala mıknatıs değil, son adımda çok güçlü bir manyetik alana sokulur."
+  },
+  {
+   "id": "s11",
+   "dil": "en",
+   "metin": "Finally, it is magnetized.",
+   "t0": 44.584,
+   "t1": 47.264,
+   "kelimeler": [
+    {
+     "w": "Finally,",
+     "t0": 44.584,
+     "t1": 45.304
+    },
+    {
+     "w": "it",
+     "t0": 45.744,
+     "t1": 45.904
+    },
+    {
+     "w": "is",
+     "t0": 45.904,
+     "t1": 46.044
+    },
+    {
+     "w": "magnetized.",
+     "t0": 46.044,
+     "t1": 47.044
+    }
+   ],
+   "duyulan": "Finally, it is magnetized."
+  },
+  {
+   "id": "s12",
+   "dil": "tr",
+   "metin": "Beş cümle duydun, hiçbirinde işi yapan kişi yoktu. Sence neden?",
+   "t0": 47.464,
+   "t1": 52.504,
+   "kelimeler": [
+    {
+     "w": "5",
+     "t0": 47.464,
+     "t1": 47.924
+    },
+    {
+     "w": "cümle",
+     "t0": 47.924,
+     "t1": 48.364
+    },
+    {
+     "w": "duydun.",
+     "t0": 48.364,
+     "t1": 48.784
+    },
+    {
+     "w": "Hiçbirinde",
+     "t0": 49.024,
+     "t1": 49.784
+    },
+    {
+     "w": "işi",
+     "t0": 49.784,
+     "t1": 50.044
+    },
+    {
+     "w": "yapan",
+     "t0": 50.044,
+     "t1": 50.404
+    },
+    {
+     "w": "kişi",
+     "t0": 50.404,
+     "t1": 50.644
+    },
+    {
+     "w": "yoktu.",
+     "t0": 50.644,
+     "t1": 51.184
+    },
+    {
+     "w": "Sence",
+     "t0": 51.624,
+     "t1": 52.024
+    },
+    {
+     "w": "neden?",
+     "t0": 52.024,
+     "t1": 52.284
+    }
+   ],
+   "duyulan": "5 cümle duydun. Hiçbirinde işi yapan kişi yoktu. Sence neden?"
+  },
+  {
+   "id": "s13",
+   "dil": "tr",
+   "metin": "Çünkü önemli olan kimin yaptığı değil, metale ne yapıldığı. İngilizcede bunu passive ile anlatırız.",
+   "t0": 55.504,
+   "t1": 62.464,
+   "kelimeler": [
+    {
+     "w": "Çünkü",
+     "t0": 55.504,
+     "t1": 56.004
+    },
+    {
+     "w": "önemli",
+     "t0": 56.004,
+     "t1": 56.384
+    },
+    {
+     "w": "olan,",
+     "t0": 56.384,
+     "t1": 56.924
+    },
+    {
+     "w": "kimin",
+     "t0": 57.204,
+     "t1": 57.404
+    },
+    {
+     "w": "yaptığı",
+     "t0": 57.404,
+     "t1": 57.904
+    },
+    {
+     "w": "değil,",
+     "t0": 57.904,
+     "t1": 58.204
+    },
+    {
+     "w": "metale",
+     "t0": 58.444,
+     "t1": 58.964
+    },
+    {
+     "w": "napıldı.",
+     "t0": 58.964,
+     "t1": 59.564
+    },
+    {
+     "w": "İngilizce",
+     "t0": 60.064,
+     "t1": 60.704
+    },
+    {
+     "w": "de",
+     "t0": 60.704,
+     "t1": 60.804
+    },
+    {
+     "w": "bunu",
+     "t0": 60.804,
+     "t1": 61.004
+    },
+    {
+     "w": "pesevle",
+     "t0": 61.004,
+     "t1": 61.644
+    },
+    {
+     "w": "anlatırız.",
+     "t0": 61.644,
+     "t1": 62.244
+    }
+   ],
+   "duyulan": "Çünkü önemli olan, kimin yaptığı değil, metale napıldı. İngilizce de bunu pesevle anlatırız."
+  },
+  {
+   "id": "s14",
+   "dil": "tr",
+   "metin": "Cümleye işlemden geçen şeyle başla: the powder. Sonra is, ardından fiilin üçüncü hâli gelir: pressed.",
+   "t0": 62.664,
+   "t1": 69.584,
+   "kelimeler": [
+    {
+     "w": "The",
+     "t0": 62.664,
+     "t1": 63.144
+    },
+    {
+     "w": "powder",
+     "t0": 63.144,
+     "t1": 63.564
+    },
+    {
+     "w": "is",
+     "t0": 63.564,
+     "t1": 65.124
+    },
+    {
+     "w": "ardından",
+     "t0": 65.124,
+     "t1": 66.684
+    },
+    {
+     "w": "fiilin",
+     "t0": 66.684,
+     "t1": 67.344
+    },
+    {
+     "w": "üçüncü",
+     "t0": 67.344,
+     "t1": 67.824
+    },
+    {
+     "w": "hali",
+     "t0": 67.824,
+     "t1": 68.124
+    },
+    {
+     "w": "gelir,",
+     "t0": 68.124,
+     "t1": 68.404
+    },
+    {
+     "w": "pressed.",
+     "t0": 68.864,
+     "t1": 69.364
+    }
+   ],
+   "duyulan": "The powder is ardından fiilin üçüncü hali gelir, pressed."
+  },
+  {
+   "id": "s15",
+   "dil": "tr",
+   "metin": "Peki şöyle desek?",
+   "t0": 69.784,
+   "t1": 71.914,
+   "kelimeler": [
+    {
+     "w": "Peki",
+     "t0": 69.784,
+     "t1": 70.404
+    },
+    {
+     "w": "şöyle",
+     "t0": 70.404,
+     "t1": 70.984
+    },
+    {
+     "w": "desek?",
+     "t0": 70.984,
+     "t1": 71.564
+    }
+   ],
+   "duyulan": "Peki şöyle desek?"
+  },
+  {
+   "id": "s16",
+   "dil": "en",
+   "metin": "The powder is pressing.",
+   "t0": 72.114,
+   "t1": 73.944,
+   "kelimeler": [
+    {
+     "w": "The",
+     "t0": 72.114,
+     "t1": 72.494
+    },
+    {
+     "w": "powder",
+     "t0": 72.494,
+     "t1": 72.874
+    },
+    {
+     "w": "is",
+     "t0": 72.874,
+     "t1": 73.254
+    },
+    {
+     "w": "pressing.",
+     "t0": 73.254,
+     "t1": 73.594
+    }
+   ],
+   "duyulan": "The powder is pressing."
+  },
+  {
+   "id": "s17",
+   "dil": "tr",
+   "metin": "Bu sefer sıkıştırma işini tozun kendisi yapar! Doğrusu:",
+   "t0": 74.144,
+   "t1": 78.435,
+   "kelimeler": [
+    {
+     "w": "Bu",
+     "t0": 74.144,
+     "t1": 74.524
+    },
+    {
+     "w": "sefer",
+     "t0": 74.524,
+     "t1": 74.984
+    },
+    {
+     "w": "sıkıştırma",
+     "t0": 74.984,
+     "t1": 75.684
+    },
+    {
+     "w": "işini",
+     "t0": 75.684,
+     "t1": 76.024
+    },
+    {
+     "w": "tozun",
+     "t0": 76.024,
+     "t1": 76.404
+    },
+    {
+     "w": "kendisi",
+     "t0": 76.404,
+     "t1": 76.864
+    },
+    {
+     "w": "yapar.",
+     "t0": 76.864,
+     "t1": 77.284
+    },
+    {
+     "w": "Doğrusu.",
+     "t0": 77.564,
+     "t1": 78.244
+    }
+   ],
+   "duyulan": "Bu sefer sıkıştırma işini tozun kendisi yapar. Doğrusu."
+  },
+  {
+   "id": "s18",
+   "dil": "en",
+   "metin": "The powder is pressed.",
+   "t0": 78.635,
+   "t1": 80.325,
+   "kelimeler": [
+    {
+     "w": "The",
+     "t0": 78.635,
+     "t1": 79.055
+    },
+    {
+     "w": "powder",
+     "t0": 79.055,
+     "t1": 79.375
+    },
+    {
+     "w": "is",
+     "t0": 79.375,
+     "t1": 79.735
+    },
+    {
+     "w": "pressed.",
+     "t0": 79.735,
+     "t1": 79.975
+    }
+   ],
+   "duyulan": "The powder is pressed."
+  },
+  {
+   "id": "s19",
+   "dil": "tr",
+   "metin": "Sıra sende. \"Mıknatıslar test edilir\" nasıl denir?",
+   "t0": 80.525,
+   "t1": 84.415,
+   "kelimeler": [
+    {
+     "w": "Sıra",
+     "t0": 80.525,
+     "t1": 81.085
+    },
+    {
+     "w": "sende.",
+     "t0": 81.085,
+     "t1": 81.585
+    },
+    {
+     "w": "Mıknatıslar",
+     "t0": 81.885,
+     "t1": 82.565
+    },
+    {
+     "w": "test",
+     "t0": 82.565,
+     "t1": 82.805
+    },
+    {
+     "w": "edilir.",
+     "t0": 82.805,
+     "t1": 83.325
+    },
+    {
+     "w": "Nasıl",
+     "t0": 83.545,
+     "t1": 83.805
+    },
+    {
+     "w": "denir?",
+     "t0": 83.805,
+     "t1": 84.225
+    }
+   ],
+   "duyulan": "Sıra sende. Mıknatıslar test edilir. Nasıl denir?"
+  },
+  {
+   "id": "s20",
+   "dil": "en",
+   "metin": "The magnets are tested.",
+   "t0": 87.415,
+   "t1": 89.265,
+   "kelimeler": [
+    {
+     "w": "The",
+     "t0": 87.415,
+     "t1": 87.815
+    },
+    {
+     "w": "magnets",
+     "t0": 87.815,
+     "t1": 88.235
+    },
+    {
+     "w": "are",
+     "t0": 88.235,
+     "t1": 88.615
+    },
+    {
+     "w": "tested.",
+     "t0": 88.615,
+     "t1": 88.915
+    }
+   ],
+   "duyulan": "The magnets are tested."
+  },
+  {
+   "id": "s21",
+   "dil": "tr",
+   "metin": "Mıknatıslar çoğul, o yüzden are.",
+   "t0": 89.465,
+   "t1": 92.595,
+   "kelimeler": [
+    {
+     "w": "Mıknatıslar",
+     "t0": 89.465,
+     "t1": 90.505
+    },
+    {
+     "w": "çoğul,",
+     "t0": 90.505,
+     "t1": 91.065
+    },
+    {
+     "w": "o",
+     "t0": 91.265,
+     "t1": 91.445
+    },
+    {
+     "w": "yüzden",
+     "t0": 91.445,
+     "t1": 91.725
+    },
+    {
+     "w": "ar.",
+     "t0": 91.725,
+     "t1": 92.245
+    }
+   ],
+   "duyulan": "Mıknatıslar çoğul, o yüzden ar."
+  },
+  {
+   "id": "s22",
+   "dil": "tr",
+   "metin": "YDT'de bir üretim süreci okurken bu yapıyı sık göreceksin.",
+   "t0": 92.795,
+   "t1": 97.125,
+   "kelimeler": [
+    {
+     "w": "YDT'de",
+     "t0": 92.795,
+     "t1": 93.995
+    },
+    {
+     "w": "bir",
+     "t0": 93.995,
+     "t1": 94.075
+    },
+    {
+     "w": "üretim",
+     "t0": 94.075,
+     "t1": 94.555
+    },
+    {
+     "w": "sürece",
+     "t0": 94.555,
+     "t1": 94.855
+    },
+    {
+     "w": "okurken",
+     "t0": 94.855,
+     "t1": 95.355
+    },
+    {
+     "w": "bu",
+     "t0": 95.355,
+     "t1": 95.715
+    },
+    {
+     "w": "yapıyı",
+     "t0": 95.715,
+     "t1": 96.055
+    },
+    {
+     "w": "sık",
+     "t0": 96.055,
+     "t1": 96.235
+    },
+    {
+     "w": "göreceksin.",
+     "t0": 96.235,
+     "t1": 96.775
+    }
+   ],
+   "duyulan": "YDT'de bir üretim sürece okurken bu yapıyı sık göreceksin."
+  }
+ ],
+ "uyarilar": []
+}
