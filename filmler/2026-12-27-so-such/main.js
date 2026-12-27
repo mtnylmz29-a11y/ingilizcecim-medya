@@ -30,7 +30,7 @@ const tA = {
   c1: T1('s01') + 0.05, s1: T0('s03') + 0.3,
   c2: T1('s04') + 0.15, s2: T0('s05') + 0.15,
   q: T1('s05') + 0.35, parca: T1('s07') + 0.4, degis: T1('s11') + 0.35,
-  c4: T1('s17') + 0.25, sa: T0('s18') + 0.35, sb: T1('s20') + 0.35, ozet: T1('s23') + 0.35,
+  c4: T0('s18') - 0.95, sa: T0('s18') + 0.35, sb: T1('s20') + 0.35, ozet: T1('s23') + 0.35,
   logo: T1('s24') + 1.7,
 };
 const FREEZE = [[T1('s06'), T0('s07')], [T1('s19'), T0('s20')], [T1('s21'), T0('s22')]];
@@ -265,12 +265,12 @@ scene(tA.degis, tA.c4, (g, s) => {
   soC.x = 90; soC.y = 790; manyC.x = soC.x + soC.w + 16; manyC.y = 790; qC.x = manyC.x + manyC.w + 16; qC.y = 790;
   const cNote = el('g', {}, g); txt(cNote, 'many / much + isim → yine so', { x: 90, y: 935, 'font-size': 40, 'font-family': FR, 'font-weight': 700, fill: '#2B8F88' });
   // (d) that düşebilir
-  const dRow = el('g', {}, g); const dl = richLine(dRow, [['It was ', K.ol], ['so', RC.ss, { outline: true }], [' loud ', RC.sif], ['(that)', RC.son], [' we couldn\'t sleep.', K.ol]], 90, 0, 50, 'start');
+  const dRow = el('g', {}, g); const dl = richLine(dRow, [['It was ', K.ol], ['so', RC.ss, { outline: true }], [' loud ', RC.sif], ['(that)', RC.son], [' we couldn\'t sleep.', K.ol]], 90, 0, 45, 'start');
   const thatE = dl.items[3].e;
   txt(dRow, 'konuşmada that sık düşer', { x: 90, y: 60, 'font-size': 38, 'font-family': FR, 'font-weight': 700, fill: '#2B8F88' });
   // hata kartları
   const bads = [['so a difficult test', 130], ['such difficult', 590]].map(([s2, x]) => { const c = el('g', {}, g); cardBox(c, 0, 0, s2.length * 22 + 60, 90, '#FFE1E3', 24, 8, 6); txt(c, s2, { x: 30, y: 60, 'font-size': 40, 'font-family': FR, 'font-weight': 700, fill: RC.bad, 'text-decoration': 'line-through' }); const bw = s2.length * 22 + 60; const x2 = cross(c, bw, 4); return { c, x, x2, bw }; });
-  const tDrop = wt('s13', 'çoğulsa', 0, 0.6), tQ = T0('s14'), tW = wt('s14', 'bad', 0, 0.55), tB = T1('s14') + 0.1, tC = T0('s15'), tMany = wt('s15', 'many', 0, 0.12), tD = T0('s17'), tThat = wt('s17', 'that', 0, 0.2), tBad = wt('s17', 'anlam', 0, 0.6);
+  const tDrop = wt('s13', 'çoğulsa', 0, 0.6), tQ = Math.max(tDrop + 0.8, T1('s13') - 0.4), tW = tQ + 1.0, tB = tW + 0.7, tC = T0('s15'), tMany = wt('s15', 'many', 0, 0.12), tD = T1('s16') - 0.5, tThat = tD + 0.4, tBad = T1('s16') + 0.25;
   ev(tDrop, 'thump'); ev(tQ, 'ding'); ev(tW, 'ding'); ev(tB, 'pop'); ev(tC, 'pop'); ev(tMany, 'ding'); ev(tD, 'pop'); ev(tThat, 'click'); ev(tBad, 'thump'); ev(tBad + 0.35, 'thump');
   punch(tDrop, 0.02); punch(tBad, 0.03);
   return t => {
@@ -400,6 +400,7 @@ scene(tA.ozet, DUR + 1, (g, s) => {
 
 // =============== ALTYAZI (telop plakası) ===============
 const NOSUB = new Set(['s03', 's04', 's05']);
+// s14 ve s17 süre için yalnızca ekranda ("such difficult questions / bad weather", "konuşmada that sık düşer")
 const subG = el('g', {}, hud), subBg = el('rect', { rx: 30, fill: K.ol, opacity: 0.88 }, subG), subT = el('g', {}, subG);
 const KEY = { so: RC.ss, such: RC.ss, "so'dan": RC.ss, "such'tan": RC.ss, 'that': RC.son, "that'ten": RC.son };
 const CH = [];   // her satır için kelime öbekleri
