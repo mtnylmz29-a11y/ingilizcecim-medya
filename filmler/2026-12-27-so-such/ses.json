@@ -1,0 +1,28 @@
+{"satirlar": [
+{"id": "s01", "dil": "tr", "metin": "Sınav o kadar zordu ki bitiremedim. İki çeviri de doğru. Peki fark nerede?"},
+{"id": "s03", "dil": "en", "metin": "How was the mock test?"},
+{"id": "s04", "dil": "en", "metin": "It was so difficult that I couldn't finish it."},
+{"id": "s05", "dil": "en", "metin": "It was such a difficult test that I couldn't finish it."},
+{"id": "s06", "dil": "tr", "metin": "İki cümlenin anlamı farklı mı?"},
+{"id": "s07", "dil": "tr", "metin": "Hayır, anlam aynı. Değişen, so ve such'tan sonra gelen kelimeler.", "okunus": "Hayır, anlam aynı. Değişen, sou ve saç'tan sonra gelen kelimeler."},
+{"id": "s08", "dil": "tr", "metin": "Cümleleri parçalayalım. So'dan sonra yalnızca bir sıfat var: difficult.", "okunus": "Cümleleri parçalayalım. Sou'dan sonra yalnızca bir sıfat var: difikılt."},
+{"id": "s10", "dil": "tr", "metin": "Such'tan sonra ise bir isim grubu geliyor: a difficult test.", "okunus": "Saç'tan sonra ise bir isim grubu geliyor: e difikılt test."},
+{"id": "s11", "dil": "tr", "metin": "That'ten sonrası sonucu söylüyor. Kısacası so sıfatla, such isimle çalışır.", "okunus": "Det'ten sonrası, sonucu söylüyor. Kısacası sou sıfatla, saç isimle çalışır."},
+{"id": "s13", "dil": "tr", "metin": "Şimdi yalnızca ismi değiştirelim. İsim çoğulsa ya da sayılamıyorsa a düşer.", "okunus": "Şimdi yalnızca ismi değiştirelim. İsim çoğulsa ya da sayılamıyorsa, ey artikeli düşer."},
+{"id": "s14", "dil": "en", "metin": "Such difficult questions. Such bad weather."},
+{"id": "s15", "dil": "tr", "metin": "Ama many ve much varsa, arkadan isim gelse de so kullanırız.", "okunus": "Ama meni ve maç varsa, arkadan isim gelse de sou kullanırız."},
+{"id": "s16", "dil": "en", "metin": "There were so many questions that I ran out of time."},
+{"id": "s17", "dil": "tr", "metin": "Konuşmada that çoğu zaman düşer; anlam değişmez.", "okunus": "Konuşmada det çoğu zaman düşer; anlam değişmez."},
+{"id": "s18", "dil": "tr", "metin": "Sıra sende. Boşluğa so mu, such mı?", "okunus": "Sıra sende. Boşluğa sou mu, saç mı?"},
+{"id": "s19", "dil": "en", "metin": "It was blank a long queue that we left.", "okunus": "It was... blank... a long queue that we left."},
+{"id": "s20", "dil": "tr", "metin": "Such. Çünkü arkasında a long queue var; bu bir isim grubu.", "okunus": "Saç. Çünkü arkasında, e long kyu var; bu bir isim grubu."},
+{"id": "s21", "dil": "tr", "metin": "Şimdi kendin kur: Kahve o kadar sıcaktı ki içemedim."},
+{"id": "s22", "dil": "en", "metin": "The coffee was so hot that I couldn't drink it."},
+{"id": "s23", "dil": "tr", "metin": "Such ile de kurabilirsin; coffee sayılamadığı için a gelmez.", "okunus": "Saç ile de kurabilirsin; kofi sayılamadığı için, ey artikeli gelmez."},
+{"id": "s24", "dil": "tr", "metin": "Özetle: so'dan sonra sıfat ya da zarf, such'tan sonra isim gelir.", "okunus": "Özetle: sou'dan sonra sıfat ya da zarf, saç'tan sonra isim gelir."},
+{"id": "s25", "dil": "tr", "metin": "Açılıştaki iki cümle de doğruydu; biri sıfatla, biri isimle kuruldu."}
+],
+"bas": 0.4, "ara": 0.2, "son": 2.2, "tempo": 1.1,
+"araliklar": {"s03": 0.9, "s05": 1.2, "s06": 0.6, "s07": 3.0, "s08": 0.6, "s13": 0.8, "s14": 0.3, "s16": 0.3, "s17": 0.4, "s18": 0.9, "s19": 0.3, "s20": 3.0, "s21": 0.6, "s22": 3.0, "s24": 1.0, "s25": 0.4},
+"on_bosluk": {"s20": 0.15, "s01": 0.1}
+}
