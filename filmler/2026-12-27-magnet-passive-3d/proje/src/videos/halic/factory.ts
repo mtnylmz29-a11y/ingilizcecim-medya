@@ -41,7 +41,7 @@ export const hallStatic = (root: THREE.Object3D) => {
   const b = new Batch(), x0 = -16, x1 = 62, zb = -5;
   const floor = lam("f_floor", () => ({ map: concrete() })), wall = lam("f_wall", () => ({ map: panel() }));
   b.add(quad(V(x0, 0, 26), V(x1, 0, 26), V(x1, 0, zb), V(x0, 0, zb), (x1 - x0) / 4, 31 / 4), floor);
-  for (const z of [2.7, -3.6]) b.add(boxGeo(V(x0, 0, z - 0.07), V(x1, 0.02, z + 0.07)), MAT.yellow());
+  for (const z of [2.7, -3.6]) b.add(quad(V(x0, 0.02, z + 0.07), V(x1, 0.02, z + 0.07), V(x1, 0.02, z - 0.07), V(x0, 0.02, z - 0.07), 1, 1), MAT.yellow()); // flat paint, no sides: a raised strip crawled with ink dots
   // back wall: solid to 3.3 m, window band 3.3-5.7, solid above
   b.add(boxGeo(V(x0, 0, zb - 0.4), V(x1, 1.25, zb + 0.06)), MAT.teal());
   b.add(boxGeo(V(x0, 1.25, zb - 0.4), V(x1, 3.3, zb), 2), wall);
