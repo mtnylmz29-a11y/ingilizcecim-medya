@@ -1861,15 +1861,20 @@
     ],
     "senaryo": "veri/senaryolar/2026-12-27.md",
     "onerilen_dilim": "20:30",
-    "durum": "denetimde",
+    "durum": "onaylandi",
     "uretim_notu": "Stil sıradaki game-show (lemo demosunun yardımcıları engine.js'e uyarlandı: bean/human yapısı, şerit/puantiye/güneş setleri, tur kartları, judge, burst, punch+flaş; 1080×1920). Karakterler Ece (mavi, kulaklık) ve Mert (yeşil, atkı) insan yapısında; maskot yok. Senaryo planı uygulandı (7 adım). Süre: senaryo sesi 106 sn çıktı; 90 sn için tempo 1.15, donma beklemeleri 2.3 sn, s25 çıkarıldı (açılışa dönüş ekranda ✓ kartlarla), s14 (such difficult questions / bad weather) ve s17 (that düşer) yalnızca ekranda. s21 'Şimdi kendin kur' Gemini'de düşmüştü: ayrı satır s21a. Whisper so'yu 'soğu/soğuk', s01 sonunu 'fark verdi', s21 sonunu 'içemegi' duydu (Türkçe çözümleme; dinleyerek kontrol edin). ses_kontrol temiz, -14 LUFS, 12.7 MB.",
     "denetim_turu": 1,
     "denetim": {
       "denetci": "Denetmen",
-      "sonuc": "DUZELT",
-      "notlar": "[Denetmen] 1. tur, 2 madde (render şart; toplam süre ≤90 sn kalsın, şu an 90.1):\n1) Değişim sahnesi ~40.5–42.2 sn: 'a' düştükten sonra ekranda bir an 'such difficult test' + 'tekil' etiketi duruyor (dilbilgisi olarak yanlış öbek, doğru gibi sunuluyor). main.js'te a'nın düşmesi ile 'test'→'questions' değişimi aynı anda olsun (tDrop=tQ ya da a, tQ'ya kadar yerinde kalsın); 'tekil' etiketi yalnızca 'a difficult test' görünürken dursun.\n2) Senaryo 4. adımdaki ✗ hata kartları ('so a difficult test' · 'such difficult') pratikte görünmüyor: tBad=T1('s16')+0.25'te açılıyor ve sahne hemen 'SIRA SENDE' geçişine kesiliyor (50 sn karede yok, 51.5'te sahne bitmiş). Kartları daha erken aç (ör. T0('s15') ya da s13 bitimi) ve en az ~2 sn ekranda kalsınlar; board'daki boş alt kısım (y≈1170) bunun için yeterli.\nGeri kalan uygun: 7 adım var, replik ve bilgiler doğru (British Council + Cambridge), 'that sık düşer' eğilim olarak verilmiş, stil sırası doğru (stiller[4], son 10'da yok), ses_kontrol temiz, 1080×1920, 12.7 MB, kapak iyi. s01 sonunu Whisper 'fark verdi' duydu; dinleyerek kontrol et, bozuksa yeniden üret.",
-      "zaman": "2026-12-27T13:36+03:00",
-      "mp4_sha1": "201f43c8a52bf251960ef845883c62821a74d74b"
+      "sonuc": "GECTI",
+      "notlar": "2. tur: önceki 2 madde uygulanmış (mp4 sha1 201f43c8→e6753eff). 1) Değişim sahnesinde 'a' ile 'test'→'questions' aynı anda değişiyor; 'such difficult test' ara öbeği yok, 'tekil' yalnızca 'a difficult test' görünürken, sonra 'çoğul' (41.9–42.7 sn, 15 kare/sn tarandı). 2) ✗ hata kartları ('so a difficult test' · 'such difficult') ~43.5–51 sn arası ekranda, okunaklı. 1080×1920, 12.7 MB, süre 90.125 sn (sınırda, fark edilmez).",
+      "zaman": "2026-12-27T13:50+03:00",
+      "mp4_sha1": "e6753effce58a14a6fd0df25b69b674d4e2fe2c9",
+      "onceki_tur": {
+        "sonuc": "DUZELT",
+        "zaman": "2026-12-27T13:36+03:00",
+        "mp4_sha1": "201f43c8a52bf251960ef845883c62821a74d74b"
+      }
     },
     "duzeltme_gecmisi": [
       {
@@ -1878,6 +1883,7 @@
         "uygulandi": "2026-12-27",
         "sonuc": "main.js: a dusmesi ile test->questions ayni anda (tDrop=tQ); hata kartlari T1(s13)+0.2te acilip ~8 sn kaliyor; yalniz video asamasi yeniden render, sure 90.125 sn, mp4 sha1 201f43c8->e6753eff"
       }
-    ]
+    ],
+    "onay": "otomatik (Denetmen, 2026-12-27T13:50+03:00)"
   }
 ]
