@@ -168,7 +168,7 @@ export const Captions: React.FC = () => {
       <Card t={t} a={at("s19")} b={at("s22")}>
         <Tag c={Y}>SIRA SENDE</Tag>
         <div style={{ marginTop: 18, fontWeight: 800, fontSize: 62 }}>Mıknatıslar test edilir.</div>
-        <div style={{ marginTop: 14, whiteSpace: "nowrap", fontWeight: 900, fontSize: 70 }}><span style={{ color: N }}>The magnets</span> {t >= at("s20") ? <><span style={{ color: C }}>are</span> <span style={{ color: Y }}>tested.</span></> : <span style={{ letterSpacing: 2 }}>____ ______</span>}</div>
+        <div style={{ marginTop: 14, whiteSpace: "nowrap", fontWeight: 900, fontSize: 70 }}><span style={{ color: N }}>The magnets</span> {[["are", C], ["tested.", Y]].map(([w, c]) => <React.Fragment key={w}><span style={{ color: t >= at("s20") ? c : "transparent", borderBottom: `7px solid ${t >= at("s20") ? "transparent" : WH}`, lineHeight: 1, display: "inline-block" }}>{w}</span> </React.Fragment>)}</div>
         {t >= at("s21") ? <div style={{ opacity: pop(t, at("s21")), marginTop: 12, fontWeight: 800, fontSize: 50 }}>magnet<span style={{ color: N }}>s</span> (çoğul) → <span style={{ color: C }}>are</span></div> : null}
       </Card>
       <Count t={t} a={L("s19").t1 + 0.1} b={L("s20").t0 - 0.05} />
