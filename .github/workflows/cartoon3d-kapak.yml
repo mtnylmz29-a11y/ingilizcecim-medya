@@ -20,7 +20,7 @@ jobs:
       - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg && pip install -q numpy
       - run: |
           cd "$FILM" && python3 ses_birlestir.py > /dev/null && cd proje && npm install --no-audit --no-fund --silent && mkdir -p public/fonts out
-          curl -sSfL -o public/fonts/Rubik.ttf "https://raw.githubusercontent.com/google/fonts/main/ofl/rubik/Rubik%5Bwght%5D.ttf"
+          curl -sSfL --retry 8 --retry-all-errors --retry-delay 10 -o public/fonts/Rubik.ttf "https://raw.githubusercontent.com/google/fonts/main/ofl/rubik/Rubik%5Bwght%5D.ttf"
           echo '{"kapak": true}' > props.json
           for d in 1 2 3; do timeout 8m npx remotion still src/index.ts HalicShort out/kapak.jpg --frame ${{ github.event.inputs.kare }} --props props.json --image-format jpeg --jpeg-quality 92 --gl swangle --browser-executable "$(which google-chrome)" --timeout 400000 --log error && break; done
           cd "$GITHUB_WORKSPACE" && mkdir -p "$(dirname "$CIKTI")" && cp "$FILM/proje/out/kapak.jpg" "${CIKTI}_kapak.jpg"
