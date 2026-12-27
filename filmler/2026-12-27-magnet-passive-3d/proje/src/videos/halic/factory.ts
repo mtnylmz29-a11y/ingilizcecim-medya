@@ -14,7 +14,7 @@ const C = (key: string, color: string, both = false) => lam("f_" + key, () => ({
 const MAT = {
   steel: () => C("steel", "#aeb6c2"), dark: () => C("dark", "#4a5262"), blue: () => C("blue", "#3f7fb4"), teal: () => C("teal", "#3c9a94"), yellow: () => C("yellow", "#f0b93a"),
   red: () => C("red", "#cf4a3c"), copper: () => C("copper", "#d9803e"), cream: () => C("cream", "#e9e2d2"), brick: () => C("brick", "#b8603f"), black: () => C("black", "#2c303a"),
-  magnet: () => C("magnet", "#8f98a8"), nut: () => C("nut", "#d5dae2"), powder: () => C("powder", "#5b606c"), grain: () => C("grain", "#ffc83a"), grainTip: () => C("grainTip", "#e2553c"),
+  magnet: () => C("magnet", "#6f7a90"), nut: () => C("nut", "#f3f1ea"), powder: () => C("powder", "#5b606c"), grain: () => C("grain", "#ffc83a"), grainTip: () => C("grainTip", "#e2553c"),
   neo: () => C("neo", "#d8cfae"), iron: () => C("iron", "#8a93a0"), boron: () => C("boron", "#6b4636"), white: () => C("white", "#f2f0ea"), wood: () => C("wood", "#b98a5a"),
 };
 const glow = (r: number, g: number, b: number) => new THREE.MeshBasicMaterial({ color: new THREE.Color(r, g, b), fog: false });
@@ -89,10 +89,18 @@ export const sparksAt = (t: number) => {
 const CUTS = [-0.24, 0.24];
 const cutX = (t: number) => X[3] + 0.9 + (t < CUE.cuts[0][1] + 0.12 ? CUTS[0] : CUTS[1]);
 
+/** hex nut lying flat (axis y): two ring caps, six flats, the bore — built by hand so the caps are always there */
 const hexNut = () => {
-  const s = new THREE.Shape(); for (let i = 0; i < 6; i++) { const a = (i * Math.PI) / 3; if (i) s.lineTo(0.13 * Math.cos(a), 0.13 * Math.sin(a)); else s.moveTo(0.13, 0); } s.closePath();
-  const h = new THREE.Path(); h.absarc(0, 0, 0.065, 0, Math.PI * 2, true); s.holes.push(h);
-  const g = new THREE.ExtrudeGeometry(s, { depth: 0.09, bevelEnabled: false, curveSegments: 10 }); g.translate(0, 0, -0.045); g.rotateX(Math.PI / 2); return g;
+  const N = 24, R = 0.13, r = 0.065, h = 0.045, p: number[] = [];
+  const out = (i: number): [number, number] => { const a = (i * 2 * Math.PI) / N, m = ((a % (Math.PI / 3)) - Math.PI / 6), d = (R * Math.cos(Math.PI / 6)) / Math.cos(m); return [d * Math.cos(a), d * Math.sin(a)]; };
+  const inn = (i: number): [number, number] => { const a = (i * 2 * Math.PI) / N; return [r * Math.cos(a), r * Math.sin(a)]; };
+  const quad4 = (a: number[], b: number[], c: number[], d: number[]) => p.push(...a, ...b, ...c, ...a, ...c, ...d);
+  for (let i = 0; i < N; i++) {
+    const [ax, az] = out(i), [bx, bz] = out(i + 1), [cx, cz] = inn(i), [dx, dz] = inn(i + 1);
+    quad4([cx, h, cz], [dx, h, dz], [bx, h, bz], [ax, h, az]); quad4([ax, -h, az], [bx, -h, bz], [dx, -h, dz], [cx, -h, cz]);
+    quad4([ax, h, az], [bx, h, bz], [bx, -h, bz], [ax, -h, az]); quad4([dx, h, dz], [cx, h, cz], [cx, -h, cz], [dx, -h, dz]);
+  }
+  const g = new THREE.BufferGeometry(); g.setAttribute("position", new THREE.Float32BufferAttribute(p, 3)); g.setAttribute("uv", new THREE.Float32BufferAttribute(new Float32Array((p.length / 3) * 2), 2)); g.computeVertexNormals(); return g;
 };
 const HAND = { y: 2.35, low: 1.45, z: 0.78, ring: -0.25 };
 /** the hanging piece at the magnetizer: position and whether it is a magnet yet */
@@ -199,7 +207,7 @@ export class Machines {
         const o = mesh(ng, MAT.nut()); this.nuts.push(o); R.add(o);
         const k = i % 5, two = i > 4;
         this.nutPose.push({ p: V(x + [-0.55, -0.28, 0.02, 0.3, 0.58, -0.42, -0.12, 0.17, 0.45][i], 1.147, HAND.z + (two ? 0.27 : 0.02) + (r() - 0.5) * 0.08), ry: r() * 3,
-          q: two ? V([-0.2, 0.12, -0.05, 0.25][i - 5], [0.04, -0.03, -0.04, 0.05][i - 5], i < 7 ? 0.247 : 0.339) : V(-0.28 + k * 0.14, -0.25 - (k % 2) * 0.09, 0.02 + 0.06 * (k % 3 - 1)), e: two ? new THREE.Euler(Math.PI / 2, r() * 2, 0) : new THREE.Euler(0.12 * (k % 3 - 1), r() * 3, 0), d: r() * 0.16 });
+          q: two ? V([-0.19, 0.15, -0.27, 0.02][i - 5], [0.04, -0.03, -0.345, -0.345][i - 5], [0.247, 0.247, 0.1, 0.17][i - 5]) : V(-0.28 + k * 0.14, -0.25 - (k % 2) * 0.09, 0.02 + 0.06 * (k % 3 - 1)), e: two && i < 7 ? new THREE.Euler(Math.PI / 2, r() * 2, 0) : new THREE.Euler(0.12 * (k % 3 - 1), r() * 3, 0), d: r() * 0.16 });
       }
       this.halo = mesh(new THREE.TorusGeometry(0.98, 0.14, 12, 56), glow(1.4, 2.4, 3.6), x, HAND.y, z + 0.32); this.halo.castShadow = false; R.add(this.halo);
     }
