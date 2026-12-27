@@ -1836,5 +1836,32 @@
    }
   ],
   "onay": "otomatik (Denetmen, 2026-12-26 14:00)"
+ },
+ {
+  "id": "2026-12-27-gonderi",
+  "tarih": "2026-12-27",
+  "kademe": "ydt+yds",
+  "sinif": "YDT · YDS",
+  "bicim": "animasyon",
+  "uretim": "bulut (lemo-opuscar, game-show; ses Gemini Kore)",
+  "stil": "game-show",
+  "seri": "dilbilgisi",
+  "baslik": "So mu, Such mı?",
+  "aciklama": "\"Sınav o kadar zordu ki…\" İngilizcede so mu, such mı? 🤔\n✅ so + sıfat/zarf: It was so difficult that I couldn't finish it.\n✅ such + (a/an) + isim: It was such a difficult test that I couldn't finish it.\n⚠️ Çoğul ya da sayılamayan isimde \"a\" yok: such bad weather\n⚠️ many/much ile isim gelse de so: so many questions\n❌ so a difficult test · ❌ such difficult (isimsiz)\nVideonun sonundaki iki soruyu yorumlara yaz, kontrol edelim. ✍️\nYDT ve YDS'de bu yapı boşluk doldurma ve cümle tamamlama sorularında sık çıkar.\n\ningilizcecim.com\n\n#YDT #YDS #YÖKDİL #İngilizce #ingilizcegramer #soandsuch #ingilizcecim",
+  "film": "filmler/2026-12-27-so-such",
+  "mp4": "https://raw.githubusercontent.com/mtnylmz29-a11y/ingilizcecim-medya/2a33ddf564d122761b549692a9deea64d8a01dae/gunler/2026-12-27/so_such.mp4",
+  "kareler": "https://github.com/mtnylmz29-a11y/ingilizcecim-medya/blob/2a33ddf564d122761b549692a9deea64d8a01dae/gunler/2026-12-27/so_such_kareler.jpg",
+  "kapak": "https://raw.githubusercontent.com/mtnylmz29-a11y/ingilizcecim-medya/2a33ddf564d122761b549692a9deea64d8a01dae/gunler/2026-12-27/so_such_kapak.jpg",
+  "sure_sn": 90.1,
+  "kaynaklar": [
+   "https://learnenglish.britishcouncil.org/free-resources/grammar/b1-b2/intensifiers-so-such",
+   "https://dictionary.cambridge.org/dictionary/english/such",
+   "https://www.englishgrammar.org/adverb-clauses-result-concession/",
+   "https://learningenglish.voanews.com/a/what-s-the-difference-so-and-so-that-/4627372.html"
+  ],
+  "senaryo": "veri/senaryolar/2026-12-27.md",
+  "onerilen_dilim": "20:30",
+  "durum": "denetimde",
+  "uretim_notu": "Stil sıradaki game-show (lemo demosunun yardımcıları engine.js'e uyarlandı: bean/human yapısı, şerit/puantiye/güneş setleri, tur kartları, judge, burst, punch+flaş; 1080×1920). Karakterler Ece (mavi, kulaklık) ve Mert (yeşil, atkı) insan yapısında; maskot yok. Senaryo planı uygulandı (7 adım). Süre: senaryo sesi 106 sn çıktı; 90 sn için tempo 1.15, donma beklemeleri 2.3 sn, s25 çıkarıldı (açılışa dönüş ekranda ✓ kartlarla), s14 (such difficult questions / bad weather) ve s17 (that düşer) yalnızca ekranda. s21 'Şimdi kendin kur' Gemini'de düşmüştü: ayrı satır s21a. Whisper so'yu 'soğu/soğuk', s01 sonunu 'fark verdi', s21 sonunu 'içemegi' duydu (Türkçe çözümleme; dinleyerek kontrol edin). ses_kontrol temiz, -14 LUFS, 12.7 MB."
  }
 ]
