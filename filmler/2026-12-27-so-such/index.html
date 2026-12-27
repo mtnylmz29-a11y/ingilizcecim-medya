@@ -1,0 +1,18 @@
+<!doctype html>
+<html lang="tr"><head><meta charset="utf-8"><title>So mu, Such mı?</title>
+<link rel="stylesheet" href="/core/fonts/fonts.css">
+<style>html,body{margin:0;width:1080px;height:1920px;overflow:hidden;background:#1B1B1B}svg{position:absolute;left:0;top:0;width:1080px;height:1920px}</style>
+<link rel="stylesheet" href="trfont/tr.css"><script>["Fredoka","Lilita One","Baloo 2","Titan One","IM Fell English"].forEach(function(f){["400","700"].forEach(function(w){document.fonts.load(w+" 64px '"+f+"'",String.fromCharCode(286,287,350,351,304));document.fonts.load("italic "+w+" 64px '"+f+"'",String.fromCharCode(286,287,350,351,304));});});</script></head>
+<body>
+<svg id="stage" viewBox="0 0 1080 1920" xmlns="http://www.w3.org/2000/svg">
+ <defs><clipPath id="frameClip"><rect width="1080" height="1920"/></clipPath></defs>
+ <g clip-path="url(#frameClip)">
+  <g id="cam"><g id="world"></g></g>
+  <g id="hud"></g>
+  <rect id="flash" width="1080" height="1920" fill="#FFFFFF" opacity="0"/>
+  <rect id="fade" width="1080" height="1920" fill="#26264A" opacity="0"/>
+ </g>
+</svg>
+<script src="engine.js"></script>
+<script src="main.js"></script>
+</body></html>

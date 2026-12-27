@@ -1,0 +1,4 @@
+ingilizcecim.com · 2026-12-27 · "So mu, Such mı?" — stil game-show
+Motor: lemo-opuscar game-show demosunun yardımcıları (frame_head.html, main_v1.js, main_b.js; MIT) engine.js'e uyarlandı. Sahneler, metin, karakterler ve yerleşim ingilizcecim'in.
+Yazı tipi: Fredoka (SIL OFL 1.1, lemo core/fonts) + Türkçe harf yaması sistem/fontlar/tr.css (Baloo 2, SIL OFL 1.1).
+Ses: Gemini TTS, ses "Kore" (ticari kullanıma açık). Müzik: sistem/lemo/mix.py "pizzicato" (özgün, kodla üretilir).
