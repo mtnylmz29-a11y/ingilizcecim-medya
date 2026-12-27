@@ -68,7 +68,12 @@
   {
    "id": "s14",
    "dil": "tr",
-   "metin": "Cümleye işlemden geçen şeyle başla: the powder. Sonra is, ardından fiilin üçüncü hâli gelir: pressed."
+   "metin": "Cümleye işlemden geçen şeyle başla: the powder."
+  },
+  {
+   "id": "s14b",
+   "dil": "tr",
+   "metin": "Sonra is, ardından fiilin üçüncü hâli gelir: pressed."
   },
   {
    "id": "s15",
