@@ -270,7 +270,7 @@ scene(tA.degis, tA.c4, (g, s) => {
   txt(dRow, 'konuşmada that sık düşer', { x: 90, y: 60, 'font-size': 38, 'font-family': FR, 'font-weight': 700, fill: '#2B8F88' });
   // hata kartları
   const bads = [['so a difficult test', 130], ['such difficult', 590]].map(([s2, x]) => { const c = el('g', {}, g); cardBox(c, 0, 0, s2.length * 22 + 60, 90, '#FFE1E3', 24, 8, 6); txt(c, s2, { x: 30, y: 60, 'font-size': 40, 'font-family': FR, 'font-weight': 700, fill: RC.bad, 'text-decoration': 'line-through' }); const bw = s2.length * 22 + 60; const x2 = cross(c, bw, 4); return { c, x, x2, bw }; });
-  const tDrop = wt('s13', 'çoğulsa', 0, 0.6), tQ = Math.max(tDrop + 0.8, T1('s13') - 0.4), tW = tQ + 1.0, tB = tW + 0.7, tC = T0('s15'), tMany = wt('s15', 'many', 0, 0.12), tD = T1('s16') - 0.5, tThat = tD + 0.4, tBad = T1('s16') + 0.25;
+  const tQ = Math.max(wt('s13', 'çoğulsa', 0, 0.6) + 0.8, T1('s13') - 0.4), tDrop = tQ, tW = tQ + 1.0, tB = tW + 0.7, tC = T0('s15'), tMany = wt('s15', 'many', 0, 0.12), tD = T1('s16') - 0.5, tThat = tD + 0.4, tBad = T1('s13') + 0.2;
   ev(tDrop, 'thump'); ev(tQ, 'ding'); ev(tW, 'ding'); ev(tB, 'pop'); ev(tC, 'pop'); ev(tMany, 'ding'); ev(tD, 'pop'); ev(tThat, 'click'); ev(tBad, 'thump'); ev(tBad + 0.35, 'thump');
   punch(tDrop, 0.02); punch(tBad, 0.03);
   return t => {
