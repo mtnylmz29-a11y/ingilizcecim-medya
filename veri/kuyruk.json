@@ -1910,7 +1910,8 @@
   ],
   "onerilen_dilim": "20:30",
   "durum": "onaylandi",
-  "not": "Metin onaylamadan yayinlanmaz; yayin gununu Metin soyleyecek",
-  "onay": "Metin, Onay Paneli 27 Aralık 23:48"
+  "not": "Metin (27 Aralik 23:49): 28 Aralik 20:30 yayinlanacak",
+  "onay": "Metin, Onay Paneli 27 Aralık 23:48",
+  "yayin_plani": "2026-12-28"
  }
 ]
