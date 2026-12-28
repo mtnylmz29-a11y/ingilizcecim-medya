@@ -24,6 +24,15 @@ node core/render/events.mjs "$FILM" --size $SIZE --out "$FILM/events.json" || ec
 node core/render/video.mjs "$FILM" --fps 24 --workers 4 --size $SIZE --out /tmp/video.mp4
 if [ -f "$FILM/mix.py" ]; then $PY "$FILM/mix.py" "$FILM" /tmp/mix.wav; else $PY "$REPO/sistem/lemo/mix.py" "$FILM" /tmp/mix.wav; fi
 sh core/render/mux.sh /tmp/video.mp4 /tmp/mix.wav /tmp/film.mp4 24 "$GRAIN"
+# 28 Aralık 2026: her karesi yeni kâğıt/mum dokusu olan stiller (crayon-world) crf 19'da 50 MB'ı aşıyor (73 MB). Aşarsa resim yeniden kodlanır, ses kopyalanır.
+SZ=$(stat -c %s /tmp/film.mp4)
+if [ "$SZ" -gt 48000000 ]; then
+  for CRF in 26 29 32; do
+    ffmpeg -v error -y -i /tmp/film.mp4 -map 0 -c:v libx264 -preset slow -crf $CRF -pix_fmt yuv420p -c:a copy -movflags +faststart /tmp/film_k.mp4
+    [ "$(stat -c %s /tmp/film_k.mp4)" -lt 48000000 ] && break
+  done
+  mv /tmp/film_k.mp4 /tmp/film.mp4; echo "boyut küçültüldü (crf $CRF): $(stat -c %s /tmp/film.mp4) bayt"
+fi
 node core/render/still.mjs "$FILM" "$KAPAK_T" --size $SIZE --q kapak=1 --out /tmp/kapak
 cd "$REPO"
 cp /tmp/kapak/*.jpg "$FILM/out/kapak.jpg"
