@@ -156,7 +156,7 @@ const T = id => L[id].t0, E = id => L[id].t1;
 function plan() {
   SC = [
     ['open', 0], ['door', T('s02') - .35], ['desk', T('s04') - .35], ['q', T('s07') - .25], ['parts', T('s09') - .3],
-    ['change', T('s11') - .3], ['quiz1', T('s19') - .3], ['quiz2', T('s22') - .3], ['sum', T('s25') - .3], ['end', E('s26') + .45],
+    ['change', T('s12') - .9], ['quiz1', T('s19') - .3], ['quiz2', T('s22') - .3], ['sum', T('s25') - .3], ['end', E('s26') + .35],
   ];
 }
 const scene_ = t => { let s = SC[0]; for (const x of SC) if (t >= x[1]) s = x; return s; };
@@ -211,7 +211,7 @@ function pose(t, kapak) {
     show.desk = true;
     setCam([DX + .6, 1.3, 1.6], [DX + .2, 1.0, -1.2], 60, 1745 - 40 * eio(u));
   } else if (name === 'quiz2') {   // çıkarken ışık: lamba ve düğme
-    show.cor = true; WORLD.bulbOn.visible = t < T('s24') + .3;
+    show.cor = true; WORLD.bulbOn.visible = t < E('s23') + .6;
     setCam([.35, 1.35, 2.7], [0, 2.5, .5], 64, 1745);
   } else if (name === 'end') {   // son: kâğıttan geri çekilir, kilitli kapı son kez
     show.cor = true; m = { mask: 'top', edge: 1300, blob: false };
@@ -395,7 +395,7 @@ function cards(t, S) {
     if (t > k1) { frameBox(80, 1065, 1000, 1190, G.to, 71, rv(t, k1, .4)); rich([['remember ', G.rem], ['+ to + fiilin yalın hâli', G.to]], W / 2, 1115, 40, { reveal: rv(t, k1 + .2, .6) }); tx('= yapılacak işi unutmamak', W / 2, 1168, { size: 38, reveal: rv(t, k1 + .6, .5) }); }
     if (t > k2) { frameBox(80, 1210, 1000, 1335, G.ing, 73, rv(t, k2, .4)); rich([['remember ', G.rem], ['+ fiil-ing', G.ing]], W / 2, 1260, 40, { reveal: rv(t, k2 + .2, .6) }); tx('= yapılmış işi hatırlamak (anı)', W / 2, 1313, { size: 38, reveal: rv(t, k2 + .6, .5) }); }
   } else if (name === 'change') {
-    const a = T('s11'), b = T('s13'), c = T('s15') + (E('s15') - T('s15')) * .5, d = T('s17'), e = wordAt('s17', 'Şu');
+    const a = T('s12') - .7, b = T('s14') - .5, c = T('s15') + (E('s15') - T('s15')) * .5, d = E('s16') + .2, e = T('s18') - .45;
     tx('Soru', 95, 330, { size: 40, col: P.plum, align: 'left', reveal: rv(t, a, .4) });
     rich([['Did ', P.line, G.deg], ['you ', G.ozne], ['remember ', G.rem], ['to lock ', G.to], ['it?', G.nes]], 95, 410, 54, { align: 'left', reveal: rv(t, T('s12') - .1, .7) });
     if (t > b) {
@@ -443,7 +443,7 @@ function cards(t, S) {
       chipRow([['the lights', G.nes, null, ans + 1.0], ['when you leave', P.line, null, ans + 1.5]], 840, 54, t);
       rich([["Don't ", P.line], ['forget ', G.rem], ['to turn off ', G.to], ['the lights.', G.nes]], W / 2, 980, 42, { reveal: rv(t, ans + 2.3, .7) });
       tx('de olur.', W / 2, 1035, { size: 38, col: P.plum, reveal: rv(t, ans + 2.8, .3) });
-      tx('to → iş henüz yapılmadı', W / 2, 1150, { size: 50, col: G.to, reveal: rv(t, T('s24'), .6) });
+      tx('to → iş henüz yapılmadı', W / 2, 1150, { size: 50, col: G.to, reveal: rv(t, E('s23') + .3, .6) });
     }
   } else if (name === 'sum') {
     const a = T('s25'), b = wordAt('s25', 'Locking'), c = wordAt('s25', 'Açılıştaki'), d = T('s26');
