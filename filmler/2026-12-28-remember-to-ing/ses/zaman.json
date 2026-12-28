@@ -1,0 +1,1316 @@
+{
+ "dur": 105.274,
+ "satirlar": [
+  {
+   "id": "s01",
+   "dil": "tr",
+   "metin": "Kapıyı kilitlediğimi hatırlıyorum. İki çeviri var, ikisi de dilbilgisi olarak doğru. Ama bu anlamı yalnızca biri veriyor.",
+   "t0": 0.3,
+   "t1": 7.303,
+   "kelimeler": [
+    {
+     "w": "Kapıyı",
+     "t0": 0.4,
+     "t1": 0.922
+    },
+    {
+     "w": "kilitlediğimi",
+     "t0": 0.922,
+     "t1": 1.548
+    },
+    {
+     "w": "hatırlıyorum.",
+     "t0": 1.548,
+     "t1": 2.087
+    },
+    {
+     "w": "İki",
+     "t0": 2.33,
+     "t1": 2.626
+    },
+    {
+     "w": "çeviri",
+     "t0": 2.626,
+     "t1": 2.957
+    },
+    {
+     "w": "var,",
+     "t0": 2.957,
+     "t1": 3.096
+    },
+    {
+     "w": "ikisi",
+     "t0": 3.374,
+     "t1": 3.635
+    },
+    {
+     "w": "de",
+     "t0": 3.635,
+     "t1": 3.739
+    },
+    {
+     "w": "dil",
+     "t0": 3.739,
+     "t1": 3.93
+    },
+    {
+     "w": "bilgisi",
+     "t0": 3.93,
+     "t1": 4.278
+    },
+    {
+     "w": "olarak",
+     "t0": 4.278,
+     "t1": 4.522
+    },
+    {
+     "w": "doğru.",
+     "t0": 4.522,
+     "t1": 4.817
+    },
+    {
+     "w": "Ama",
+     "t0": 5.2,
+     "t1": 5.391
+    },
+    {
+     "w": "bu",
+     "t0": 5.391,
+     "t1": 5.583
+    },
+    {
+     "w": "anlamı",
+     "t0": 5.583,
+     "t1": 5.965
+    },
+    {
+     "w": "yalnızca",
+     "t0": 5.965,
+     "t1": 6.47
+    },
+    {
+     "w": "biri",
+     "t0": 6.47,
+     "t1": 6.626
+    },
+    {
+     "w": "veriyor.",
+     "t0": 6.626,
+     "t1": 6.991
+    }
+   ],
+   "duyulan": "Kapıyı kilitlediğimi hatırlıyorum. İki çeviri var, ikisi de dil bilgisi olarak doğru. Ama bu anlamı yalnızca biri veriyor."
+  },
+  {
+   "id": "s02",
+   "dil": "tr",
+   "metin": "Sabah evden çıkıyorsun. Annen arıyor.",
+   "t0": 8.103,
+   "t1": 10.892,
+   "kelimeler": [
+    {
+     "w": "Sabah",
+     "t0": 8.103,
+     "t1": 8.712
+    },
+    {
+     "w": "evden",
+     "t0": 8.712,
+     "t1": 9.042
+    },
+    {
+     "w": "çıkıyorsun,",
+     "t0": 9.042,
+     "t1": 9.616
+    },
+    {
+     "w": "annen",
+     "t0": 9.981,
+     "t1": 10.312
+    },
+    {
+     "w": "arıyor.",
+     "t0": 10.312,
+     "t1": 10.573
+    }
+   ],
+   "duyulan": "Sabah evden çıkıyorsun, annen arıyor."
+  },
+  {
+   "id": "s03",
+   "dil": "en",
+   "metin": "Remember to lock the door!",
+   "t0": 11.192,
+   "t1": 12.598,
+   "kelimeler": [
+    {
+     "w": "Remember",
+     "t0": 11.192,
+     "t1": 11.609
+    },
+    {
+     "w": "to",
+     "t0": 11.609,
+     "t1": 11.835
+    },
+    {
+     "w": "lock",
+     "t0": 11.835,
+     "t1": 11.992
+    },
+    {
+     "w": "the",
+     "t0": 11.992,
+     "t1": 12.183
+    },
+    {
+     "w": "door!",
+     "t0": 12.183,
+     "t1": 12.392
+    }
+   ],
+   "duyulan": "Remember to lock the door!"
+  },
+  {
+   "id": "s04",
+   "dil": "tr",
+   "metin": "Öğlen dershanedesin. Annen yeniden arıyor.",
+   "t0": 13.398,
+   "t1": 15.969,
+   "kelimeler": [
+    {
+     "w": "Öğlen",
+     "t0": 13.398,
+     "t1": 13.868
+    },
+    {
+     "w": "ders",
+     "t0": 13.868,
+     "t1": 14.041
+    },
+    {
+     "w": "hanedesin.",
+     "t0": 14.041,
+     "t1": 14.528
+    },
+    {
+     "w": "Annen",
+     "t0": 14.807,
+     "t1": 15.085
+    },
+    {
+     "w": "yeniden",
+     "t0": 15.085,
+     "t1": 15.415
+    },
+    {
+     "w": "arıyor.",
+     "t0": 15.415,
+     "t1": 15.659
+    }
+   ],
+   "duyulan": "Öğlen ders hanedesin. Annen yeniden arıyor."
+  },
+  {
+   "id": "s05",
+   "dil": "en",
+   "metin": "Did you lock the door?",
+   "t0": 16.269,
+   "t1": 17.681,
+   "kelimeler": [
+    {
+     "w": "Did",
+     "t0": 16.269,
+     "t1": 16.512
+    },
+    {
+     "w": "you",
+     "t0": 16.512,
+     "t1": 16.721
+    },
+    {
+     "w": "lock",
+     "t0": 16.721,
+     "t1": 16.965
+    },
+    {
+     "w": "the",
+     "t0": 16.965,
+     "t1": 17.173
+    },
+    {
+     "w": "door?",
+     "t0": 17.173,
+     "t1": 17.365
+    }
+   ],
+   "duyulan": "Did you lock the door?"
+  },
+  {
+   "id": "s06",
+   "dil": "en",
+   "metin": "Yes, I remember locking it. I heard the click.",
+   "t0": 17.981,
+   "t1": 20.891,
+   "kelimeler": [
+    {
+     "w": "Yes,",
+     "t0": 17.981,
+     "t1": 18.381
+    },
+    {
+     "w": "I",
+     "t0": 18.711,
+     "t1": 18.868
+    },
+    {
+     "w": "remember",
+     "t0": 18.868,
+     "t1": 19.077
+    },
+    {
+     "w": "locking",
+     "t0": 19.077,
+     "t1": 19.442
+    },
+    {
+     "w": "it.",
+     "t0": 19.442,
+     "t1": 19.651
+    },
+    {
+     "w": "I",
+     "t0": 19.894,
+     "t1": 20.085
+    },
+    {
+     "w": "heard",
+     "t0": 20.085,
+     "t1": 20.294
+    },
+    {
+     "w": "the",
+     "t0": 20.294,
+     "t1": 20.416
+    },
+    {
+     "w": "click.",
+     "t0": 20.416,
+     "t1": 20.572
+    }
+   ],
+   "duyulan": "Yes, I remember locking it. I heard the click."
+  },
+  {
+   "id": "s07",
+   "dil": "tr",
+   "metin": "Hangi cümlede kilitleme zaten olmuş?",
+   "t0": 21.491,
+   "t1": 24.03,
+   "kelimeler": [
+    {
+     "w": "Hangi",
+     "t0": 21.491,
+     "t1": 22.082
+    },
+    {
+     "w": "cümlede",
+     "t0": 22.082,
+     "t1": 22.587
+    },
+    {
+     "w": "kilitleme",
+     "t0": 22.587,
+     "t1": 23.091
+    },
+    {
+     "w": "zaten",
+     "t0": 23.091,
+     "t1": 23.352
+    },
+    {
+     "w": "olmuş?",
+     "t0": 23.352,
+     "t1": 23.717
+    }
+   ],
+   "duyulan": "Hangi cümlede kilitleme zaten olmuş?"
+  },
+  {
+   "id": "s08",
+   "dil": "tr",
+   "metin": "İkincisinde. Sabah kapı henüz kilitli değildi. Öğlen ise iş bitmiş, aklında o an var.",
+   "t0": 27.03,
+   "t1": 32.456,
+   "kelimeler": [
+    {
+     "w": "İkincisinde,",
+     "t0": 27.03,
+     "t1": 27.708
+    },
+    {
+     "w": "sabah",
+     "t0": 27.952,
+     "t1": 28.404
+    },
+    {
+     "w": "kapı",
+     "t0": 28.404,
+     "t1": 28.682
+    },
+    {
+     "w": "henüz",
+     "t0": 28.682,
+     "t1": 28.926
+    },
+    {
+     "w": "kilitli",
+     "t0": 28.926,
+     "t1": 29.273
+    },
+    {
+     "w": "değildi,",
+     "t0": 29.273,
+     "t1": 29.9
+    },
+    {
+     "w": "öğlense",
+     "t0": 29.952,
+     "t1": 30.404
+    },
+    {
+     "w": "iş",
+     "t0": 30.404,
+     "t1": 30.63
+    },
+    {
+     "w": "bitmiş,",
+     "t0": 30.63,
+     "t1": 31.1
+    },
+    {
+     "w": "aklında",
+     "t0": 31.256,
+     "t1": 31.691
+    },
+    {
+     "w": "o",
+     "t0": 31.691,
+     "t1": 31.934
+    },
+    {
+     "w": "an",
+     "t0": 31.934,
+     "t1": 32.108
+    },
+    {
+     "w": "var.",
+     "t0": 32.108,
+     "t1": 32.282
+    }
+   ],
+   "duyulan": "İkincisinde, sabah kapı henüz kilitli değildi, öğlense iş bitmiş, aklında o an var."
+  },
+  {
+   "id": "s09",
+   "dil": "tr",
+   "metin": "Parçalara bakalım. Remember'dan sonra to gelirse, iş henüz yapılmamıştır. Önce hatırlarsın, sonra yaparsın.",
+   "t0": 33.056,
+   "t1": 39.629,
+   "kelimeler": [
+    {
+     "w": "parçalara",
+     "t0": 33.056,
+     "t1": 33.526
+    },
+    {
+     "w": "bakalım.",
+     "t0": 33.526,
+     "t1": 33.839
+    },
+    {
+     "w": "Rememburdan",
+     "t0": 34.204,
+     "t1": 34.899
+    },
+    {
+     "w": "sonra",
+     "t0": 34.899,
+     "t1": 35.073
+    },
+    {
+     "w": "tuğu",
+     "t0": 35.073,
+     "t1": 35.421
+    },
+    {
+     "w": "gelirse",
+     "t0": 35.421,
+     "t1": 35.839
+    },
+    {
+     "w": "iş",
+     "t0": 35.839,
+     "t1": 36.239
+    },
+    {
+     "w": "henüz",
+     "t0": 36.239,
+     "t1": 36.569
+    },
+    {
+     "w": "yapılmamıştır.",
+     "t0": 36.569,
+     "t1": 37.213
+    },
+    {
+     "w": "Önce",
+     "t0": 37.63,
+     "t1": 37.891
+    },
+    {
+     "w": "hatırlarsın,",
+     "t0": 37.891,
+     "t1": 38.586
+    },
+    {
+     "w": "sonra",
+     "t0": 38.621,
+     "t1": 38.882
+    },
+    {
+     "w": "yaparsın.",
+     "t0": 38.882,
+     "t1": 39.456
+    }
+   ],
+   "duyulan": "parçalara bakalım. Rememburdan sonra tuğu gelirse iş henüz yapılmamıştır. Önce hatırlarsın, sonra yaparsın."
+  },
+  {
+   "id": "s10",
+   "dil": "tr",
+   "metin": "Remember'dan sonra locking gibi bir fiil gelirse, iş çoktan yapılmıştır. Önce yaparsın, sonra hatırlarsın.",
+   "t0": 39.929,
+   "t1": 45.991,
+   "kelimeler": [
+    {
+     "w": "Remember'dan",
+     "t0": 39.929,
+     "t1": 40.538
+    },
+    {
+     "w": "sonra",
+     "t0": 40.538,
+     "t1": 40.764
+    },
+    {
+     "w": "looking",
+     "t0": 40.764,
+     "t1": 41.199
+    },
+    {
+     "w": "gibi",
+     "t0": 41.199,
+     "t1": 41.529
+    },
+    {
+     "w": "bir",
+     "t0": 41.529,
+     "t1": 41.72
+    },
+    {
+     "w": "fiil",
+     "t0": 41.72,
+     "t1": 42.051
+    },
+    {
+     "w": "gelirse,",
+     "t0": 42.051,
+     "t1": 42.433
+    },
+    {
+     "w": "iş",
+     "t0": 42.677,
+     "t1": 42.799
+    },
+    {
+     "w": "çoktan",
+     "t0": 42.799,
+     "t1": 43.181
+    },
+    {
+     "w": "yapılmıştır.",
+     "t0": 43.181,
+     "t1": 43.79
+    },
+    {
+     "w": "Önce",
+     "t0": 44.103,
+     "t1": 44.346
+    },
+    {
+     "w": "yaparsın,",
+     "t0": 44.346,
+     "t1": 44.972
+    },
+    {
+     "w": "sonra",
+     "t0": 45.059,
+     "t1": 45.199
+    },
+    {
+     "w": "hatırlarsın.",
+     "t0": 45.199,
+     "t1": 45.825
+    }
+   ],
+   "duyulan": "Remember'dan sonra looking gibi bir fiil gelirse, iş çoktan yapılmıştır. Önce yaparsın, sonra hatırlarsın."
+  },
+  {
+   "id": "s11",
+   "dil": "tr",
+   "metin": "Soruda mantık değişmez.",
+   "t0": 46.691,
+   "t1": 47.995,
+   "kelimeler": [
+    {
+     "w": "Soryu",
+     "t0": 46.691,
+     "t1": 47.091
+    },
+    {
+     "w": "da",
+     "t0": 47.091,
+     "t1": 47.108
+    },
+    {
+     "w": "mantık",
+     "t0": 47.108,
+     "t1": 47.439
+    },
+    {
+     "w": "değişim.",
+     "t0": 47.439,
+     "t1": 47.787
+    }
+   ],
+   "duyulan": "Soryu da mantık değişim."
+  },
+  {
+   "id": "s12",
+   "dil": "en",
+   "metin": "Did you remember to lock it?",
+   "t0": 48.295,
+   "t1": 49.56,
+   "kelimeler": [
+    {
+     "w": "Did",
+     "t0": 48.295,
+     "t1": 48.382
+    },
+    {
+     "w": "you",
+     "t0": 48.382,
+     "t1": 48.486
+    },
+    {
+     "w": "remember",
+     "t0": 48.486,
+     "t1": 48.765
+    },
+    {
+     "w": "to",
+     "t0": 48.765,
+     "t1": 48.956
+    },
+    {
+     "w": "lock",
+     "t0": 48.956,
+     "t1": 49.165
+    },
+    {
+     "w": "it?",
+     "t0": 49.165,
+     "t1": 49.356
+    }
+   ],
+   "duyulan": "Did you remember to lock it?"
+  },
+  {
+   "id": "s13",
+   "dil": "tr",
+   "metin": "Olumsuzu ise insanı paniğe sokar.",
+   "t0": 49.96,
+   "t1": 52.048,
+   "kelimeler": [
+    {
+     "w": "olumsuzuysa",
+     "t0": 49.96,
+     "t1": 50.743
+    },
+    {
+     "w": "insanı",
+     "t0": 50.743,
+     "t1": 51.23
+    },
+    {
+     "w": "paniğe",
+     "t0": 51.23,
+     "t1": 51.595
+    },
+    {
+     "w": "sokar",
+     "t0": 51.595,
+     "t1": 51.873
+    }
+   ],
+   "duyulan": "olumsuzuysa insanı paniğe sokar"
+  },
+  {
+   "id": "s14",
+   "dil": "en",
+   "metin": "I don't remember locking it.",
+   "t0": 52.348,
+   "t1": 53.896,
+   "kelimeler": [
+    {
+     "w": "I",
+     "t0": 52.348,
+     "t1": 52.487
+    },
+    {
+     "w": "don't",
+     "t0": 52.487,
+     "t1": 52.661
+    },
+    {
+     "w": "remember",
+     "t0": 52.661,
+     "t1": 52.939
+    },
+    {
+     "w": "locking",
+     "t0": 52.939,
+     "t1": 53.426
+    },
+    {
+     "w": "it",
+     "t0": 53.426,
+     "t1": 53.722
+    }
+   ],
+   "duyulan": "I don't remember locking it"
+  },
+  {
+   "id": "s15",
+   "dil": "tr",
+   "metin": "Yani kilitledim mi, emin değilim. Forget de aynı mantıkla çalışır.",
+   "t0": 54.296,
+   "t1": 58.018,
+   "kelimeler": [
+    {
+     "w": "Yani",
+     "t0": 54.296,
+     "t1": 54.661
+    },
+    {
+     "w": "kilitledim",
+     "t0": 54.661,
+     "t1": 55.339
+    },
+    {
+     "w": "mi",
+     "t0": 55.339,
+     "t1": 55.461
+    },
+    {
+     "w": "emin",
+     "t0": 55.461,
+     "t1": 55.757
+    },
+    {
+     "w": "değilim.",
+     "t0": 55.757,
+     "t1": 56.122
+    },
+    {
+     "w": "Furgyet",
+     "t0": 56.279,
+     "t1": 56.8
+    },
+    {
+     "w": "de",
+     "t0": 56.8,
+     "t1": 56.887
+    },
+    {
+     "w": "aynı",
+     "t0": 56.887,
+     "t1": 57.044
+    },
+    {
+     "w": "mantıkta",
+     "t0": 57.044,
+     "t1": 57.461
+    },
+    {
+     "w": "çalışır.",
+     "t0": 57.461,
+     "t1": 57.844
+    }
+   ],
+   "duyulan": "Yani kilitledim mi emin değilim. Furgyet de aynı mantıkta çalışır."
+  },
+  {
+   "id": "s16",
+   "dil": "en",
+   "metin": "I forgot to lock the door.",
+   "t0": 58.318,
+   "t1": 59.875,
+   "kelimeler": [
+    {
+     "w": "I",
+     "t0": 58.318,
+     "t1": 58.44
+    },
+    {
+     "w": "forgot",
+     "t0": 58.44,
+     "t1": 58.683
+    },
+    {
+     "w": "to",
+     "t0": 58.683,
+     "t1": 58.927
+    },
+    {
+     "w": "lock",
+     "t0": 58.927,
+     "t1": 59.101
+    },
+    {
+     "w": "the",
+     "t0": 59.101,
+     "t1": 59.257
+    },
+    {
+     "w": "door!",
+     "t0": 59.257,
+     "t1": 59.675
+    }
+   ],
+   "duyulan": "I forgot to lock the door!"
+  },
+  {
+   "id": "s17",
+   "dil": "tr",
+   "metin": "Bu, kilitlemedim demek. Şu cümle ise bir anıdan söz eder.",
+   "t0": 60.275,
+   "t1": 64.24,
+   "kelimeler": [
+    {
+     "w": "Bu",
+     "t0": 60.275,
+     "t1": 60.466
+    },
+    {
+     "w": "kilitlemedim",
+     "t0": 60.466,
+     "t1": 61.284
+    },
+    {
+     "w": "demek.",
+     "t0": 61.284,
+     "t1": 61.736
+    },
+    {
+     "w": "Şu",
+     "t0": 62.24,
+     "t1": 62.623
+    },
+    {
+     "w": "cümle",
+     "t0": 62.623,
+     "t1": 62.866
+    },
+    {
+     "w": "ise",
+     "t0": 62.866,
+     "t1": 63.092
+    },
+    {
+     "w": "bir",
+     "t0": 63.092,
+     "t1": 63.266
+    },
+    {
+     "w": "anıdan",
+     "t0": 63.266,
+     "t1": 63.649
+    },
+    {
+     "w": "söz",
+     "t0": 63.649,
+     "t1": 63.823
+    },
+    {
+     "w": "eder.",
+     "t0": 63.823,
+     "t1": 64.032
+    }
+   ],
+   "duyulan": "Bu kilitlemedim demek. Şu cümle ise bir anıdan söz eder."
+  },
+  {
+   "id": "s18",
+   "dil": "en",
+   "metin": "I'll never forget meeting you.",
+   "t0": 64.54,
+   "t1": 66.034,
+   "kelimeler": [
+    {
+     "w": "I'll",
+     "t0": 64.54,
+     "t1": 64.714
+    },
+    {
+     "w": "never",
+     "t0": 64.714,
+     "t1": 65.027
+    },
+    {
+     "w": "forget",
+     "t0": 65.027,
+     "t1": 65.305
+    },
+    {
+     "w": "meeting",
+     "t0": 65.305,
+     "t1": 65.636
+    },
+    {
+     "w": "you.",
+     "t0": 65.636,
+     "t1": 65.862
+    }
+   ],
+   "duyulan": "I'll never forget meeting you."
+  },
+  {
+   "id": "s19",
+   "dil": "tr",
+   "metin": "Sıra sende. Boşluğa to watch mı, watching mi?",
+   "t0": 66.834,
+   "t1": 69.879,
+   "kelimeler": [
+    {
+     "w": "Sıra",
+     "t0": 66.834,
+     "t1": 67.095
+    },
+    {
+     "w": "sende.",
+     "t0": 67.095,
+     "t1": 67.564
+    },
+    {
+     "w": "Boşluğa",
+     "t0": 67.791,
+     "t1": 68.277
+    },
+    {
+     "w": "to",
+     "t0": 68.277,
+     "t1": 68.521
+    },
+    {
+     "w": "watch",
+     "t0": 68.521,
+     "t1": 68.799
+    },
+    {
+     "w": "mu,",
+     "t0": 68.799,
+     "t1": 68.991
+    },
+    {
+     "w": "watching",
+     "t0": 69.286,
+     "t1": 69.53
+    },
+    {
+     "w": "mi?",
+     "t0": 69.53,
+     "t1": 69.704
+    }
+   ],
+   "duyulan": "Sıra sende. Boşluğa to watch mu, watching mi?"
+  },
+  {
+   "id": "s20",
+   "dil": "en",
+   "metin": "I remember blank this film when I was ten.",
+   "t0": 70.179,
+   "t1": 72.629,
+   "kelimeler": [
+    {
+     "w": "I",
+     "t0": 70.179,
+     "t1": 70.266
+    },
+    {
+     "w": "remember",
+     "t0": 70.266,
+     "t1": 70.614
+    },
+    {
+     "w": "blank",
+     "t0": 70.614,
+     "t1": 71.188
+    },
+    {
+     "w": "this",
+     "t0": 71.188,
+     "t1": 71.588
+    },
+    {
+     "w": "film",
+     "t0": 71.588,
+     "t1": 71.849
+    },
+    {
+     "w": "when",
+     "t0": 71.849,
+     "t1": 71.988
+    },
+    {
+     "w": "I",
+     "t0": 71.988,
+     "t1": 72.092
+    },
+    {
+     "w": "was",
+     "t0": 72.092,
+     "t1": 72.214
+    },
+    {
+     "w": "10.",
+     "t0": 72.214,
+     "t1": 72.422
+    }
+   ],
+   "duyulan": "I remember blank this film when I was 10."
+  },
+  {
+   "id": "s21",
+   "dil": "tr",
+   "metin": "Watching. Çünkü izlemek geçmişte kaldı, bu bir anı.",
+   "t0": 75.629,
+   "t1": 79.569,
+   "kelimeler": [
+    {
+     "w": "U",
+     "t0": 75.729,
+     "t1": 76.094
+    },
+    {
+     "w": "Ching.",
+     "t0": 76.094,
+     "t1": 76.372
+    },
+    {
+     "w": "Çünkü",
+     "t0": 76.738,
+     "t1": 77.068
+    },
+    {
+     "w": "izlemek",
+     "t0": 77.068,
+     "t1": 77.659
+    },
+    {
+     "w": "geçmişte",
+     "t0": 77.659,
+     "t1": 78.164
+    },
+    {
+     "w": "kaldı.",
+     "t0": 78.164,
+     "t1": 78.546
+    },
+    {
+     "w": "Bu",
+     "t0": 78.807,
+     "t1": 78.929
+    },
+    {
+     "w": "bir",
+     "t0": 78.929,
+     "t1": 79.068
+    },
+    {
+     "w": "anı.",
+     "t0": 79.068,
+     "t1": 79.364
+    }
+   ],
+   "duyulan": "U Ching. Çünkü izlemek geçmişte kaldı. Bu bir anı."
+  },
+  {
+   "id": "s22",
+   "dil": "tr",
+   "metin": "Şimdi kendin kur: Çıkarken ışıkları kapatmayı unutma.",
+   "t0": 80.169,
+   "t1": 82.407,
+   "kelimeler": [
+    {
+     "w": "çıkarken",
+     "t0": 80.169,
+     "t1": 80.83
+    },
+    {
+     "w": "ışıkları",
+     "t0": 80.83,
+     "t1": 81.317
+    },
+    {
+     "w": "kapatmayı",
+     "t0": 81.317,
+     "t1": 81.821
+    },
+    {
+     "w": "unutma.",
+     "t0": 81.821,
+     "t1": 82.204
+    }
+   ],
+   "duyulan": "çıkarken ışıkları kapatmayı unutma."
+  },
+  {
+   "id": "s23",
+   "dil": "en",
+   "metin": "Remember to turn off the lights when you leave.",
+   "t0": 85.407,
+   "t1": 87.808,
+   "kelimeler": [
+    {
+     "w": "Remember",
+     "t0": 85.407,
+     "t1": 85.929
+    },
+    {
+     "w": "to",
+     "t0": 85.929,
+     "t1": 86.172
+    },
+    {
+     "w": "turn",
+     "t0": 86.172,
+     "t1": 86.416
+    },
+    {
+     "w": "off",
+     "t0": 86.416,
+     "t1": 86.59
+    },
+    {
+     "w": "the",
+     "t0": 86.59,
+     "t1": 86.764
+    },
+    {
+     "w": "lights",
+     "t0": 86.764,
+     "t1": 87.024
+    },
+    {
+     "w": "when",
+     "t0": 87.024,
+     "t1": 87.233
+    },
+    {
+     "w": "you",
+     "t0": 87.233,
+     "t1": 87.355
+    },
+    {
+     "w": "leave.",
+     "t0": 87.355,
+     "t1": 87.598
+    }
+   ],
+   "duyulan": "Remember to turn off the lights when you leave."
+  },
+  {
+   "id": "s24",
+   "dil": "tr",
+   "metin": "To geliyor, çünkü iş henüz yapılmadı.",
+   "t0": 88.108,
+   "t1": 91.006,
+   "kelimeler": [
+    {
+     "w": "Tu",
+     "t0": 88.108,
+     "t1": 88.508
+    },
+    {
+     "w": "geliyor.",
+     "t0": 88.508,
+     "t1": 88.908
+    },
+    {
+     "w": "Çünkü",
+     "t0": 89.273,
+     "t1": 89.586
+    },
+    {
+     "w": "iş",
+     "t0": 89.586,
+     "t1": 89.986
+    },
+    {
+     "w": "henüz",
+     "t0": 89.986,
+     "t1": 90.369
+    },
+    {
+     "w": "yapılmadı.",
+     "t0": 90.369,
+     "t1": 90.804
+    }
+   ],
+   "duyulan": "Tu geliyor. Çünkü iş henüz yapılmadı."
+  },
+  {
+   "id": "s25",
+   "dil": "tr",
+   "metin": "Özetle: to, yapılacak işe bakar. Locking gibi bir fiil, yapılmış işe bakar. Açılıştaki cümlenin doğru çevirisi şu:",
+   "t0": 91.606,
+   "t1": 99.989,
+   "kelimeler": [
+    {
+     "w": "Özetle",
+     "t0": 91.606,
+     "t1": 92.336
+    },
+    {
+     "w": "tu",
+     "t0": 92.336,
+     "t1": 92.997
+    },
+    {
+     "w": "yapılacak",
+     "t0": 92.997,
+     "t1": 93.849
+    },
+    {
+     "w": "işe",
+     "t0": 93.849,
+     "t1": 94.093
+    },
+    {
+     "w": "bakar.",
+     "t0": 94.093,
+     "t1": 94.476
+    },
+    {
+     "w": "Looking",
+     "t0": 94.754,
+     "t1": 95.206
+    },
+    {
+     "w": "gibi",
+     "t0": 95.206,
+     "t1": 95.467
+    },
+    {
+     "w": "bir",
+     "t0": 95.467,
+     "t1": 95.641
+    },
+    {
+     "w": "fiil",
+     "t0": 95.641,
+     "t1": 96.006
+    },
+    {
+     "w": "yapılmış",
+     "t0": 96.006,
+     "t1": 96.771
+    },
+    {
+     "w": "işe",
+     "t0": 96.771,
+     "t1": 96.98
+    },
+    {
+     "w": "bakar.",
+     "t0": 96.98,
+     "t1": 97.328
+    },
+    {
+     "w": "Açılıştaki",
+     "t0": 97.867,
+     "t1": 98.458
+    },
+    {
+     "w": "cümlenin",
+     "t0": 98.458,
+     "t1": 98.841
+    },
+    {
+     "w": "doğru",
+     "t0": 98.841,
+     "t1": 99.049
+    },
+    {
+     "w": "çevirisi",
+     "t0": 99.049,
+     "t1": 99.589
+    },
+    {
+     "w": "şu.",
+     "t0": 99.589,
+     "t1": 99.78
+    }
+   ],
+   "duyulan": "Özetle tu yapılacak işe bakar. Looking gibi bir fiil yapılmış işe bakar. Açılıştaki cümlenin doğru çevirisi şu."
+  },
+  {
+   "id": "s26",
+   "dil": "en",
+   "metin": "I remember locking the door.",
+   "t0": 100.289,
+   "t1": 102.074,
+   "kelimeler": [
+    {
+     "w": "I",
+     "t0": 100.289,
+     "t1": 100.619
+    },
+    {
+     "w": "remember",
+     "t0": 100.619,
+     "t1": 100.967
+    },
+    {
+     "w": "locking",
+     "t0": 100.967,
+     "t1": 101.437
+    },
+    {
+     "w": "the",
+     "t0": 101.437,
+     "t1": 101.663
+    },
+    {
+     "w": "door.",
+     "t0": 101.663,
+     "t1": 101.872
+    }
+   ],
+   "duyulan": "I remember locking the door."
+  }
+ ],
+ "uyarilar": []
+}
