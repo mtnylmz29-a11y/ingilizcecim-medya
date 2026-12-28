@@ -516,8 +516,10 @@ function openLines(rings) {
   return out;
 }
 
+let LAST = null;
 export function frame(t, kapak = false) {
   const step = Math.floor(t * 12 + 1e-6), tq = step / 12;
+  const key = step + (kapak ? 'k' : ''); if (key === LAST) return; LAST = key;   // 12 çizim/sn: aynı çizimin ikinci karesi yeniden çizilmez (preserveDrawingBuffer)
   C.BOIL.step = step; C.BOIL.amp = 0;
   const S = pose(tq, kapak);
   scene.updateMatrixWorld(true);
