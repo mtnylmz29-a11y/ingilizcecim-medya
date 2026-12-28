@@ -1913,5 +1913,30 @@
   "not": "Metin (27 Aralik 23:49): 28 Aralik 20:30 yayinlanacak",
   "onay": "Metin, Onay Paneli 27 Aralık 23:48",
   "yayin_plani": "2026-12-28"
+ },
+ {
+  "id": "2026-12-28-gonderi",
+  "tarih": "2026-12-28",
+  "kademe": "ydt+yds",
+  "sinif": "YDT · YDS",
+  "bicim": "animasyon",
+  "uretim": "bulut (lemo-opuscar, crayon-world; ses Gemini Kore)",
+  "stil": "crayon-world",
+  "seri": "dilbilgisi",
+  "baslik": "Remember To mu, Remember -ing mi?",
+  "aciklama": "\"Kapıyı kilitlediğimi hatırlıyorum.\" İngilizcede remember to mu, remember -ing mi? 🤔\n✅ remember + to + fiil = yapılacak işi unutmamak: Remember to lock the door!\n✅ remember + fiil-ing = yapılmış işi hatırlamak (anı): I remember locking the door.\n🔁 forget de aynı: I forgot to lock the door. (kilitlemedim) · I'll never forget meeting you. (anı)\nVideonun sonundaki iki soruyu yorumlara yaz, kontrol edelim. ✍️\nYDT ve YDS'de to mu, -ing mi sorularında bu ayrım sık karşına çıkar.\n\ningilizcecim.com\n\n#YDT #YDS #YÖKDİL #İngilizce #ingilizcegramer #gerundinfinitive #ingilizcecim",
+  "film": "filmler/2026-12-28-remember-to-ing",
+  "mp4": "https://raw.githubusercontent.com/mtnylmz29-a11y/ingilizcecim-medya/e6a51299dda32722d036458b45ed19802dc7f50a/gunler/2026-12-28/remember_to_ing.mp4",
+  "kareler": "https://github.com/mtnylmz29-a11y/ingilizcecim-medya/blob/e6a51299dda32722d036458b45ed19802dc7f50a/gunler/2026-12-28/remember_to_ing_kareler.jpg",
+  "kapak": "https://raw.githubusercontent.com/mtnylmz29-a11y/ingilizcecim-medya/e6a51299dda32722d036458b45ed19802dc7f50a/gunler/2026-12-28/remember_to_ing_kapak.jpg",
+  "sure_sn": 89.9,
+  "kaynaklar": [
+   "https://learnenglish.britishcouncil.org/grammar/b1-b2-grammar/verbs-followed-ing-or-infinitive-change-meaning",
+   "https://www.oxfordlearnersdictionaries.com/us/definition/english/remember"
+  ],
+  "senaryo": "veri/senaryolar/2026-12-28.md",
+  "onerilen_dilim": "20:30",
+  "durum": "denetimde",
+  "uretim_notu": "Stil sıradaki crayon-world (lemo demo motoru npr/crayon/gl 1080x1920'ye uyarlandı; kamera öğrencinin gözü: 07.50 apartman kapısı + anahtarlı el, 12.30 dershane sırası + telefon 'Annem arıyor', kartlar aynı kâğıtta mum boya çerçeveli, altta koridor şeridi, sonda kilitli kapı). Senaryonun 7 adımı var. Süre: tam metin 105 sn çıktı; 90 sn için s11 (Soruda mantık değişmez), s13 (Olumsuzu paniğe sokar), s17 (kilitlemedim demek / anı), s24 (to geliyor) yalnızca ekranda (Soru/Olumsuz etiketleri, '= kilitlemedim', '= bir anı', 'to → iş henüz yapılmadı'); donma beklemeleri 2.3 sn, tempo 1.15. Okunuş: s09 'tu', s21 'Watching' düzeltildi; Whisper s10/s25'te locking'i 'looking' duydu (okunuş loking; dinleyerek kontrol edin). ses_kontrol temiz, -14 LUFS, 39 MB (teslim.sh'e 48 MB üstü yeniden kodlama eklendi; ilk render 73 MB çıkmıştı). Render ~100 dk (swiftshader)."
  }
 ]
