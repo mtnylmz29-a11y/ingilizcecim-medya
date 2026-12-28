@@ -21,7 +21,7 @@ if [ "$2" = onizleme ]; then
 fi
 mkdir -p "$FILM/out" /tmp/k
 node core/render/events.mjs "$FILM" --size $SIZE --out "$FILM/events.json" || echo "(EV yok)"
-node core/render/video.mjs "$FILM" --fps 24 --workers 4 --size $SIZE --out /tmp/video.mp4
+node core/render/video.mjs "$FILM" --fps 24 --workers 2 --size $SIZE --out /tmp/video.mp4
 if [ -f "$FILM/mix.py" ]; then $PY "$FILM/mix.py" "$FILM" /tmp/mix.wav; else $PY "$REPO/sistem/lemo/mix.py" "$FILM" /tmp/mix.wav; fi
 sh core/render/mux.sh /tmp/video.mp4 /tmp/mix.wav /tmp/film.mp4 24 "$GRAIN"
 # 28 Aralık 2026: her karesi yeni kâğıt/mum dokusu olan stiller (crayon-world) crf 19'da 50 MB'ı aşıyor (73 MB). Aşarsa resim yeniden kodlanır, ses kopyalanır.
