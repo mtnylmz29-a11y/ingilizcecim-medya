@@ -323,7 +323,7 @@ function buildSubs() {
     let words = l.metin.split(' ');
     if (l.id === 's20') words = words.map(w => w === 'blank' ? '_____' : w);
     const groups = []; let cur = [];
-    for (const w of words) { if (cur.length && (cur.join(' ') + ' ' + w).length > 30) { groups.push(cur); cur = []; } cur.push(w); if (/[.?!:]$/.test(w) && cur.join(' ').length > 12) { groups.push(cur); cur = []; } }
+    for (const w of words) { if (cur.length && (cur.join(' ') + ' ' + w).length > 25) { groups.push(cur); cur = []; } cur.push(w); if (/[.?!:]$/.test(w) && cur.join(' ').length > 12) { groups.push(cur); cur = []; } }
     if (cur.length) groups.push(cur);
     let pos = 0; const full = l.metin.length;
     groups.forEach(gp => { const a = charTime(l.id, pos / full); pos += gp.join(' ').length + 1; SUBS.push({ id: l.id, en: l.dil === 'en', words: gp, a }); });
@@ -333,7 +333,7 @@ function buildSubs() {
 const WHO = { s03: 'Annem:', s05: 'Annem:', s06: 'Ben:' };
 function subtitle(t) {
   const s = SUBS.find(x => t >= x.a && t < x.b); if (!s) return;
-  const size = s.en ? 58 : 52, y = 1478;
+  const size = s.en ? 84 : 76, y = 1485;
   // İngilizce: to + fiil mavi; Türkçe satırlarda da anahtar kelimeler renkli
   const segs = []; let blueNext = false;
   s.words.forEach((w, i) => {
@@ -373,96 +373,124 @@ function cards(t, S) {
       if (t > a) { const r = rv(t, a, .7); doorDoodle(150, 590, 110, 'closed', r, 140); tx('klik', 300, 545, { size: 50, col: G.ing, reveal: rv(t, a + .5, .3) }); }
     }
   } else if (name === 'q') {
-    frameBox(90, 290, 990, 600, P.line, 11, rv(t, t0, .4), P.cream);
-    tx('07.50', 175, 370, { size: 54, col: P.plum, align: 'left' });
-    rich([['Remember ', G.rem], ['to lock ', G.to], ['the door!', G.nes]], 120, 480, 56, { align: 'left' });
-    frameBox(90, 650, 990, 960, P.line, 13, rv(t, t0 + .2, .4), P.cream);
-    tx('12.30', 175, 730, { size: 54, col: P.plum, align: 'left' });
-    rich([['I ', G.ozne], ['remember ', G.rem], ['locking ', G.ing], ['it.', G.nes]], 120, 840, 56, { align: 'left' });
-    const ans = T('s08');
-    doorDoodle(880, 560, 120, 'open', 1, 150); doorDoodle(880, 920, 120, t > ans ? 'closed' : 'open', 1, 160);
-    if (t > ans) { check(560, 900, 70, G.ing, rv(t, ans, .4)); tx('henüz yapılmadı', 300, 565, { size: 40, col: G.to, reveal: rv(t, wordAt('s08', 'Sabah'), .6) }); tx('yapıldı, aklında o an var', 360, 925, { size: 40, col: G.ing, reveal: rv(t, wordAt('s08', 'Öğlen'), .6) }); }
-    tx('Hangi cümlede kilitleme', W / 2, 1090, { size: 56, reveal: rv(t, T('s07'), .6) });
-    tx('zaten olmuş?', W / 2, 1160, { size: 56, reveal: rv(t, T('s07') + .4, .5) });
-    counter(W / 2 - 60, 1270, t, E('s07') + .1, T('s08'));
+    const A = T('s07'), ans = T('s08');
+    tx('Hangi cümlede kilitleme', 80, 345, { size: 68, align: 'left', reveal: rv(t, A, .6) });
+    tx('zaten olmuş?', 80, 430, { size: 68, align: 'left', reveal: rv(t, A + .4, .5) });
+    counter(830, 380, t, E('s07') + .1, ans);
+    frameBox(60, 480, 1020, 890, P.line, 11, rv(t, t0, .4), P.cream);
+    tx('07.50 · sabah', 110, 565, { size: 64, col: P.plum, align: 'left', reveal: rv(t, t0 + .2, .4) });
+    rich([['Remember ', G.rem], ['to lock', G.to]], 110, 690, 100, { align: 'left', reveal: rv(t, t0 + .3, .6) });
+    rich([['the door!', G.nes]], 110, 800, 100, { align: 'left', reveal: rv(t, t0 + .7, .5) });
+    doorDoodle(878, 850, 170, 'open', rv(t, t0 + .5, .5), 150);
+    frameBox(60, 920, 1020, 1330, P.line, 13, rv(t, t0 + .2, .4), P.cream);
+    tx('12.30 · öğlen', 110, 1005, { size: 64, col: P.plum, align: 'left', reveal: rv(t, t0 + .4, .4) });
+    rich([['I ', G.ozne], ['remember', G.rem]], 110, 1130, 100, { align: 'left', reveal: rv(t, t0 + .5, .6) });
+    rich([['locking ', G.ing], ['it.', G.nes]], 110, 1240, 100, { align: 'left', reveal: rv(t, t0 + .9, .5) });
+    doorDoodle(878, 1290, 170, t > ans ? 'closed' : 'open', rv(t, t0 + .7, .5), 160);
+    if (t > ans) {
+      tx('henüz yapılmadı', 520, 565, { size: 60, col: G.to, align: 'left', reveal: rv(t, wordAt('s08', 'Sabah'), .6) });
+      cross(950, 560, 60, G.x, rv(t, wordAt('s08', 'Sabah') + .3, .4));
+      tx('yapıldı → anı', 520, 1005, { size: 60, col: G.ing, align: 'left', reveal: rv(t, wordAt('s08', 'Öğlen'), .6) });
+      check(955, 1000, 80, G.ing, rv(t, wordAt('s08', 'Öğlen') + .2, .4));
+    }
   } else if (name === 'parts') {
     const a = T('s09') + .3, b = T('s10');
-    const r1 = chipRow([['Remember', G.rem, 'hatırlamak', a], ['to lock', G.to, 'yapılacak iş', a + .5], ['the door', G.nes, 'nesne', a + 1]], 400, 54, t);
-    if (t > a + 1.5) { arrow(300, 560, 760, G.to, 51, rv(t, a + 1.5, .6)); tx('önce hatırla  →  sonra yap', W / 2, 625, { size: 42, col: G.to, reveal: rv(t, wordAt('s09', 'Önce'), .6) }); }
-    chipRow([['I', G.ozne, 'özne', b + .2], ['remember', G.rem, 'hatırlamak', b + .5], ['locking', G.ing, 'yapılmış iş', b + .9], ['it', G.nes, 'nesne', b + 1.3]], 790, 54, t);
-    if (t > b + 1.7) { arrow(760, 950, 300, G.ing, 53, rv(t, b + 1.7, .6)); tx('önce yap  →  sonra hatırla', W / 2, 1015, { size: 42, col: G.ing, reveal: rv(t, wordAt('s10', 'Önce'), .6) }); }
-    const k1 = wordAt('s09', 'Önce') + .6, k2 = wordAt('s10', 'Önce') + .6;
-    if (t > k1) { frameBox(80, 1065, 1000, 1190, G.to, 71, rv(t, k1, .4)); rich([['remember ', G.rem], ['+ to + fiilin yalın hâli', G.to]], W / 2, 1115, 40, { reveal: rv(t, k1 + .2, .6) }); tx('= yapılacak işi unutmamak', W / 2, 1168, { size: 38, reveal: rv(t, k1 + .6, .5) }); }
-    if (t > k2) { frameBox(80, 1210, 1000, 1335, G.ing, 73, rv(t, k2, .4)); rich([['remember ', G.rem], ['+ fiil-ing', G.ing]], W / 2, 1260, 40, { reveal: rv(t, k2 + .2, .6) }); tx('= yapılmış işi hatırlamak (anı)', W / 2, 1313, { size: 38, reveal: rv(t, k2 + .6, .5) }); }
+    chipRow([['Remember', G.rem, 'hatırlamak', a], ['to lock', G.to, 'yapılacak iş', a + .5]], 385, 100, t);
+    tx('önce hatırla  →  sonra yap', W / 2, 590, { size: 66, col: G.to, reveal: rv(t, wordAt('s09', 'Önce'), .7) });
+    const k1 = a + 1.3, k2 = b + 1.5;
+    if (t > k1) { frameBox(70, 630, 1010, 790, G.to, 71, rv(t, k1, .4), '#dfeaf8'); rich([['remember ', G.rem], ['+ to + fiil', G.to]], W / 2, 700, 68, { reveal: rv(t, k1 + .2, .6) }); tx('= yapılacak işi unutmamak', W / 2, 765, { size: 58, reveal: rv(t, k1 + .5, .6) }); }
+    chipRow([['remember', G.rem, 'hatırlamak', b + .2], ['locking', G.ing, 'yapılmış iş', b + .7]], 930, 100, t);
+    tx('önce yap  →  sonra hatırla', W / 2, 1135, { size: 66, col: G.ing, reveal: rv(t, wordAt('s10', 'Önce'), .7) });
+    if (t > k2) { frameBox(70, 1175, 1010, 1335, G.ing, 73, rv(t, k2, .4), '#e0f1e0'); rich([['remember ', G.rem], ['+ fiil-ing', G.ing]], W / 2, 1245, 68, { reveal: rv(t, k2 + .2, .6) }); tx('= yapılmış işi hatırlamak (anı)', W / 2, 1310, { size: 58, reveal: rv(t, k2 + .5, .6) }); }
   } else if (name === 'change') {
-    const a = T('s12') - .7, b = T('s14') - .5, c = T('s15') + (E('s15') - T('s15')) * .5, d = E('s16') + .2, e = T('s18') - .45;
-    tx('Soru', 95, 330, { size: 40, col: P.plum, align: 'left', reveal: rv(t, a, .4) });
-    rich([['Did ', P.line, G.deg], ['you ', G.ozne], ['remember ', G.rem], ['to lock ', G.to], ['it?', G.nes]], 95, 410, 54, { align: 'left', reveal: rv(t, T('s12') - .1, .7) });
-    if (t > b) {
-      tx('Olumsuz', 95, 530, { size: 40, col: P.plum, align: 'left', reveal: rv(t, b, .4) });
-      rich([['I ', G.ozne], ["don't ", P.line, G.deg], ['remember ', G.rem], ['locking ', G.ing], ['it.', G.nes]], 95, 610, 54, { align: 'left', reveal: rv(t, T('s14') - .1, .7) });
-      doorDoodle(880, 640, 105, 'q', rv(t, T('s14') + .6, .5), 170);
-      tx('kilitledim mi? emin değilim', 95, 670, { size: 38, col: P.plum, align: 'left', reveal: rv(t, T('s15'), .6) });
-    }
-    if (t > c) {
-      tx('forget de aynı', 95, 780, { size: 40, col: G.rem, align: 'left', reveal: rv(t, c, .4) });
-      rich([['I ', G.ozne], ['forgot ', G.rem, G.deg], ['to lock ', G.to], ['the door.', G.nes]], 95, 860, 54, { align: 'left', reveal: rv(t, T('s16') - .1, .7) });
-      doorDoodle(880, 890, 105, 'open', rv(t, T('s16') + .6, .5), 180);
-      if (t > T('s16') + 1) cross(985 - 60, 800, 44, G.x, rv(t, T('s16') + 1, .5));
-      tx('= kilitlemedim', 95, 920, { size: 40, col: G.x, align: 'left', reveal: rv(t, d, .5) });
-    }
-    if (t > e) {
-      rich([["I'll ", G.ozne], ['never ', P.line], ['forget ', G.rem, G.deg], ['meeting ', G.ing], ['you.', G.nes]], 95, 1060, 54, { align: 'left', reveal: rv(t, T('s18') - .1, .7) });
-      tx('= bir anı', 95, 1120, { size: 40, col: G.ing, align: 'left', reveal: rv(t, T('s18') + 1, .4) });
-      shake(860, 1210, 150, rv(t, e + .3, .8));
+    const cT = wordAt('s15', 'Forget') - .15;
+    const blk = (y0, a, lab, labCol, tint, seed) => { frameBox(60, y0, 1020, y0 + 470, P.line, seed, rv(t, a, .4), tint); tx(lab, 110, y0 + 88, { size: 66, col: labCol, align: 'left', reveal: rv(t, a + .1, .4) }); };
+    if (t < cT) {
+      const a = T('s12') - .7, b = T('s14') - .5;
+      blk(275, a, 'Soru', P.plum, P.cream, 21);
+      rich([['Did ', P.line, G.deg], ['you ', G.ozne], ['remember', G.rem]], 110, 480, 102, { align: 'left', reveal: rv(t, T('s12') - .1, .6) });
+      rich([['to lock ', G.to], ['it?', G.nes]], 110, 590, 102, { align: 'left', reveal: rv(t, T('s12') + .3, .5) });
+      doorDoodle(878, 690, 170, 'q', rv(t, T('s12') + .6, .5), 175);
+      if (t > b) {
+        blk(780, b, 'Olumsuz', P.plum, P.cream, 23);
+        rich([['I ', G.ozne], ["don't ", P.line, G.deg], ['remember', G.rem]], 110, 985, 102, { align: 'left', reveal: rv(t, T('s14') - .1, .6) });
+        rich([['locking ', G.ing], ['it.', G.nes]], 110, 1095, 102, { align: 'left', reveal: rv(t, T('s14') + .3, .5) });
+        doorDoodle(878, 1200, 170, 'q', rv(t, T('s14') + .6, .5), 170);
+        tx('kilitledim mi? emin değilim', 110, 1195, { size: 58, col: P.plum, align: 'left', reveal: rv(t, T('s15'), .6) });
+      }
+    } else {
+      const d = wordAt('s17', 'kilitlemedim'), e = T('s18') - .6;
+      blk(275, cT, 'forget de aynı', G.rem, P.cream, 25);
+      rich([['I ', G.ozne], ['forgot ', G.rem, G.deg], ['to lock', G.to]], 110, 480, 102, { align: 'left', reveal: rv(t, T('s16') - .1, .6) });
+      rich([['the door.', G.nes]], 110, 590, 102, { align: 'left', reveal: rv(t, T('s16') + .3, .5) });
+      doorDoodle(878, 690, 170, 'open', rv(t, T('s16') + .6, .5), 180);
+      if (t > d) { tx('= kilitlemedim', 110, 690, { size: 62, col: G.x, align: 'left', reveal: rv(t, d, .5) }); cross(570, 672, 54, G.x, rv(t, d + .3, .4)); }
+      if (t > e) {
+        blk(780, e, 'forget + -ing', G.rem, P.cream, 27);
+        rich([["I'll ", G.ozne], ['never ', P.line], ['forget', G.rem, G.deg]], 110, 985, 102, { align: 'left', reveal: rv(t, T('s18') - .1, .6) });
+        rich([['meeting ', G.ing], ['you.', G.nes]], 110, 1095, 102, { align: 'left', reveal: rv(t, T('s18') + .3, .5) });
+        shake(860, 1245, 170, rv(t, T('s18') + .5, .8));
+        tx('= bir anı', 110, 1195, { size: 62, col: G.ing, align: 'left', reveal: rv(t, T('s18') + 1, .4) });
+      }
     }
   } else if (name === 'quiz1') {
     const ans = T('s21');
-    tx('Sıra sende', W / 2, 340, { size: 48, col: P.plum, reveal: rv(t, t0 + .2, .4) });
-    frameBox(80, 390, 1000, 600, P.line, 91, rv(t, t0 + .2, .4), P.cream);
-    if (t < ans) rich([['I ', G.ozne], ['remember ', G.rem], ['_______', P.line]], W / 2, 480, 56, { reveal: rv(t, T('s19'), .6) });
-    else rich([['I ', G.ozne], ['remember ', G.rem], ['watching', G.ing, G.deg]], W / 2, 480, 56);
-    tx('this film when I was ten.', W / 2, 560, { size: 56, reveal: rv(t, T('s19') + .4, .6) });
-    tx('a)  to watch', 330, 730, { size: 60, col: G.to, align: 'left', reveal: rv(t, wordAt('s19', 'to watch'), .4) });
-    tx('b)  watching', 330, 850, { size: 60, col: G.ing, align: 'left', reveal: rv(t, wordAt('s19', 'watching'), .4) });
-    counter(W / 2 - 60, 1020, t, E('s20') + .1, ans);
+    tx('Sıra sende', W / 2, 335, { size: 66, col: P.plum, reveal: rv(t, t0 + .2, .4) });
+    frameBox(60, 385, 1020, 770, P.line, 91, rv(t, t0 + .2, .4), P.cream);
+    if (t < ans) rich([['I ', G.ozne], ['remember ', G.rem], ['_______', P.line]], W / 2, 525, 100, { reveal: rv(t, T('s19'), .6) });
+    else rich([['I ', G.ozne], ['remember ', G.rem], ['watching', G.ing, G.deg]], W / 2, 525, 100);
+    tx('this film when', W / 2, 635, { size: 100, reveal: rv(t, T('s19') + .4, .6) });
+    tx('I was ten.', W / 2, 740, { size: 100, reveal: rv(t, T('s19') + .8, .6) });
+    tx('a)  to watch', 150, 910, { size: 98, col: G.to, align: 'left', reveal: rv(t, wordAt('s19', 'to watch'), .4) });
+    tx('b)  watching', 150, 1060, { size: 98, col: G.ing, align: 'left', reveal: rv(t, wordAt('s19', 'watching'), .4) });
+    counter(W / 2 - 60, 1230, t, E('s20') + .1, ans);
     if (t > ans) {
-      C.line(LY.tx, C.handCircle(470, 830, 120, 7), { col: G.ing, w: 8, p: .95, seed: 95, closed: false, draw: rv(t, ans, .5) });
-      check(760, 830, 60, G.ing, rv(t, ans + .4, .3));
-      cross(260, 712, 40, G.x, rv(t, ans + .5, .4));
-      tx('izlemek geçmişte kaldı → anı', W / 2, 1010, { size: 46, col: G.ing, reveal: rv(t, wordAt('s21', 'Çünkü'), .7) });
+      frameBox(110, 965, 800, 1105, G.ing, 95, rv(t, ans, .5), '#e0f1e0');
+      check(900, 1040, 90, G.ing, rv(t, ans + .4, .3));
+      cross(800, 890, 60, G.x, rv(t, ans + .5, .4));
+      tx('izlemek geçmişte kaldı → anı', W / 2, 1250, { size: 60, col: G.ing, reveal: rv(t, wordAt('s21', 'Çünkü'), .7) });
     }
   } else if (name === 'quiz2') {
     const ans = T('s23');
-    tx('Şimdi kendin kur', W / 2, 340, { size: 48, col: P.plum, reveal: rv(t, t0 + .2, .4) });
-    frameBox(80, 390, 1000, 540, P.line, 97, rv(t, t0 + .2, .4), P.cream);
-    tx('Çıkarken ışıkları kapatmayı unutma.', W / 2, 485, { size: 52, reveal: rv(t, T('s22') + .5, .8) });
-    counter(W / 2 - 60, 680, t, E('s22') + .1, ans);
+    tx('Şimdi kendin kur', W / 2, 335, { size: 66, col: P.plum, reveal: rv(t, t0 + .2, .4) });
+    frameBox(60, 385, 1020, 735, P.line, 97, rv(t, t0 + .2, .4), P.cream);
+    tx('Çıkarken ışıkları', W / 2, 520, { size: 92, reveal: rv(t, T('s22') + .5, .8) });
+    tx('kapatmayı unutma.', W / 2, 640, { size: 92, reveal: rv(t, T('s22') + 1.2, .8) });
+    counter(W / 2 - 60, 880, t, E('s22') + .1, ans);
+    if (t < ans) {   // büyük ampul çizimi: ışık yanık, sayaç dönerken boş kalmasın
+      const r0 = rv(t, E('s22') - .6, .6), bx = W / 2, by = 1130;
+      if (r0 > 0) {
+        C.dab(LY.hl, bx, by, 118, { col: '#f2d43a', p: .95, seed: 301 });
+        ln(C.ellipse(bx, by, 125, 125, 30, 0, Math.PI * 2), P.line, 8, 302, r0);
+        for (let k = 0; k < 8; k++) { const an = k * Math.PI / 4 + .3; ln([[bx + Math.cos(an) * 160, by + Math.sin(an) * 160], [bx + Math.cos(an) * 215, by + Math.sin(an) * 215]], P.mustard, 9, 310 + k, r0); }
+        C.fill(LY.hl, rect(bx - 62, by + 112, bx + 62, by + 190), { col: P.mustard, p: .8, ang: .4, gap: 6, w: 8, over: 2, seed: 320, hand: 1 });
+        C.line(LY.tx, rect(bx - 62, by + 112, bx + 62, by + 190), { col: P.line, w: 6, p: .9, seed: 321, closed: true, draw: r0 });
+      }
+    }
     if (t > ans) {
-      chipRow([['Remember', G.rem, null, ans], ['to turn off', G.to, null, ans + .5]], 700, 54, t);
-      chipRow([['the lights', G.nes, null, ans + 1.0], ['when you leave', P.line, null, ans + 1.5]], 840, 54, t);
-      rich([["Don't ", P.line], ['forget ', G.rem], ['to turn off ', G.to], ['the lights.', G.nes]], W / 2, 980, 42, { reveal: rv(t, ans + 2.3, .7) });
-      tx('de olur.', W / 2, 1035, { size: 38, col: P.plum, reveal: rv(t, ans + 2.8, .3) });
-      tx('to → iş henüz yapılmadı', W / 2, 1150, { size: 50, col: G.to, reveal: rv(t, E('s23') + .3, .6) });
+      chipRow([['Remember', G.rem, null, ans], ['to turn off', G.to, null, ans + .5]], 830, 84, t);
+      chipRow([['the lights', G.nes, null, ans + 1.0], ['when you leave', P.line, null, ans + 1.5]], 990, 84, t);
+      rich([["Don't ", P.line], ['forget ', G.rem], ['to turn off', G.to]], W / 2, 1140, 76, { reveal: rv(t, ans + 2.3, .7) });
+      tx('de olur.', W / 2, 1220, { size: 62, col: P.plum, reveal: rv(t, ans + 2.8, .3) });
+      tx('to → iş henüz yapılmadı', W / 2, 1320, { size: 66, col: G.to, reveal: rv(t, wordAt('s24', 'çünkü'), .6) });
     }
   } else if (name === 'sum') {
-    const a = T('s25'), b = wordAt('s25', 'Locking'), c = wordAt('s25', 'Açılıştaki'), d = T('s26');
-    frameBox(70, 280, 1010, 1330, P.line, 99, rv(t, a - .2, .5), P.cream);
-    tx('Ne zaman?', 110, 360, { size: 46, col: P.plum, align: 'left', reveal: rv(t, a, .4) });
-    rich([['to ', G.to], ['→ yapılacak iş (unutma, yap)', P.line]], 110, 430, 44, { align: 'left', reveal: rv(t, a + .3, .7) });
-    rich([['-ing ', G.ing], ['→ yapılmış iş (anı)', P.line]], 110, 495, 44, { align: 'left', reveal: rv(t, b, .7) });
-    tx('Nasıl?', 110, 590, { size: 46, col: P.plum, align: 'left', reveal: rv(t, b + .8, .4) });
-    rich([['remember / forget ', G.rem], ['+ to + fiil', G.to]], 110, 660, 44, { align: 'left', reveal: rv(t, b + 1, .7) });
-    rich([['remember / forget ', G.rem], ['+ fiil-ing', G.ing]], 110, 725, 44, { align: 'left', reveal: rv(t, b + 1.5, .7) });
-    ln([[110, 790], [970, 786]], P.mustard, 5, 41, rv(t, c - .2, .5));
-    tx('Kapıyı kilitlediğimi hatırlıyorum.', 110, 865, { size: 44, align: 'left', reveal: rv(t, c, .7) });
-    rich(EN2, 110, 950, 52, { align: 'left', reveal: rv(t, d, .7) });
-    if (t > d + .6) check(905, 935, 60, G.ing, rv(t, d + .6, .3));
-    rich(EN1, 110, 1080, 42, { align: 'left', reveal: rv(t, d + 1, .6) });
-    tx('= Kapıyı kilitlemeyi unutmam (her seferinde).', 110, 1135, { size: 36, col: P.plum, align: 'left', reveal: rv(t, d + 1.4, .6) });
+    const a = T('s25'), b = T('s25') + 1.3, c = wordAt('s25', 'Doğru'), d = T('s26');
+    frameBox(50, 265, 1030, 1390, P.line, 99, rv(t, a - .2, .5), P.cream);
+    tx('Ne zaman?', 100, 350, { size: 66, col: P.plum, align: 'left', reveal: rv(t, a, .4) });
+    rich([['to ', G.to], ['→ yapılacak iş', P.line]], 100, 445, 76, { align: 'left', reveal: rv(t, a + .3, .7) });
+    rich([['-ing ', G.ing], ['→ yapılmış iş (anı)', P.line]], 100, 540, 76, { align: 'left', reveal: rv(t, b, .7) });
+    tx('Nasıl?', 100, 650, { size: 66, col: P.plum, align: 'left', reveal: rv(t, b + .8, .4) });
+    rich([['remember / forget ', G.rem], ['+ to + fiil', G.to]], 100, 740, 64, { align: 'left', reveal: rv(t, b + 1, .7) });
+    rich([['remember / forget ', G.rem], ['+ fiil-ing', G.ing]], 100, 825, 64, { align: 'left', reveal: rv(t, b + 1.5, .7) });
+    ln([[100, 880], [980, 876]], P.mustard, 6, 41, rv(t, c - .2, .5));
+    tx('Kapıyı kilitlediğimi hatırlıyorum.', W / 2, 965, { size: 62, reveal: rv(t, c, .7) });
+    rich(EN2, W / 2, 1090, 76, { reveal: rv(t, d, .7) });
+    rich(EN1, W / 2, 1230, 60, { reveal: rv(t, d + 1, .6) });
+    tx('= kapıyı kilitlemeyi unutmam', W / 2, 1310, { size: 56, col: P.plum, reveal: rv(t, d + 1.4, .6) });
   } else if (name === 'end') {
     tx('ingilizcecim.com', W / 2, 1450, { size: 84, col: P.line, reveal: rv(t, t0 + .3, .8) });
-    rich([['remember ', G.rem], ['to ', G.to], ['· ', P.line], ['remember ', G.rem], ['-ing', G.ing]], W / 2, 1530, 44, { reveal: rv(t, t0 + 1, .6) });
+    rich([['remember ', G.rem], ['to ', G.to], ['· ', P.line], ['remember ', G.rem], ['-ing', G.ing]], W / 2, 1530, 56, { reveal: rv(t, t0 + 1, .6) });
   }
 }
 
