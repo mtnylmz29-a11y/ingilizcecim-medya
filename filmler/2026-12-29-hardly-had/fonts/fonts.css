@@ -1,0 +1,4 @@
+/* Oleo Script, Alfa Slab One, Jost — SIL OFL 1.1 (lisanslar bu klasörde). Render sırasında google/fonts deposundan (sabit commit) yüklenir. */
+@font-face { font-family: 'Oleo'; src: url(https://raw.githubusercontent.com/google/fonts/86aced91de05cd4f96a06838124cca45be337b2b/ofl/oleoscript/OleoScript-Bold.ttf) format('truetype'); font-weight: 700; font-display: block; }
+@font-face { font-family: 'Slab'; src: url(https://raw.githubusercontent.com/google/fonts/86aced91de05cd4f96a06838124cca45be337b2b/ofl/alfaslabone/AlfaSlabOne-Regular.ttf) format('truetype'); font-display: block; }
+@font-face { font-family: 'Jost'; src: url(https://raw.githubusercontent.com/google/fonts/86aced91de05cd4f96a06838124cca45be337b2b/ofl/jost/Jost%5Bwght%5D.ttf) format('truetype'); font-weight: 100 900; font-display: block; }
