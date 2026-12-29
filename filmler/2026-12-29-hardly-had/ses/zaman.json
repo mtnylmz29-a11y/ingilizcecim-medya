@@ -1,0 +1,1516 @@
+{
+ "dur": 127.915,
+ "satirlar": [
+  {
+   "id": "s01",
+   "dil": "tr",
+   "metin": "Kitapçığı daha yeni açmıştım ki alarm çaldı. İki çeviri de doğru. Peki fark ne?",
+   "t0": 0.4,
+   "t1": 5.671,
+   "kelimeler": [
+    {
+     "w": "Kitapçığı",
+     "t0": 0.5,
+     "t1": 1.204
+    },
+    {
+     "w": "daha",
+     "t0": 1.204,
+     "t1": 1.37
+    },
+    {
+     "w": "yeni",
+     "t0": 1.37,
+     "t1": 1.574
+    },
+    {
+     "w": "açmıştım",
+     "t0": 1.574,
+     "t1": 2.13
+    },
+    {
+     "w": "ki",
+     "t0": 2.13,
+     "t1": 2.278
+    },
+    {
+     "w": "alarm",
+     "t0": 2.278,
+     "t1": 2.537
+    },
+    {
+     "w": "çaldı.",
+     "t0": 2.537,
+     "t1": 3.037
+    },
+    {
+     "w": "İki",
+     "t0": 3.389,
+     "t1": 3.556
+    },
+    {
+     "w": "çeviri",
+     "t0": 3.556,
+     "t1": 3.889
+    },
+    {
+     "w": "de",
+     "t0": 3.889,
+     "t1": 4.019
+    },
+    {
+     "w": "doğru.",
+     "t0": 4.019,
+     "t1": 4.296
+    },
+    {
+     "w": "Peki",
+     "t0": 4.648,
+     "t1": 4.833
+    },
+    {
+     "w": "fark",
+     "t0": 4.833,
+     "t1": 5.093
+    },
+    {
+     "w": "ne?",
+     "t0": 5.093,
+     "t1": 5.389
+    }
+   ],
+   "duyulan": "Kitapçığı daha yeni açmıştım ki alarm çaldı. İki çeviri de doğru. Peki fark ne?"
+  },
+  {
+   "id": "s02",
+   "dil": "tr",
+   "metin": "Deneme sınavı başlıyor. Elif kitapçığı açıyor ve…",
+   "t0": 7.271,
+   "t1": 11.474,
+   "kelimeler": [
+    {
+     "w": "Deneme",
+     "t0": 7.271,
+     "t1": 7.882
+    },
+    {
+     "w": "sınavı",
+     "t0": 7.882,
+     "t1": 8.29
+    },
+    {
+     "w": "başlıyor.",
+     "t0": 8.29,
+     "t1": 8.864
+    },
+    {
+     "w": "Elif,",
+     "t0": 9.123,
+     "t1": 9.678
+    },
+    {
+     "w": "kitapçıya",
+     "t0": 9.734,
+     "t1": 10.271
+    },
+    {
+     "w": "açıyor",
+     "t0": 10.271,
+     "t1": 10.79
+    },
+    {
+     "w": "ve...",
+     "t0": 10.79,
+     "t1": 11.345
+    }
+   ],
+   "duyulan": "Deneme sınavı başlıyor. Elif, kitapçıya açıyor ve..."
+  },
+  {
+   "id": "s03",
+   "dil": "en",
+   "metin": "I'd hardly opened the booklet when the alarm went off.",
+   "t0": 11.774,
+   "t1": 14.795,
+   "kelimeler": [
+    {
+     "w": "I'd",
+     "t0": 11.774,
+     "t1": 12.126
+    },
+    {
+     "w": "hardly",
+     "t0": 12.126,
+     "t1": 12.533
+    },
+    {
+     "w": "open",
+     "t0": 12.533,
+     "t1": 12.867
+    },
+    {
+     "w": "the",
+     "t0": 12.867,
+     "t1": 13.033
+    },
+    {
+     "w": "booklet",
+     "t0": 13.033,
+     "t1": 13.33
+    },
+    {
+     "w": "when",
+     "t0": 13.33,
+     "t1": 13.7
+    },
+    {
+     "w": "the",
+     "t0": 13.7,
+     "t1": 13.793
+    },
+    {
+     "w": "alarm",
+     "t0": 13.793,
+     "t1": 14.07
+    },
+    {
+     "w": "went",
+     "t0": 14.07,
+     "t1": 14.274
+    },
+    {
+     "w": "off.",
+     "t0": 14.274,
+     "t1": 14.459
+    }
+   ],
+   "duyulan": "I'd hardly open the booklet when the alarm went off."
+  },
+  {
+   "id": "s04",
+   "dil": "en",
+   "metin": "Hardly had I opened the booklet when the alarm went off.",
+   "t0": 15.295,
+   "t1": 18.47,
+   "kelimeler": [
+    {
+     "w": "Hardly",
+     "t0": 15.295,
+     "t1": 15.962
+    },
+    {
+     "w": "had",
+     "t0": 15.962,
+     "t1": 16.128
+    },
+    {
+     "w": "I",
+     "t0": 16.128,
+     "t1": 16.258
+    },
+    {
+     "w": "opened",
+     "t0": 16.258,
+     "t1": 16.536
+    },
+    {
+     "w": "the",
+     "t0": 16.536,
+     "t1": 16.721
+    },
+    {
+     "w": "booklet",
+     "t0": 16.721,
+     "t1": 16.999
+    },
+    {
+     "w": "when",
+     "t0": 16.999,
+     "t1": 17.351
+    },
+    {
+     "w": "the",
+     "t0": 17.351,
+     "t1": 17.462
+    },
+    {
+     "w": "alarm",
+     "t0": 17.462,
+     "t1": 17.721
+    },
+    {
+     "w": "went",
+     "t0": 17.721,
+     "t1": 17.906
+    },
+    {
+     "w": "off.",
+     "t0": 17.906,
+     "t1": 18.128
+    }
+   ],
+   "duyulan": "Hardly had I opened the booklet when the alarm went off."
+  },
+  {
+   "id": "s05",
+   "dil": "tr",
+   "metin": "Kitapçığı açmakla alarm arasında ne kadar zaman geçmiş?",
+   "t0": 21.47,
+   "t1": 25.544,
+   "kelimeler": [
+    {
+     "w": "Kitapçı",
+     "t0": 21.47,
+     "t1": 22.248
+    },
+    {
+     "w": "açmakla",
+     "t0": 22.248,
+     "t1": 22.896
+    },
+    {
+     "w": "alarm",
+     "t0": 22.896,
+     "t1": 23.285
+    },
+    {
+     "w": "arasında",
+     "t0": 23.285,
+     "t1": 23.766
+    },
+    {
+     "w": "ne",
+     "t0": 23.766,
+     "t1": 24.118
+    },
+    {
+     "w": "kadar",
+     "t0": 24.118,
+     "t1": 24.377
+    },
+    {
+     "w": "zaman",
+     "t0": 24.377,
+     "t1": 24.692
+    },
+    {
+     "w": "geçmiş?",
+     "t0": 24.692,
+     "t1": 25.211
+    }
+   ],
+   "duyulan": "Kitapçı açmakla alarm arasında ne kadar zaman geçmiş?"
+  },
+  {
+   "id": "s06",
+   "dil": "tr",
+   "metin": "Neredeyse hiç. Alarm, kitapçık açılır açılmaz çaldı. Hardly burada tam bu anlamı taşır.",
+   "t0": 26.044,
+   "t1": 32.845,
+   "kelimeler": [
+    {
+     "w": "Neredeyse",
+     "t0": 26.044,
+     "t1": 26.896
+    },
+    {
+     "w": "hiç.",
+     "t0": 26.896,
+     "t1": 27.229
+    },
+    {
+     "w": "Alarm,",
+     "t0": 27.711,
+     "t1": 28.248
+    },
+    {
+     "w": "kitapçık",
+     "t0": 28.377,
+     "t1": 28.859
+    },
+    {
+     "w": "açılır",
+     "t0": 28.859,
+     "t1": 29.248
+    },
+    {
+     "w": "açılmaz",
+     "t0": 29.248,
+     "t1": 29.655
+    },
+    {
+     "w": "çaldı.",
+     "t0": 29.655,
+     "t1": 30.211
+    },
+    {
+     "w": "Hardly",
+     "t0": 30.322,
+     "t1": 30.877
+    },
+    {
+     "w": "burada",
+     "t0": 30.877,
+     "t1": 31.248
+    },
+    {
+     "w": "tam",
+     "t0": 31.248,
+     "t1": 31.655
+    },
+    {
+     "w": "bu",
+     "t0": 31.655,
+     "t1": 31.859
+    },
+    {
+     "w": "anlamı",
+     "t0": 31.859,
+     "t1": 32.229
+    },
+    {
+     "w": "taşır.",
+     "t0": 32.229,
+     "t1": 32.525
+    }
+   ],
+   "duyulan": "Neredeyse hiç. Alarm, kitapçık açılır açılmaz çaldı. Hardly burada tam bu anlamı taşır."
+  },
+  {
+   "id": "s07",
+   "dil": "tr",
+   "metin": "Parçalara bakalım. Önce olan iş had ile kurulur: had opened.",
+   "t0": 33.145,
+   "t1": 37.429,
+   "kelimeler": [
+    {
+     "w": "Parçalara",
+     "t0": 33.145,
+     "t1": 33.775
+    },
+    {
+     "w": "bakalım.",
+     "t0": 33.775,
+     "t1": 34.089
+    },
+    {
+     "w": "Önce",
+     "t0": 34.423,
+     "t1": 34.83
+    },
+    {
+     "w": "olan",
+     "t0": 34.83,
+     "t1": 35.015
+    },
+    {
+     "w": "iş,",
+     "t0": 35.015,
+     "t1": 35.256
+    },
+    {
+     "w": "HED",
+     "t0": 35.367,
+     "t1": 35.515
+    },
+    {
+     "w": "ile",
+     "t0": 35.515,
+     "t1": 35.645
+    },
+    {
+     "w": "kurulur.",
+     "t0": 35.645,
+     "t1": 36.089
+    },
+    {
+     "w": "HED",
+     "t0": 36.312,
+     "t1": 36.571
+    },
+    {
+     "w": "OPENED.",
+     "t0": 36.571,
+     "t1": 37.108
+    }
+   ],
+   "duyulan": "Parçalara bakalım. Önce olan iş, HED ile kurulur. HED OPENED."
+  },
+  {
+   "id": "s08",
+   "dil": "tr",
+   "metin": "Sonra olan iş düz geçmiş zamanla gelir: went off. İki olayı when bağlar.",
+   "t0": 37.729,
+   "t1": 44.074,
+   "kelimeler": [
+    {
+     "w": "Sonra",
+     "t0": 37.729,
+     "t1": 38.248
+    },
+    {
+     "w": "olan",
+     "t0": 38.248,
+     "t1": 38.618
+    },
+    {
+     "w": "iş,",
+     "t0": 38.618,
+     "t1": 39.025
+    },
+    {
+     "w": "düz",
+     "t0": 39.266,
+     "t1": 39.581
+    },
+    {
+     "w": "geçmiş",
+     "t0": 39.581,
+     "t1": 39.933
+    },
+    {
+     "w": "zamanla",
+     "t0": 39.933,
+     "t1": 40.433
+    },
+    {
+     "w": "gelir.",
+     "t0": 40.433,
+     "t1": 40.655
+    },
+    {
+     "w": "Went",
+     "t0": 41.173,
+     "t1": 41.34
+    },
+    {
+     "w": "off.",
+     "t0": 41.34,
+     "t1": 41.748
+    },
+    {
+     "w": "İki",
+     "t0": 42.099,
+     "t1": 42.525
+    },
+    {
+     "w": "olayı,",
+     "t0": 42.525,
+     "t1": 42.896
+    },
+    {
+     "w": "when",
+     "t0": 43.136,
+     "t1": 43.359
+    },
+    {
+     "w": "bağlar.",
+     "t0": 43.359,
+     "t1": 43.785
+    }
+   ],
+   "duyulan": "Sonra olan iş, düz geçmiş zamanla gelir. Went off. İki olayı, when bağlar."
+  },
+  {
+   "id": "s09",
+   "dil": "tr",
+   "metin": "Devrik cümlede dikkat edeceğin tek şey şu: hardly başa geçince had öznenin önüne geçer.",
+   "t0": 44.674,
+   "t1": 53.873,
+   "kelimeler": [
+    {
+     "w": "Sıcak,",
+     "t0": 44.674,
+     "t1": 45.23
+    },
+    {
+     "w": "net",
+     "t0": 45.415,
+     "t1": 45.563
+    },
+    {
+     "w": "ve",
+     "t0": 45.563,
+     "t1": 45.804
+    },
+    {
+     "w": "enerjik",
+     "t0": 45.804,
+     "t1": 46.285
+    },
+    {
+     "w": "bir",
+     "t0": 46.285,
+     "t1": 46.378
+    },
+    {
+     "w": "öğretmen",
+     "t0": 46.378,
+     "t1": 46.748
+    },
+    {
+     "w": "sesiyle",
+     "t0": 46.748,
+     "t1": 47.174
+    },
+    {
+     "w": "Türkçe",
+     "t0": 47.174,
+     "t1": 47.6
+    },
+    {
+     "w": "söyle.",
+     "t0": 47.6,
+     "t1": 47.859
+    },
+    {
+     "w": "Devrik",
+     "t0": 48.489,
+     "t1": 48.933
+    },
+    {
+     "w": "cümlede",
+     "t0": 48.933,
+     "t1": 49.322
+    },
+    {
+     "w": "dikkat",
+     "t0": 49.322,
+     "t1": 49.581
+    },
+    {
+     "w": "edeceğin",
+     "t0": 49.581,
+     "t1": 50.007
+    },
+    {
+     "w": "tek",
+     "t0": 50.007,
+     "t1": 50.155
+    },
+    {
+     "w": "şey",
+     "t0": 50.155,
+     "t1": 50.396
+    },
+    {
+     "w": "şu.",
+     "t0": 50.396,
+     "t1": 50.6
+    },
+    {
+     "w": "Hartliy",
+     "t0": 51.026,
+     "t1": 51.415
+    },
+    {
+     "w": "başa",
+     "t0": 51.415,
+     "t1": 51.655
+    },
+    {
+     "w": "geçince,",
+     "t0": 51.655,
+     "t1": 52.063
+    },
+    {
+     "w": "het,",
+     "t0": 52.322,
+     "t1": 52.489
+    },
+    {
+     "w": "öznenin",
+     "t0": 52.693,
+     "t1": 53.063
+    },
+    {
+     "w": "önüne",
+     "t0": 53.063,
+     "t1": 53.304
+    },
+    {
+     "w": "geçer.",
+     "t0": 53.304,
+     "t1": 53.637
+    }
+   ],
+   "duyulan": "Sıcak, net ve enerjik bir öğretmen sesiyle Türkçe söyle. Devrik cümlede dikkat edeceğin tek şey şu. Hartliy başa geçince, het, öznenin önüne geçer."
+  },
+  {
+   "id": "s10",
+   "dil": "tr",
+   "metin": "Sesli mesajda Elif normal sırayı kullandı. Ödevinde ise devrik sırayı seçti.",
+   "t0": 54.173,
+   "t1": 59.756,
+   "kelimeler": [
+    {
+     "w": "Sesli",
+     "t0": 54.173,
+     "t1": 54.932
+    },
+    {
+     "w": "mesajda",
+     "t0": 54.932,
+     "t1": 55.488
+    },
+    {
+     "w": "elif",
+     "t0": 55.488,
+     "t1": 55.951
+    },
+    {
+     "w": "normal",
+     "t0": 55.951,
+     "t1": 56.266
+    },
+    {
+     "w": "sırayı",
+     "t0": 56.266,
+     "t1": 56.747
+    },
+    {
+     "w": "kullandı.",
+     "t0": 56.747,
+     "t1": 57.229
+    },
+    {
+     "w": "Ödevinde",
+     "t0": 57.543,
+     "t1": 58.025
+    },
+    {
+     "w": "ise",
+     "t0": 58.025,
+     "t1": 58.303
+    },
+    {
+     "w": "devrik",
+     "t0": 58.303,
+     "t1": 58.784
+    },
+    {
+     "w": "sırayı",
+     "t0": 58.784,
+     "t1": 59.136
+    },
+    {
+     "w": "seçti.",
+     "t0": 59.136,
+     "t1": 59.451
+    }
+   ],
+   "duyulan": "Sesli mesajda elif normal sırayı kullandı. Ödevinde ise devrik sırayı seçti."
+  },
+  {
+   "id": "s11",
+   "dil": "tr",
+   "metin": "Anlam aynı, ama devrik cümle daha vurgulu ve daha resmî. Özne değişse de had değişmez.",
+   "t0": 60.056,
+   "t1": 66.774,
+   "kelimeler": [
+    {
+     "w": "Anlam",
+     "t0": 60.056,
+     "t1": 60.63
+    },
+    {
+     "w": "aynı",
+     "t0": 60.63,
+     "t1": 60.945
+    },
+    {
+     "w": "ama",
+     "t0": 60.945,
+     "t1": 61.389
+    },
+    {
+     "w": "devrik",
+     "t0": 61.389,
+     "t1": 61.889
+    },
+    {
+     "w": "cümle",
+     "t0": 61.889,
+     "t1": 62.241
+    },
+    {
+     "w": "daha",
+     "t0": 62.241,
+     "t1": 62.5
+    },
+    {
+     "w": "vurgulu",
+     "t0": 62.5,
+     "t1": 63.019
+    },
+    {
+     "w": "ve",
+     "t0": 63.019,
+     "t1": 63.297
+    },
+    {
+     "w": "daha",
+     "t0": 63.297,
+     "t1": 63.556
+    },
+    {
+     "w": "resmi.",
+     "t0": 63.556,
+     "t1": 64.0
+    },
+    {
+     "w": "Özne",
+     "t0": 64.482,
+     "t1": 64.926
+    },
+    {
+     "w": "değişse",
+     "t0": 64.926,
+     "t1": 65.389
+    },
+    {
+     "w": "de",
+     "t0": 65.389,
+     "t1": 65.556
+    },
+    {
+     "w": "iyi",
+     "t0": 65.556,
+     "t1": 65.889
+    },
+    {
+     "w": "değişmez.",
+     "t0": 65.889,
+     "t1": 66.445
+    }
+   ],
+   "duyulan": "Anlam aynı ama devrik cümle daha vurgulu ve daha resmi. Özne değişse de iyi değişmez."
+  },
+  {
+   "id": "s12",
+   "dil": "en",
+   "metin": "Hardly had she opened the booklet when the alarm went off.",
+   "t0": 67.074,
+   "t1": 70.189,
+   "kelimeler": [
+    {
+     "w": "Hardly",
+     "t0": 67.074,
+     "t1": 67.555
+    },
+    {
+     "w": "had",
+     "t0": 67.555,
+     "t1": 67.741
+    },
+    {
+     "w": "she",
+     "t0": 67.741,
+     "t1": 67.889
+    },
+    {
+     "w": "opened",
+     "t0": 67.889,
+     "t1": 68.204
+    },
+    {
+     "w": "the",
+     "t0": 68.204,
+     "t1": 68.389
+    },
+    {
+     "w": "booklet",
+     "t0": 68.389,
+     "t1": 68.685
+    },
+    {
+     "w": "when",
+     "t0": 68.685,
+     "t1": 69.093
+    },
+    {
+     "w": "the",
+     "t0": 69.093,
+     "t1": 69.204
+    },
+    {
+     "w": "alarm",
+     "t0": 69.204,
+     "t1": 69.518
+    },
+    {
+     "w": "went",
+     "t0": 69.518,
+     "t1": 69.741
+    },
+    {
+     "w": "off.",
+     "t0": 69.741,
+     "t1": 69.981
+    }
+   ],
+   "duyulan": "Hardly had she opened the booklet when the alarm went off."
+  },
+  {
+   "id": "s13",
+   "dil": "tr",
+   "metin": "Yaygın hata şu: hardly'yi başa alıp had'i yerinde bırakmak.",
+   "t0": 70.589,
+   "t1": 74.477,
+   "kelimeler": [
+    {
+     "w": "Yaygın",
+     "t0": 70.589,
+     "t1": 70.996
+    },
+    {
+     "w": "hata",
+     "t0": 70.996,
+     "t1": 71.311
+    },
+    {
+     "w": "şu.",
+     "t0": 71.311,
+     "t1": 71.533
+    },
+    {
+     "w": "Hardly",
+     "t0": 71.904,
+     "t1": 72.441
+    },
+    {
+     "w": "'yi",
+     "t0": 72.441,
+     "t1": 72.515
+    },
+    {
+     "w": "başa",
+     "t0": 72.515,
+     "t1": 72.848
+    },
+    {
+     "w": "alıp,",
+     "t0": 72.848,
+     "t1": 73.108
+    },
+    {
+     "w": "hedi",
+     "t0": 73.256,
+     "t1": 73.533
+    },
+    {
+     "w": "yerinde",
+     "t0": 73.533,
+     "t1": 73.867
+    },
+    {
+     "w": "bırakmak.",
+     "t0": 73.867,
+     "t1": 74.293
+    }
+   ],
+   "duyulan": "Yaygın hata şu. Hardly 'yi başa alıp, hedi yerinde bırakmak."
+  },
+  {
+   "id": "s14",
+   "dil": "tr",
+   "metin": "Scarcely de aynı kalıpla kullanılır. No sooner ise when yerine than alır.",
+   "t0": 74.777,
+   "t1": 79.962,
+   "kelimeler": [
+    {
+     "w": "SKS",
+     "t0": 74.777,
+     "t1": 75.351
+    },
+    {
+     "w": "leade",
+     "t0": 75.351,
+     "t1": 75.777
+    },
+    {
+     "w": "aynı",
+     "t0": 75.777,
+     "t1": 76.036
+    },
+    {
+     "w": "kalıpla",
+     "t0": 76.036,
+     "t1": 76.407
+    },
+    {
+     "w": "kullanılır.",
+     "t0": 76.407,
+     "t1": 76.999
+    },
+    {
+     "w": "No",
+     "t0": 77.258,
+     "t1": 77.518
+    },
+    {
+     "w": "sooner",
+     "t0": 77.518,
+     "t1": 77.833
+    },
+    {
+     "w": "ise",
+     "t0": 77.833,
+     "t1": 78.184
+    },
+    {
+     "w": "WAN",
+     "t0": 78.184,
+     "t1": 78.777
+    },
+    {
+     "w": "yerine",
+     "t0": 78.777,
+     "t1": 79.166
+    },
+    {
+     "w": "dan",
+     "t0": 79.166,
+     "t1": 79.462
+    },
+    {
+     "w": "alır.",
+     "t0": 79.462,
+     "t1": 79.796
+    }
+   ],
+   "duyulan": "SKS leade aynı kalıpla kullanılır. No sooner ise WAN yerine dan alır."
+  },
+  {
+   "id": "s15",
+   "dil": "en",
+   "metin": "No sooner had I opened the booklet than the alarm went off.",
+   "t0": 80.562,
+   "t1": 83.84,
+   "kelimeler": [
+    {
+     "w": "No",
+     "t0": 80.562,
+     "t1": 80.747
+    },
+    {
+     "w": "sooner",
+     "t0": 80.747,
+     "t1": 81.099
+    },
+    {
+     "w": "had",
+     "t0": 81.099,
+     "t1": 81.321
+    },
+    {
+     "w": "I",
+     "t0": 81.321,
+     "t1": 81.451
+    },
+    {
+     "w": "opened",
+     "t0": 81.451,
+     "t1": 81.71
+    },
+    {
+     "w": "the",
+     "t0": 81.71,
+     "t1": 81.895
+    },
+    {
+     "w": "booklet",
+     "t0": 81.895,
+     "t1": 82.247
+    },
+    {
+     "w": "than",
+     "t0": 82.247,
+     "t1": 82.636
+    },
+    {
+     "w": "the",
+     "t0": 82.636,
+     "t1": 82.747
+    },
+    {
+     "w": "alarm",
+     "t0": 82.747,
+     "t1": 83.118
+    },
+    {
+     "w": "went",
+     "t0": 83.118,
+     "t1": 83.358
+    },
+    {
+     "w": "off.",
+     "t0": 83.358,
+     "t1": 83.655
+    }
+   ],
+   "duyulan": "No sooner had I opened the booklet than the alarm went off."
+  },
+  {
+   "id": "s16",
+   "dil": "tr",
+   "metin": "Sıra sende. Boşluğa when mi, than mı?",
+   "t0": 84.14,
+   "t1": 87.343,
+   "kelimeler": [
+    {
+     "w": "Sıra",
+     "t0": 84.14,
+     "t1": 84.399
+    },
+    {
+     "w": "sende.",
+     "t0": 84.399,
+     "t1": 84.899
+    },
+    {
+     "w": "Boşluğa",
+     "t0": 85.214,
+     "t1": 85.714
+    },
+    {
+     "w": "uven",
+     "t0": 85.714,
+     "t1": 86.27
+    },
+    {
+     "w": "mi,",
+     "t0": 86.27,
+     "t1": 86.473
+    },
+    {
+     "w": "den",
+     "t0": 86.788,
+     "t1": 86.918
+    },
+    {
+     "w": "mi?",
+     "t0": 86.918,
+     "t1": 87.159
+    }
+   ],
+   "duyulan": "Sıra sende. Boşluğa uven mi, den mi?"
+  },
+  {
+   "id": "s17",
+   "dil": "en",
+   "metin": "No sooner had the bell rung, blank, the students left.",
+   "t0": 90.343,
+   "t1": 94.09,
+   "kelimeler": [
+    {
+     "w": "No",
+     "t0": 90.343,
+     "t1": 90.491
+    },
+    {
+     "w": "sooner",
+     "t0": 90.491,
+     "t1": 90.824
+    },
+    {
+     "w": "had",
+     "t0": 90.824,
+     "t1": 91.121
+    },
+    {
+     "w": "the",
+     "t0": 91.121,
+     "t1": 91.287
+    },
+    {
+     "w": "bell",
+     "t0": 91.287,
+     "t1": 91.528
+    },
+    {
+     "w": "rung,",
+     "t0": 91.528,
+     "t1": 91.973
+    },
+    {
+     "w": "blank",
+     "t0": 92.287,
+     "t1": 92.639
+    },
+    {
+     "w": "the",
+     "t0": 92.639,
+     "t1": 93.047
+    },
+    {
+     "w": "students",
+     "t0": 93.047,
+     "t1": 93.473
+    },
+    {
+     "w": "left.",
+     "t0": 93.473,
+     "t1": 93.88
+    }
+   ],
+   "duyulan": "No sooner had the bell rung, blank the students left."
+  },
+  {
+   "id": "s18",
+   "dil": "tr",
+   "metin": "Than. Çünkü no sooner her zaman than ile kullanılır.",
+   "t0": 94.69,
+   "t1": 98.552,
+   "kelimeler": [
+    {
+     "w": "Çünkü",
+     "t0": 94.69,
+     "t1": 95.709
+    },
+    {
+     "w": "ne",
+     "t0": 95.709,
+     "t1": 96.042
+    },
+    {
+     "w": "olsun,",
+     "t0": 96.042,
+     "t1": 96.283
+    },
+    {
+     "w": "her",
+     "t0": 96.486,
+     "t1": 96.764
+    },
+    {
+     "w": "zaman",
+     "t0": 96.764,
+     "t1": 97.246
+    },
+    {
+     "w": "den",
+     "t0": 97.246,
+     "t1": 97.616
+    },
+    {
+     "w": "ile",
+     "t0": 97.616,
+     "t1": 97.82
+    },
+    {
+     "w": "kullanılır.",
+     "t0": 97.82,
+     "t1": 98.375
+    }
+   ],
+   "duyulan": "Çünkü ne olsun, her zaman den ile kullanılır."
+  },
+  {
+   "id": "s19",
+   "dil": "tr",
+   "metin": "Şimdi kendin kur, hardly ile başla: Eve daha yeni girmiştim ki elektrikler kesildi.",
+   "t0": 101.552,
+   "t1": 107.127,
+   "kelimeler": [
+    {
+     "w": "Şimdi",
+     "t0": 101.552,
+     "t1": 101.774
+    },
+    {
+     "w": "kendin",
+     "t0": 101.774,
+     "t1": 102.2
+    },
+    {
+     "w": "kur",
+     "t0": 102.2,
+     "t1": 102.404
+    },
+    {
+     "w": "Hardly",
+     "t0": 102.404,
+     "t1": 103.052
+    },
+    {
+     "w": "ile",
+     "t0": 103.052,
+     "t1": 103.2
+    },
+    {
+     "w": "başla",
+     "t0": 103.2,
+     "t1": 103.608
+    },
+    {
+     "w": "eve",
+     "t0": 103.608,
+     "t1": 104.237
+    },
+    {
+     "w": "daha",
+     "t0": 104.237,
+     "t1": 104.515
+    },
+    {
+     "w": "yeni",
+     "t0": 104.515,
+     "t1": 104.811
+    },
+    {
+     "w": "girmiştim",
+     "t0": 104.811,
+     "t1": 105.385
+    },
+    {
+     "w": "ki",
+     "t0": 105.385,
+     "t1": 105.608
+    },
+    {
+     "w": "elektrikler",
+     "t0": 105.608,
+     "t1": 106.459
+    },
+    {
+     "w": "kesildi.",
+     "t0": 106.459,
+     "t1": 106.959
+    }
+   ],
+   "duyulan": "Şimdi kendin kur Hardly ile başla eve daha yeni girmiştim ki elektrikler kesildi."
+  },
+  {
+   "id": "s20",
+   "dil": "en",
+   "metin": "Hardly had I got home when the power went out.",
+   "t0": 107.427,
+   "t1": 110.259,
+   "kelimeler": [
+    {
+     "w": "Hardly",
+     "t0": 107.427,
+     "t1": 108.02
+    },
+    {
+     "w": "had",
+     "t0": 108.02,
+     "t1": 108.223
+    },
+    {
+     "w": "I",
+     "t0": 108.223,
+     "t1": 108.334
+    },
+    {
+     "w": "got",
+     "t0": 108.334,
+     "t1": 108.52
+    },
+    {
+     "w": "home",
+     "t0": 108.52,
+     "t1": 108.834
+    },
+    {
+     "w": "when",
+     "t0": 108.834,
+     "t1": 109.279
+    },
+    {
+     "w": "the",
+     "t0": 109.279,
+     "t1": 109.408
+    },
+    {
+     "w": "power",
+     "t0": 109.408,
+     "t1": 109.705
+    },
+    {
+     "w": "went",
+     "t0": 109.705,
+     "t1": 109.908
+    },
+    {
+     "w": "out.",
+     "t0": 109.908,
+     "t1": 110.094
+    }
+   ],
+   "duyulan": "Hardly had I got home when the power went out."
+  },
+  {
+   "id": "s21",
+   "dil": "tr",
+   "metin": "Had öznenin önünde, ikinci olay düz geçmiş zamanda.",
+   "t0": 110.859,
+   "t1": 114.08,
+   "kelimeler": [
+    {
+     "w": "HED",
+     "t0": 110.859,
+     "t1": 111.081
+    },
+    {
+     "w": "Özlenin",
+     "t0": 111.081,
+     "t1": 111.544
+    },
+    {
+     "w": "Önünde",
+     "t0": 111.544,
+     "t1": 111.97
+    },
+    {
+     "w": "İkinci",
+     "t0": 111.97,
+     "t1": 112.618
+    },
+    {
+     "w": "Olay",
+     "t0": 112.618,
+     "t1": 112.915
+    },
+    {
+     "w": "Düzgeçmiş",
+     "t0": 112.915,
+     "t1": 113.433
+    },
+    {
+     "w": "Samanda",
+     "t0": 113.433,
+     "t1": 113.896
+    }
+   ],
+   "duyulan": "HED Özlenin Önünde İkinci Olay Düzgeçmiş Samanda"
+  },
+  {
+   "id": "s22",
+   "dil": "tr",
+   "metin": "Özetle: iki çeviri de doğru. Konuşurken normal sıra daha doğal.",
+   "t0": 114.38,
+   "t1": 118.659,
+   "kelimeler": [
+    {
+     "w": "Lözetle",
+     "t0": 114.38,
+     "t1": 114.973
+    },
+    {
+     "w": "iki",
+     "t0": 114.973,
+     "t1": 115.361
+    },
+    {
+     "w": "çeviri",
+     "t0": 115.361,
+     "t1": 115.75
+    },
+    {
+     "w": "de",
+     "t0": 115.75,
+     "t1": 115.88
+    },
+    {
+     "w": "doğru.",
+     "t0": 115.88,
+     "t1": 116.158
+    },
+    {
+     "w": "Konuşurken",
+     "t0": 116.547,
+     "t1": 117.102
+    },
+    {
+     "w": "normal",
+     "t0": 117.102,
+     "t1": 117.436
+    },
+    {
+     "w": "sıra",
+     "t0": 117.436,
+     "t1": 117.88
+    },
+    {
+     "w": "daha",
+     "t0": 117.88,
+     "t1": 118.121
+    },
+    {
+     "w": "doğal.",
+     "t0": 118.121,
+     "t1": 118.491
+    }
+   ],
+   "duyulan": "Lözetle iki çeviri de doğru. Konuşurken normal sıra daha doğal."
+  },
+  {
+   "id": "s23",
+   "dil": "tr",
+   "metin": "Yazıda ve sınavda devrik sırayı tanı: hardly başta, had öznenin önünde.",
+   "t0": 118.959,
+   "t1": 124.715,
+   "kelimeler": [
+    {
+     "w": "Yazıda",
+     "t0": 118.959,
+     "t1": 119.792
+    },
+    {
+     "w": "ve",
+     "t0": 119.792,
+     "t1": 119.922
+    },
+    {
+     "w": "sınavda",
+     "t0": 119.922,
+     "t1": 120.44
+    },
+    {
+     "w": "devrik",
+     "t0": 120.44,
+     "t1": 120.885
+    },
+    {
+     "w": "sırayı",
+     "t0": 120.885,
+     "t1": 121.292
+    },
+    {
+     "w": "tanı.",
+     "t0": 121.292,
+     "t1": 121.774
+    },
+    {
+     "w": "Hardli",
+     "t0": 121.903,
+     "t1": 122.385
+    },
+    {
+     "w": "Başta,",
+     "t0": 122.385,
+     "t1": 122.792
+    },
+    {
+     "w": "HED",
+     "t0": 123.089,
+     "t1": 123.44
+    },
+    {
+     "w": "Öznenin",
+     "t0": 123.44,
+     "t1": 124.163
+    },
+    {
+     "w": "Önünde.",
+     "t0": 124.163,
+     "t1": 124.496
+    }
+   ],
+   "duyulan": "Yazıda ve sınavda devrik sırayı tanı. Hardli Başta, HED Öznenin Önünde."
+  }
+ ],
+ "uyarilar": []
+}
