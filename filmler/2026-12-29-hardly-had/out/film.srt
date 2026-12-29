@@ -1,0 +1,159 @@
+1
+00:00:00,200 --> 00:00:02,326
+Kitapçığı daha yeni açmıştım ki alarm
+
+2
+00:00:02,326 --> 00:00:04,451
+çaldı. İki çeviri de doğru. Peki
+
+3
+00:00:04,451 --> 00:00:05,160
+fark ne?
+
+4
+00:00:05,310 --> 00:00:08,691
+Deneme sınavı başlıyor. Elif kitapçığı açıyor
+
+5
+00:00:08,691 --> 00:00:09,255
+ve…
+
+6
+00:00:10,055 --> 00:00:11,758
+I'd hardly opened the booklet when
+
+7
+00:00:11,758 --> 00:00:12,893
+the alarm went off.
+
+8
+00:00:13,043 --> 00:00:14,670
+Hardly had I opened the booklet
+
+9
+00:00:14,670 --> 00:00:16,025
+when the alarm went off.
+
+10
+00:00:16,275 --> 00:00:19,148
+Kitapçığı açmakla alarm arasında ne kadar
+
+11
+00:00:19,148 --> 00:00:20,106
+zaman geçmiş?
+
+12
+00:00:22,106 --> 00:00:25,467
+Neredeyse hiç. Alarm, kitapçık açılır açılmaz
+
+13
+00:00:25,467 --> 00:00:26,027
+çaldı.
+
+14
+00:00:26,277 --> 00:00:28,693
+Parçalara bakalım. Önce olan iş had
+
+15
+00:00:28,693 --> 00:00:30,304
+ile kurulur: had opened.
+
+16
+00:00:30,454 --> 00:00:33,272
+Sonra olan iş düz geçmiş zamanla
+
+17
+00:00:33,272 --> 00:00:34,681
+gelir: went off.
+
+18
+00:00:34,831 --> 00:00:37,666
+Kural şu: hardly başa geçince had
+
+19
+00:00:37,666 --> 00:00:39,083
+öznenin önüne geçer.
+
+20
+00:00:39,333 --> 00:00:42,334
+Devrik cümle daha vurgulu ve daha
+
+21
+00:00:42,334 --> 00:00:45,335
+resmî. Özne değişse de had değişmez.
+
+22
+00:00:45,585 --> 00:00:48,019
+Yaygın hata şu: hardly'yi başa alıp
+
+23
+00:00:48,019 --> 00:00:49,236
+had'i yerinde bırakmak.
+
+24
+00:00:49,486 --> 00:00:52,344
+Scarcely de aynı kalıptır. No sooner
+
+25
+00:00:52,344 --> 00:00:53,773
+ise than alır.
+
+26
+00:00:53,923 --> 00:00:55,462
+No sooner had I opened the
+
+27
+00:00:55,462 --> 00:00:57,000
+booklet than the alarm went off.
+
+28
+00:00:57,250 --> 00:01:00,129
+Sıra sende: when mi, than mı?
+
+29
+00:01:00,279 --> 00:01:02,392
+No sooner had the bell rung,
+
+30
+00:01:02,392 --> 00:01:03,800
+blank, the students left.
+
+31
+00:01:05,800 --> 00:01:08,916
+Than, çünkü no sooner hep than
+
+32
+00:01:08,916 --> 00:01:09,435
+alır.
+
+33
+00:01:09,685 --> 00:01:12,556
+Şimdi sen kur: Eve daha yeni
+
+34
+00:01:12,556 --> 00:01:14,470
+girmiştim ki elektrikler kesildi.
+
+35
+00:01:16,470 --> 00:01:18,075
+Hardly had I got home when
+
+36
+00:01:18,075 --> 00:01:19,145
+the power went out.
+
+37
+00:01:19,395 --> 00:01:21,666
+Had öznenin önünde, ikinci olay düz
+
+38
+00:01:21,666 --> 00:01:22,423
+geçmiş zamanda.
+
+39
+00:01:22,723 --> 00:01:25,990
+Sınavda devrik sırayı tanı: hardly başta,
+
+40
+00:01:25,990 --> 00:01:27,624
+had öznenin önünde.
