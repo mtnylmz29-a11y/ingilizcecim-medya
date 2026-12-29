@@ -1956,7 +1956,8 @@
     "uygulama": "Yazılar ~1.6x büyütüldü, kartlar ve altyazı dolduruldu; s17/s24 sese geri; s22 yeniden üretildi; locking okunuşu düzeltildi; yeniden render (mp4 sha değişti)."
    }
   ],
-  "onay": "otomatik (Denetmen, 2026-12-28T19:56+03:00)"
+  "onay": "otomatik (Denetmen, 2026-12-28T19:56+03:00)",
+  "yedek_sira": 7
  },
  {
   "id": "2026-12-29-gonderi",
@@ -1981,7 +1982,7 @@
   ],
   "senaryo": "veri/senaryolar/2026-12-29.md",
   "onerilen_dilim": "20:30",
-  "durum": "onaylandi",
+  "durum": "yayinlandi",
   "uretim_notu": "Stil sıradaki midcentury-toon (stiller[6], son 10'da yok); lemo demo motoru (toon.js/chars.js/icons.js) 1080x1920'ye uyarlandı: madalyon iris, renk bloğu silme, büyüteç çağrıları, ikilerde kayan ADIM başlıkları; Elif (hardal kazak) sınav salonunda (turkuaz) ve akşam masasında (hardal), görevli silüeti. Senaryonun 7 adımı var. Süre: tam metin Kore sesiyle 128 sn çıktı; 89,6 sn için s10, s12, s22 yalnızca ekranda (telefon/dizüstü 'normal sıra/devrik' etiketi, 'Hardly had she…' kartı, özet kartı), s06/s08/s09/s11/s14/s16/s18/s19/s23 kısaltıldı, tempo 1.15, donma beklemeleri 2.0 sn + geri sayım; s21 gerekçe seste. Whisper notları (dinleyerek kontrol edin): s08 'went off'u 'Uen tov', s18 'no sooner'ı 'ne o sunur', s09 'Kural'ı doğru duydu; s02/s05 'kitapçığı'nı 'kitapçıya/kitapçı' duydu. ses_kontrol temiz (20 satır), -13,9 LUFS, 20,8 MB, fon lofi -26 dB. Yazılar büyük (İngilizce satırlar 50–66 px, etiketler 32–44 px, altyazı 54 px). Bilgi British Council + Oxford ile doğrulandı (genelleme yok: 'had ile kurulur', 'no sooner hep than').",
   "onay": "otomatik (Denetmen, 2026-12-29 13:08 (TSİ))",
   "denetim": {
@@ -1990,6 +1991,9 @@
    "zaman": "2026-12-29 13:08 (TSİ)",
    "notlar": "1. tur. 23 kare + kapak incelendi. Senaryonun 7 adımı var (açılış iki çeviri, sınav/akşam sahnesi, soru+donma, ADIM 1 parçalar+kalıp, ADIM 2-3 değişim: normal/devrik, özne, yaygın hata, scarcely/no sooner, ADIM 4 iki kontrol sorusu, özet+açılışa dönüş). Süre için yapılan kısaltmalar (s10/s12/s22 ekranda) anlamı bozmuyor. Bilgi British Council + Oxford ile doğru; 'had ile kurulur' kalıp olarak veriliyor, 'no sooner hep than' Oxford'daki 'always'a dayanıyor. Stil midcentury-toon sıradaki (stiller[6]), son 10 videoda yok; görüntü posterle uyumlu (düz renk, madalyon ADIM başlıkları, büyüteç, yıldız işaretleri, Elif 15+). Renk kodu tutarlı, Türkçe harfler düzgün, yazılar okunaklı, altyazı güvenli alanda. ses_kontrol temiz, lofi -26 dB. 1080x1920, 89,6 sn, 20,8 MB; kapak dolu, başlık ortadaki 1080x1350 alanda. Küçük notlar (DUZELT değil): açılışta alarm zili 'yeni'nin i noktasına değiyor; Whisper s03'te 'opened'ı 'open', s14/s18'de 'no sooner'ı 'Nol sunur/ne o sunur' duydu — yayın öncesi bir kez dinlenmesi önerilir (bu oturumda Whisper modeli indirilemedi)."
   },
-  "yayin_plani": "2026-12-29"
+  "yayin_plani": "2026-12-29",
+  "media_id": "18114158969567164",
+  "permalink": "https://www.instagram.com/reel/DhinYkEBa9I/",
+  "yayin_saati": "2026-12-29 20:29"
  }
 ]
