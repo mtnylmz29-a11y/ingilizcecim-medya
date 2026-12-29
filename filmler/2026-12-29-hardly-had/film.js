@@ -111,7 +111,7 @@ function chip(ctx, str, x, y, col, o = {}) {
   if (o.glow) { ctx.save(); ctx.globalAlpha = o.glow; shape(ctx, rrect(x - 12, y - 12, w + 24, h + 24, 20), { fill: G.deg, line: 0, seed: 50, grain: 0.1, off: [0, 0] }); ctx.restore(); }
   shape(ctx, rrect(x, y, w, h, 16), { fill: col, line: 4, seed: o.seed || 60, grain: 0.25, breaks: 0.1 });
   text(ctx, str, x + w / 2, y + h * 0.68, { font, fill: o.tc || PAL.white, align: 'center', plate: ink0, off: [3, 3] });
-  if (o.label) text(ctx, o.label, x + w / 2, y + h + 38, { font: '600 26px Jost', fill: ink0, align: 'center', alpha: o.la ?? 1 });
+  if (o.label) text(ctx, o.label, x + w / 2, y + h + 42, { font: '600 32px Jost', fill: ink0, align: 'center', alpha: o.la ?? 1 });
   ctx.restore();
   return { w, h };
 }
@@ -244,9 +244,9 @@ function sOpen(ctx, t, s) {
   cards.forEach((c, i) => {
     const k = pop(t, c.t); if (k <= 0) return;
     ctx.save(); ctx.translate(540, c.y + 110); ctx.scale(k, k); ctx.translate(-540, -(c.y + 110));
-    card(ctx, 70, c.y, 860, 220, { seed: 310 + i });
-    tick(ctx, 120, c.y + 40, 0.8, seg(t, c.t + 0.3, c.t + 0.5));
-    rich(ctx, c.words, 520, c.y + 92, 740, 46);
+    card(ctx, 50, c.y, 920, 250, { seed: 310 + i });
+    tick(ctx, 100, c.y + 40, 0.9, seg(t, c.t + 0.3, c.t + 0.5));
+    rich(ctx, c.words, 520, c.y + 104, 860, 50);
     ctx.restore();
   });
   const kq = pop(t, wordAt('s01', 'Peki'));
@@ -335,12 +335,13 @@ function sDesk(ctx, t, s) {
   if (!phase2) waveBubble(ctx, 560, 470, t, pop(t, T0('s03') - 0.1));
   // replik kartları (altta)
   const k1 = pop(t, T0('s03')), k2 = pop(t, T0('s04'));
-  if (k1 > 0) { ctx.save(); ctx.globalAlpha = phase2 ? 0.55 : 1;
-    card(ctx, 50, 1250, 940, 150, { seed: 370 }); text(ctx, 'SESLİ MESAJ', 90, 1290, { font: '600 22px Jost', fill: G.v3, track: 4 });
-    rich(ctx, S1("I'd hardly opened the booklet when the alarm went off.", { hardly: G.adv, "i'd": G.had }), 520, 1340, 860, 36); ctx.restore(); }
-  if (k2 > 0) { ctx.save(); ctx.translate(520, 1060); ctx.scale(k2, k2); ctx.translate(-520, -1060);
-    card(ctx, 50, 990, 940, 160, { seed: 371, fill: PAL.white }); text(ctx, 'ÖDEV', 90, 1030, { font: '600 22px Jost', fill: G.had, track: 4 });
-    rich(ctx, S1('Hardly had I opened the booklet when the alarm went off.', { hardly: G.adv, had: G.had }), 520, 1082, 860, 38); ctx.restore(); }
+  if (k1 > 0) { const yy = lerp(990, 1215, tw), px = lerp(50, 38, tw), hh = lerp(210, 170, tw); ctx.save(); ctx.globalAlpha = phase2 ? 0.7 : 1;
+    ctx.translate(520, yy + hh / 2); ctx.scale(k1, k1); ctx.translate(-520, -(yy + hh / 2));
+    card(ctx, 50, yy, 940, hh, { seed: 370 }); text(ctx, 'SESLİ MESAJ · günlük dil', 90, yy + 44, { font: '600 30px Jost', fill: G.v3, track: 3 });
+    rich(ctx, S1("I'd hardly opened the booklet when the alarm went off.", { hardly: G.adv, "i'd": G.had }), 520, yy + 44 + px * 1.3, 860, px); ctx.restore(); }
+  if (k2 > 0) { ctx.save(); ctx.translate(520, 1090); ctx.scale(k2, k2); ctx.translate(-520, -1090);
+    card(ctx, 50, 975, 940, 225, { seed: 371, fill: PAL.white }); text(ctx, 'ÖDEV · resmî yazı', 90, 1020, { font: '600 30px Jost', fill: G.had, track: 3 });
+    rich(ctx, S1('Hardly had I opened the booklet when the alarm went off.', { hardly: G.adv, had: G.had }), 520, 1085, 880, 52); ctx.restore(); }
   return { focus: [540, 900] };
 }
 
@@ -356,8 +357,8 @@ function sQ(ctx, t, s) {
   const ka = pop(t, s.t0 + 0.3), kb = pop(t, s.t0 + 0.55);
   ctx.save(); ctx.translate(290, 650); ctx.scale(ka, ka); clockFace(ctx, 0, 0, 125, 10, 0); ctx.restore();
   ctx.save(); ctx.translate(750, 650); ctx.scale(kb, kb); clockFace(ctx, 0, 0, 125, 10, 0); ctx.restore();
-  if (ka > 0.5) { text(ctx, 'kitapçık açıldı', 290, 830, { font: '600 36px Jost', fill: ink0, align: 'center' }); }
-  if (kb > 0.5) { bell(ctx, 750, 545, 26, false, t); text(ctx, 'alarm çaldı', 750, 830, { font: '600 36px Jost', fill: ink0, align: 'center' }); }
+  if (ka > 0.5) { text(ctx, 'kitapçık açıldı', 290, 832, { font: '600 42px Jost', fill: ink0, align: 'center' }); }
+  if (kb > 0.5) { bell(ctx, 750, 545, 26, false, t); text(ctx, 'alarm çaldı', 750, 832, { font: '600 42px Jost', fill: ink0, align: 'center' }); }
   if (!both) { // soru işaretleri saatlerin üstünde, donma
     if (t > T1('s05')) countdown(ctx, t, T1('s05') + 0.05, 520, FY_Q + 90);
     if (ka > 0.9) text(ctx, '?', 520, 690, { font: '120px Slab', fill: G.adv, align: 'center', plate: ink0, off: [5, 5] });
@@ -384,27 +385,27 @@ function layoutChips(ctx, items, x0, y0, maxW, px, gapY = 150) {
 function sSt1(ctx, t, s) {
   const col = Z.cream; bg(ctx, col); room(ctx, Z.sand, 1290, 3);
   stepHeader(ctx, t, s, 1, 'Parçalara ayır');
-  const P = layoutChips(ctx, PARTS, 70, 500, 900, 50, 140);
-  PARTS.forEach((p, i) => { const k = pop(t, s.t0 + 0.5 + i * 0.22); chip(ctx, p[0], P[i].x, P[i].y, p[1], { px: 50, k, seed: 60 + i, label: p[2], la: clamp((t - s.t0 - 0.9 - i * 0.22) * 3) }); });
+  const P = layoutChips(ctx, PARTS, 60, 480, 900, 60, 175);
+  PARTS.forEach((p, i) => { const k = pop(t, s.t0 + 0.5 + i * 0.22); chip(ctx, p[0], P[i].x, P[i].y, p[1], { px: 60, k, seed: 60 + i, label: p[2], la: clamp((t - s.t0 - 0.9 - i * 0.22) * 3) }); });
   // önce / sonra oku
   const tA = wordAt('s07', 'had', 1), tB = wordAt('s08', 'went');
   const pa = P[3], pb = P[6];
-  if (t > tA - 0.2) { tag(ctx, t, tA - 0.2, '1 önce', pa.x + pa.w - 60, pa.y - 74, { px: 28, star: G.v3 }); }
-  if (t > tB - 0.2) { arrow(ctx, [pa.x + pa.w * 0.8, pa.y + 125], [pb.x + pb.w + 40, pb.y + 30], { u: eo(seg(t, tB - 0.3, tB + 0.3)), bend: -0.3, fill: G.ev2, w: 7, dashedShaft: true }); tag(ctx, t, tB, '2 sonra', pb.x + pb.w + 80, pb.y + 4, { px: 28, star: G.ev2 }); }
+  if (t > tA - 0.2) { tag(ctx, t, tA - 0.2, '1 önce', pa.x + pa.w - 90, pa.y - 84, { px: 34, star: G.v3 }); }
+  if (t > tB - 0.2) { arrow(ctx, [pa.x + pa.w * 0.8, pa.y + 140], [pb.x + pb.w + 30, pb.y + 40], { u: eo(seg(t, tB - 0.3, tB + 0.3)), bend: -0.3, fill: G.ev2, w: 7, dashedShaft: true }); tag(ctx, t, tB, '2 sonra', pb.x + pb.w + 60, pb.y + 10, { px: 34, star: G.ev2 }); }
   // when vurgusu
-  const tW = wordAt('s08', 'when');
-  if (t > tW && t < tW + 0.8) { const pw = P[5]; ink(ctx, ellipse(pw.x + pw.w / 2, pw.y + 37, pw.w * 0.75, 62, 40), 5, { closed: true, color: G.conj, seed: 77 }); }
+  const tW = T1('s08') + 0.1;
+  if (t > tW && t < tW + 0.8) { const pw = P[5]; ink(ctx, ellipse(pw.x + pw.w / 2, pw.y + 45, pw.w * 0.75, 72, 40), 5, { closed: true, color: G.conj, seed: 77 }); }
   // kural: hardly başa → had öznenin önüne
   const tR = T0('s09');
   if (t > tR) {
     const k = pop(t, tR + 0.2);
-    ctx.save(); ctx.translate(520, 1090); ctx.scale(k, k); ctx.translate(-520, -1090);
-    card(ctx, 50, 960, 940, 270, { seed: 390 });
-    text(ctx, 'KALIP', 90, 1005, { font: '600 24px Jost', fill: ink0, track: 6 });
+    ctx.save(); ctx.translate(520, 1130); ctx.scale(k, k); ctx.translate(-520, -1130);
+    card(ctx, 40, 1000, 960, 280, { seed: 390 });
+    text(ctx, 'KALIP', 80, 1045, { font: '600 30px Jost', fill: ink0, track: 6 });
     const segs = [['Hardly', G.adv], ['+', null], ['had', G.had], ['+', null], ['özne', G.subj], ['+', null], ['fiilin 3. hâli', G.v3]];
-    let x = 90; const y = 1030;
+    let x = 70; const y = 1062;
     for (const [w, c] of segs) { if (c) { const ww = chipW(ctx, w, 38); chip(ctx, w, x, y, c, { px: 38 }); x += ww + 10; } else { text(ctx, '+', x + 6, y + 42, { font: '700 40px Jost', fill: ink0 }); x += 40; } }
-    x = 90; const y2 = 1130;
+    x = 70; const y2 = 1170;
     for (const [w, c] of [['… when', G.conj], ['+', null], ['özne + geçmiş zaman', G.ev2]]) { if (c) { const ww = chipW(ctx, w, 38); chip(ctx, w, x, y2, c, { px: 38 }); x += ww + 10; } else { text(ctx, '+', x + 6, y2 + 42, { font: '700 40px Jost', fill: ink0 }); x += 40; } }
     ctx.restore();
     // had'in özneden önce geldiğini gösteren el
@@ -420,7 +421,7 @@ function sSt2(ctx, t, s) {
   stepHeader(ctx, t, s, 2, 'Sıra değişir');
   const tSw = s.t0 + 0.8, k = eio(seg(t, tSw - 0.1, tSw + 0.7));
   // dört parça: I · had · hardly · opened the booklet  →  Hardly · had · I · opened the booklet
-  const px = 54, y = 520;
+  const px = 66, y = 500;
   const wI = chipW(ctx, 'I', px), wHad = chipW(ctx, 'had', px), wHar = chipW(ctx, 'hardly', px), wHarC = chipW(ctx, 'Hardly', px), wOp = chipW(ctx, 'opened', px), g = 18;
   const x0 = 80;
   const A = { I: x0, had: x0 + wI + g, hardly: x0 + wI + wHad + 2 * g, op: x0 + wI + wHad + wHar + 3 * g };
@@ -437,20 +438,25 @@ function sSt2(ctx, t, s) {
   chip(ctx, subj, xI, yI, G.subj, { px, glow: Math.max(subjGlow, 0) });
   const opX = k < 1 ? lerp(A.op, Bp.op, k) : Bp.I + chipW(ctx, subj, px) + g;
   chip(ctx, 'opened', opX, y, G.v3, { px });
-  chip(ctx, 'the booklet', x0 + 140, y + 130, G.obj, { px: 44 });
-  text(ctx, '… when the alarm went off.', x0 + 140 + chipW(ctx, 'the booklet', 44) + 16, y + 180, { font: '600 40px Jost', fill: G.ev2 });
+  chip(ctx, 'the booklet', x0, y + 170, G.obj, { px: 52 });
+  text(ctx, '… when the alarm went off.', x0 + chipW(ctx, 'the booklet', 52) + 16, y + 228, { font: '600 46px Jost', fill: G.ev2 });
   // etiketler
-  tag(ctx, t, s.t0 + 0.5, k < 0.5 ? 'normal sıra · konuşmada daha sık' : 'devrik · yazıda, resmî dilde daha sık', 540, 820, { align: 'center', px: 36, star: k < 0.5 ? G.v3 : G.had, maxW: 820 });
+  tag(ctx, t, s.t0 + 0.5, k < 0.5 ? 'normal sıra · konuşmada daha sık' : 'devrik · yazıda, resmî dilde daha sık', 520, 840, { align: 'center', px: 42, star: k < 0.5 ? G.v3 : G.had, maxW: 820 });
   // vurgulu + resmî rozetler
   const tv = wordAt('s11', 'vurgulu');
-  if (t > tv) { tag(ctx, t, tv, 'vurgulu', 140, 960, { px: 36, star: G.adv }); tag(ctx, t, wordAt('s11', 'resmî'), 'resmî', 560, 960, { px: 36, star: G.had }); }
+  if (t > tv) { tag(ctx, t, tv, 'vurgulu', 120, 960, { px: 42, star: G.adv }); tag(ctx, t, wordAt('s11', 'resmî'), 'resmî', 560, 960, { px: 42, star: G.had }); }
   // s12 tam cümle
   const tC = wordAt('s11', 'değişmez') + 0.3;
   if (t > tC) { const kk = pop(t, tC); ctx.save(); ctx.translate(520, 1160); ctx.scale(kk, kk); ctx.translate(-520, -1160);
-    card(ctx, 50, 1080, 940, 170, { seed: 400, fill: PAL.white });
-    rich(ctx, S1('Hardly had she opened the booklet when the alarm went off.', { hardly: G.adv, had: G.had, she: G.subj }), 520, 1152, 860, 40); ctx.restore(); }
+    card(ctx, 40, 1080, 960, 200, { seed: 400, fill: PAL.white });
+    rich(ctx, S1('Hardly had she opened the booklet when the alarm went off.', { hardly: G.adv, had: G.had, she: G.subj }), 520, 1160, 880, 50); ctx.restore(); }
+  else { // iki an: telefon (sesli mesaj) ve dizüstü (ödev); etkin olan büyür
+    const kk = pop(t, s.t0 + 0.6); if (kk > 0) { const aL = k < 0.5 ? 1 : 0.45, aR = k < 0.5 ? 0.45 : 1;
+      ctx.save(); ctx.globalAlpha = aL; icon(ctx, 'phone', 260, 1150, 270 * kk * (0.85 + 0.15 * aL), { main: G.v3, light: tint(G.v3, 0.6) }); text(ctx, 'sesli mesaj', 260, 1285, { font: '600 34px Jost', fill: ink0, align: 'center' }); ctx.restore();
+      ctx.save(); ctx.globalAlpha = aR; ctx.translate(740, 1220); ctx.scale(kk * 0.7, kk * 0.7); laptop(ctx, -160, 0, 320, (c, w, h) => { for (let i = 0; i < 4; i++) ink(c, [[16, 30 + i * 30], [w - 30 - (i % 2) * 60, 30 + i * 30]], 6, { color: i ? PAL.inkSoft : G.adv, taper: false, seed: 410 + i }); }); ctx.restore();
+      ctx.save(); ctx.globalAlpha = aR; text(ctx, 'ödev', 740, 1285, { font: '600 34px Jost', fill: ink0, align: 'center' }); ctx.restore(); } }
   // Elif'in eli sıra değişimini iter
-  if (t > tSw - 0.5 && t < tSw + 1.0) { const u = eo(seg(t, tSw - 0.5, tSw)); drawHand(ctx, lerp(1120, A.op + wOp + 70, u), y + 40, Math.PI, 'flat', -1, 1.6); }
+  if (t > tSw - 0.5 && t < tSw + 1.0) { const u = eo(seg(t, tSw - 0.5, tSw)); drawHand(ctx, lerp(1120, A.op + wOp + 70, u), y + 50, Math.PI, 'flat', -1, 1.7); }
   return { focus: [540, 560] };
 }
 
@@ -459,17 +465,18 @@ function sErr(ctx, t, s) {
   plane(ctx, rect(0, 0, W, 930), tint(Z.tomato, 0.2), { grain: 0.3 });
   plane(ctx, rect(0, 930, W, 990), tint(Z.turq, 0.3), { grain: 0.3 });
   ink(ctx, [[-10, 930], [W + 10, 934]], 7, { seed: 410 });
-  text(ctx, 'YAYGIN HATA', 520, 330, { font: '600 30px Jost', fill: ink0, track: 8, align: 'center' });
+  text(ctx, 'YAYGIN HATA', 520, 360, { font: '62px Slab', fill: ink0, plate: PAL.white, off: [4, 4], align: 'center' });
+  cross(ctx, 520, 450, 1.0, clamp(pop(t, s.t0 + 0.2)));
   const kw = pop(t, s.t0 + 0.3), kr = pop(t, wordAt('s13', 'had') + 0.1);
   const row = (y, words, k, ok) => { if (k <= 0) return; ctx.save(); ctx.translate(520, y + 60); ctx.scale(k, k); ctx.translate(-520, -(y + 60));
     card(ctx, 60, y - 40, 920, 200, { seed: ok ? 411 : 412, fill: PAL.white });
-    let x = 200; for (const [w, c] of words) { chip(ctx, w, x, y, c, { px: 50, sy: 1 }); x += chipW(ctx, w, 50) + 16; }
-    text(ctx, '…', x, y + 52, { font: '700 50px Jost', fill: ink0 });
-    (ok ? tick : cross)(ctx, 130, y + 38, 1.2, clamp(k)); ctx.restore(); };
+    let x = 190; for (const [w, c] of words) { chip(ctx, w, x, y, c, { px: 58, sy: 1 }); x += chipW(ctx, w, 58) + 14; }
+    text(ctx, '…', x, y + 62, { font: '700 58px Jost', fill: ink0 });
+    (ok ? tick : cross)(ctx, 115, y + 44, 1.25, clamp(k)); ctx.restore(); };
   row(560, [['Hardly', G.adv], ['I', G.subj], ['had', G.had], ['opened', G.v3]], kw, false);
-  if (kw > 0.5) { const sw = Math.sin(t * 16) * 4 * (1 - seg(t, s.t0 + 0.4, s.t0 + 1.2)); ink(ctx, [[180 + sw, 640], [880, 640]], 6, { color: G.x, seed: 413, taper: false, alpha: 0.85 }); }
+  if (kw > 0.5) { const sw = Math.sin(t * 16) * 4 * (1 - seg(t, s.t0 + 0.4, s.t0 + 1.2)); ink(ctx, [[180 + sw, 604], [930, 604]], 7, { color: G.x, seed: 413, taper: false, alpha: 0.85 }); }
   row(1170, [['Hardly', G.adv], ['had', G.had], ['I', G.subj], ['opened', G.v3]], kr, true);
-  if (kr > 0) tag(ctx, t, wordAt('s13', 'bırakmak'), 'had öznenin önünde', 540, 1430 - 120, { align: 'center', px: 34, star: G.had });
+  if (kr > 0) tag(ctx, t, wordAt('s13', 'bırakmak'), 'had öznenin önünde', 520, 1290, { align: 'center', px: 44, star: G.had });
   return { focus: [520, 930] };
 }
 
@@ -481,26 +488,26 @@ function sSt3(ctx, t, s) {
   const word = t < tSc ? 'Hardly' : t < tNo ? 'Scarcely' : 'No sooner';
   const flip = Math.max(Math.abs(Math.cos(clamp((t - tSc + 0.15) / 0.3) * Math.PI)) * (t > tSc - 0.15 && t < tSc + 0.15 ? 1 : 1), 0);
   const fl = (tt) => (t > tt - 0.15 && t < tt + 0.15) ? Math.abs(Math.cos(seg(t, tt - 0.15, tt + 0.15) * Math.PI)) : 1;
-  const y = 520, px = 52;
+  const y = 500, px = 62;
   let x = 70; const w1 = chipW(ctx, word, px);
   chip(ctx, word, x, y, G.adv, { px, sy: Math.max(0.05, fl(t < tNo - 0.2 ? tSc : tNo)), label: 'olumsuz zarf', glow: t > tSc - 0.2 && t < tSc + 0.6 || (t > tNo - 0.2 && t < tNo + 0.6) ? 0.7 : 0 });
   x += w1 + 16; chip(ctx, 'had', x, y, G.had, { px }); x += chipW(ctx, 'had', px) + 16; chip(ctx, 'I', x, y, G.subj, { px }); x += chipW(ctx, 'I', px) + 16;
   chip(ctx, 'opened', x, y, G.v3, { px });
   const cj = t < tTh - 0.15 ? 'when' : 'than';
-  const yy = y + 170; let x2 = 70;
-  chip(ctx, 'the booklet', x2, yy, G.obj, { px: 44 }); x2 += chipW(ctx, 'the booklet', 44) + 16;
+  const yy = y + 190; let x2 = 70;
+  chip(ctx, 'the booklet', x2, yy, G.obj, { px: 52 }); x2 += chipW(ctx, 'the booklet', 52) + 16;
   chip(ctx, cj, x2, yy, G.conj, { px, sy: Math.max(0.05, fl(tTh)), glow: t > tNo + 0.1 && t < tTh + 0.8 ? clamp(Math.sin((t - tNo) * 8) * 0.5 + 0.5) : 0, label: 'bağlaç' });
-  x2 += chipW(ctx, cj, px) + 16; text(ctx, 'the alarm went off.', x2, yy + 52, { font: '600 40px Jost', fill: G.ev2 });
+  text(ctx, 'the alarm went off.', 70, yy + 190, { font: '600 48px Jost', fill: G.ev2 });
   // eşleşme tablosu
   const kt = pop(t, tNo - 0.2);
   if (kt > 0) { ctx.save(); ctx.translate(520, 1000); ctx.scale(kt, kt); ctx.translate(-520, -1000);
-    card(ctx, 90, 900, 860, 210, { seed: 420 });
+    card(ctx, 40, 900, 960, 230, { seed: 420 });
     const rows = [['hardly / scarcely', '→ when'], ['no sooner', '→ than']];
-    rows.forEach(([a, b], i) => { text(ctx, a, 140, 980 + i * 82, { font: '700 44px Jost', fill: G.adv, plate: ink0, off: [3, 3] }); text(ctx, b, 620, 980 + i * 82, { font: '700 44px Jost', fill: G.conj, plate: ink0, off: [3, 3] }); });
+    rows.forEach(([a, b], i) => { text(ctx, a, 90, 990 + i * 92, { font: '700 54px Jost', fill: G.adv, plate: ink0, off: [3, 3] }); text(ctx, b, 660, 990 + i * 92, { font: '700 54px Jost', fill: G.conj, plate: ink0, off: [3, 3] }); });
     ctx.restore(); }
-  if (t > T0('s15') - 0.1) { const kk = pop(t, T0('s15') - 0.1); ctx.save(); ctx.translate(520, 1210); ctx.scale(kk, kk); ctx.translate(-520, -1210);
-    card(ctx, 50, 1140, 940, 160, { seed: 421, fill: PAL.white });
-    rich(ctx, S1('No sooner had I opened the booklet than the alarm went off.', { no: G.adv, sooner: G.adv, had: G.had, than: G.conj }), 520, 1206, 860, 38); ctx.restore(); }
+  if (t > T0('s15') - 0.1) { const kk = pop(t, T0('s15') - 0.1); ctx.save(); ctx.translate(520, 1250); ctx.scale(kk, kk); ctx.translate(-520, -1250);
+    card(ctx, 40, 1150, 960, 200, { seed: 421, fill: PAL.white });
+    rich(ctx, S1('No sooner had I opened the booklet than the alarm went off.', { no: G.adv, sooner: G.adv, had: G.had, than: G.conj }), 520, 1228, 880, 48); ctx.restore(); }
   return { focus: [540, 560] };
 }
 
@@ -510,10 +517,10 @@ function sSt4(ctx, t, s) {
   stepHeader(ctx, t, s, 4, 'Sıra sende');
   const k = pop(t, s.t0 + 0.4);
   ctx.save(); ctx.translate(520, 620); ctx.scale(k, k); ctx.translate(-520, -620);
-  card(ctx, 50, 460, 940, 300, { seed: 430, fill: PAL.white });
-  text(ctx, 'SEÇ', 100, 510, { font: '600 26px Jost', fill: ink0, track: 6 });
+  card(ctx, 40, 450, 960, 330, { seed: 430, fill: PAL.white });
+  text(ctx, 'SEÇ', 90, 505, { font: '600 32px Jost', fill: ink0, track: 6 });
   const tAns = T0('s18'), ans = t > tAns;
-  rich(ctx, [{ w: 'No', c: G.adv }, { w: 'sooner', c: G.adv }, { w: 'had', c: G.had }, { w: 'the' }, { w: 'bell' }, { w: 'rung' }, { w: ans ? 'than' : '_____', c: ans ? G.conj : null }, { w: 'the' }, { w: 'students' }, { w: 'left.' }], 520, 600, 860, 50);
+  rich(ctx, [{ w: 'No', c: G.adv }, { w: 'sooner', c: G.adv }, { w: 'had', c: G.had }, { w: 'the' }, { w: 'bell' }, { w: 'rung' }, { w: ans ? 'than' : '_____', c: ans ? G.conj : null }, { w: 'the' }, { w: 'students' }, { w: 'left.' }], 520, 600, 880, 60);
   ctx.restore();
   // seçenekler
   const ko = pop(t, s.t0 + 0.9);
@@ -529,7 +536,7 @@ function sSt4(ctx, t, s) {
     });
   }
   if (!ans && t > T1('s17')) countdown(ctx, t, T1('s17') + 0.05, 520, 1180);
-  if (ans) tag(ctx, t, wordAt('s18', 'Çünkü'), 'no sooner … than', 540, 1080, { align: 'center', px: 44, star: G.conj });
+  if (ans) tag(ctx, t, wordAt('s18', 'Çünkü'), 'no sooner … than', 520, 1060, { align: 'center', px: 52, star: G.conj });
   return { focus: [540, 620] };
 }
 
@@ -539,23 +546,29 @@ function sBuild(ctx, t, s) {
   text(ctx, 'ADIM 4 / 4 · KENDİN KUR', 540, 320, { font: '600 28px Jost', fill: ink0, track: 6, align: 'center' });
   const k = pop(t, s.t0 + 0.3);
   ctx.save(); ctx.translate(520, 500); ctx.scale(k, k); ctx.translate(-520, -500);
-  card(ctx, 50, 380, 940, 250, { seed: 440 });
-  const f = fit(ctx, 'Eve daha yeni girmiştim ki elektrikler kesildi.', '{px}px Slab', 50, 820, 2, 36);
+  card(ctx, 40, 370, 960, 270, { seed: 440 });
+  const f = fit(ctx, 'Eve daha yeni girmiştim ki elektrikler kesildi.', '{px}px Slab', 58, 860, 2, 40);
   f.lines.forEach((l, i) => text(ctx, l, 520, 470 + i * f.px * 1.2, { font: f.font, fill: ink0, align: 'center' }));
-  tag(ctx, t, wordAt('s19', 'hardly'), 'Hardly ile başla.', 520, 560, { align: 'center', px: 34, star: G.adv });
+  tag(ctx, t, s.t0 + 0.8, 'Hardly ile başla.', 520, 560, { align: 'center', px: 42, star: G.adv });
   ctx.restore();
   // ev + ampul simgesi
-  icon(ctx, 'bulb', 900, 760, 120, { main: T0('s20') < t ? PAL.paperDD : Z.mustard });
+  // ev ve sönen ampul (sahne)
+  const off = t > s.t0 + 1.2;
+  shape(ctx, [[150, 1270], [150, 1110], [260, 1030], [370, 1110], [370, 1270]], { fill: tint(Z.plum, 0.4), line: 4.5, seed: 445 });
+  shape(ctx, rect(225, 1170, 70, 100), { fill: '#8A5A35', line: 4, seed: 446 });
+  shape(ctx, rect(180, 1130, 50, 40), { fill: off ? '#3B4766' : Z.mustard, line: 3.5, seed: 447 }); shape(ctx, rect(300, 1130, 50, 40), { fill: off ? '#3B4766' : Z.mustard, line: 3.5, seed: 448 });
+  icon(ctx, 'bulb', 800, 1150, 210, { main: off ? PAL.paperDD : Z.mustard });
+  if (!off) rays(ctx, 800, 1130, 16, 150, tint(Z.mustard, 0.4), { alpha: 0.6, r0: 90 });
   const tA = T0('s20');
   if (t < tA && t > T1('s19')) countdown(ctx, t, T1('s19') + 0.05, 520, 1180);
   if (t >= tA) {
     const items = [['Hardly', G.adv], ['had', G.had], ['I', G.subj], ['got', G.v3], ['home', G.obj], ['when', G.conj], ['the power went out', G.ev2]];
-    const P = layoutChips(ctx, items, 70, 760, 760, 46, 140);
-    const tH = T1('s20') + 0.1;
-    items.forEach((it, i) => chip(ctx, it[0], P[i].x, P[i].y, it[1], { px: 46, k: pop(t, tA + i * 0.18), seed: 80 + i,
+    const P = layoutChips(ctx, items, 60, 700, 900, 58, 165);
+    const tH = L.s21 ? T0('s21') : T1('s20') + 0.1;
+    items.forEach((it, i) => chip(ctx, it[0], P[i].x, P[i].y, it[1], { px: 58, k: pop(t, tA + i * 0.18), seed: 80 + i,
       glow: t > tH && ((i === 1 && t < tH + 1.2) || (i === 6 && t > tH + 0.6)) ? 0.75 : 0,
       label: t > tH ? (i === 1 ? 'özneden önce' : i === 6 ? 'düz geçmiş zaman' : '') : '' }));
-    if (t > tH) tick(ctx, 960, 1150, 1.1, clamp(pop(t, tH)));
+    if (t > tH) tick(ctx, 920, 960, 1.2, clamp(pop(t, tH)));
   }
   return { focus: [540, 600] };
 }
@@ -566,29 +579,29 @@ function sSum(ctx, t, s) {
   rays(ctx, 540, 900, 30, 1400, tint(Z.mustard, 0.6), { alpha: 0.4 });
   const k = clamp(eo(seg(t, s.t0, s.t0 + 0.4)));
   text(ctx, 'Özet', 540, 340, { font: '84px Slab', fill: ink0, plate: Z.mustard, off: [5, 5], align: 'center', alpha: k });
-  card(ctx, 50, 390, 940, 640, { seed: 450 });
+  card(ctx, 30, 385, 980, 720, { seed: 450 });
   const rows = [
     ['Ne zaman?', [{ w: 'Bir' }, { w: 'olay' }, { w: 'olur' }, { w: 'olmaz' }, { w: 'diğeri' }, { w: 'olduysa;' }, { w: 'vurgulu,' }, { w: 'resmî' }, { w: 'anlatımda.' }]],
     ['Nasıl?', [{ w: 'Hardly', c: G.adv }, { w: '/' }, { w: 'Scarcely', c: G.adv }, { w: '+' }, { w: 'had', c: G.had }, { w: '+' }, { w: 'özne', c: G.subj }, { w: '+' }, { w: '3.', c: G.v3 }, { w: 'hâl', c: G.v3 }, { w: '…' }, { w: 'when', c: G.conj }]],
     ['', [{ w: 'No', c: G.adv }, { w: 'sooner', c: G.adv }, { w: '+' }, { w: 'had', c: G.had }, { w: '…' }, { w: 'than', c: G.conj }]],
     ['Örnek:', [{ w: 'Hardly', c: G.adv }, { w: 'had', c: G.had }, { w: 'I', c: G.subj }, { w: 'opened', c: G.v3 }, { w: 'the' }, { w: 'booklet' }, { w: 'when', c: G.conj }, { w: 'the' }, { w: 'alarm' }, { w: 'went' }, { w: 'off.' }]],
   ];
-  let y = 460;
+  let y = 450;
   rows.forEach(([h, ws], i) => {
     const a = clamp((t - s.t0 - 0.2 - i * 0.25) * 4); if (a <= 0) { y += 120; return; }
     ctx.save(); ctx.globalAlpha = a;
-    if (h) { star(ctx, 100, y - 12, 16, { n: 8, fill: G.conj }); text(ctx, h, 130, y, { font: '700 34px Jost', fill: ink0 }); y += 52; }
-    const hh = rich(ctx, ws, 110, y, 840, 36, { align: 'left' });
+    if (h) { star(ctx, 80, y - 14, 18, { n: 8, fill: G.conj }); text(ctx, h, 110, y, { font: '700 42px Jost', fill: ink0 }); y += 56; }
+    const hh = rich(ctx, ws, 70, y, 900, 40, { align: 'left' });
     ctx.restore(); y += hh + 26;
   });
   // iki çeviri dönüşü
   const t2 = s.t0 + 1.2;
-  [[1080, "I had hardly opened… when…", 'sesli mesaj · günlük dil', G.v3], [1230, 'Hardly had I opened… when…', 'ödev · resmî yazı', G.had]].forEach(([yy, en, lb, c], i) => {
+  [[1125, "I had hardly opened… when…", 'günlük dil', G.v3], [1260, 'Hardly had I opened… when…', 'resmî yazı', G.had]].forEach(([yy, en, lb, c], i) => {
     const kk = pop(t, t2 + i * 0.3); if (kk <= 0) return;
     ctx.save(); ctx.translate(520, yy + 50); ctx.scale(kk, kk); ctx.translate(-520, -(yy + 50));
-    card(ctx, 50, yy, 940, 120, { seed: 460 + i, fill: PAL.white });
-    rich(ctx, S1(en, { hardly: G.adv, had: G.had }), 80, yy + 56, 560, 34, { align: 'left' });
-    text(ctx, lb, 960, yy + 96, { font: '600 26px Jost', fill: c, align: 'right' });
+    card(ctx, 30, yy, 980, 120, { seed: 460 + i, fill: PAL.white });
+    rich(ctx, S1(en, { hardly: G.adv, had: G.had }), 60, yy + 76, 700, 42, { align: 'left' });
+    text(ctx, lb, 985, yy + 76, { font: '700 34px Jost', fill: c, align: 'right' });
     ctx.restore();
   });
   // köşede alarm zili (son halkanın hedefi)
@@ -617,23 +630,23 @@ function subtitle(ctx, t) {
   const ws = l.metin.split(/\s+/), tm = wordTimes(l.id);
   // 6 kelimelik öbekler
   const groups = []; let cur = [];
-  ws.forEach((w, i) => { cur.push(i); if (cur.length >= 6 || /[.?!:]$/.test(w) && cur.length >= 3) { groups.push(cur); cur = []; } });
+  ws.forEach((w, i) => { cur.push(i); if (cur.length >= 5 || /[.?!:]$/.test(w) && cur.length >= 3) { groups.push(cur); cur = []; } });
   if (cur.length) { if (groups.length && cur.length < 2) groups[groups.length - 1].push(...cur); else groups.push(cur); }
   let gi = groups.findIndex(g => t < tm[g[g.length - 1]][1]); if (gi < 0) gi = groups.length - 1;
   const g = groups[gi], en = l.dil === 'en';
   const words = g.map(i => ({ w: ws[i], cur: t >= tm[i][0] - 0.02 && t < tm[i][1] + 0.05 }));
-  const px = 44, font = `600 ${px}px Jost`, str = words.map(w => w.w).join(' ');
-  const f = fit(ctx, str, '600 {px}px Jost', px, 840, 1, 32);
-  const tw = measure(ctx, str, f.font), w = Math.min(940, tw + 130), h = 96, x = 520 - w / 2, y = 1420;
+  const px = 54, font = `600 ${px}px Jost`, str = words.map(w => w.w).join(' ');
+  const f = fit(ctx, str, '600 {px}px Jost', px, 800, 1, 38);
+  const tw = measure(ctx, str, f.font), w = Math.min(920, tw + 130), h = 112, x = 500 - w / 2, y = 1408;
   const a = Math.min(ss(seg(t, l.t0 - 0.05, l.t0 + 0.12)), 1 - ss(seg(t, l.t1 + 0.2, l.t1 + 0.35)));
   ctx.save(); ctx.globalAlpha = a; ctx.translate(0, (1 - a) * 10);
   shape(ctx, rrect(x, y, w, h, 16), { fill: en ? PAL.white : paper, line: 3.4, seed: 901, grain: 0.15, breaks: 0.08, off: [5, 5] });
   star(ctx, x + 32, y + h / 2, 14, { n: 8, inner: 0.4, fill: en ? G.had : G.conj, off: [0, 0], rot: t * 0.8 });
   star(ctx, x + w - 32, y + h / 2, 14, { n: 8, inner: 0.4, fill: en ? G.had : G.conj, off: [0, 0], rot: -t * 0.8 });
-  let xx = 520 - tw / 2; const sp = measure(ctx, ' ', f.font);
+  let xx = 500 - tw / 2; const sp = measure(ctx, ' ', f.font);
   for (const wd of words) {
     const ww = measure(ctx, wd.w, f.font);
-    if (wd.cur) shape(ctx, rrect(xx - 6, y + 18, ww + 12, h - 36, 8), { fill: tint(Z.mustard, 0.25), line: 0, off: [0, 0], grain: 0 });
+    if (wd.cur) shape(ctx, rrect(xx - 6, y + 20, ww + 12, h - 40, 8), { fill: tint(Z.mustard, 0.25), line: 0, off: [0, 0], grain: 0 });
     text(ctx, wd.w, xx, y + h / 2 + f.px * 0.34, { font: f.font, fill: ink0 });
     xx += ww + sp;
   }
