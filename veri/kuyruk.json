@@ -1957,5 +1957,31 @@
    }
   ],
   "onay": "otomatik (Denetmen, 2026-12-28T19:56+03:00)"
+ },
+ {
+  "id": "2026-12-29-gonderi",
+  "tarih": "2026-12-29",
+  "kademe": "ydt+yds",
+  "sinif": "YDT · YDS",
+  "bicim": "animasyon",
+  "uretim": "bulut (lemo-opuscar, midcentury-toon; ses Gemini Kore)",
+  "stil": "midcentury-toon",
+  "seri": "dilbilgisi",
+  "baslik": "Hardly had I … when (devrik cümle)",
+  "aciklama": "\"Kitapçığı daha yeni açmıştım ki alarm çaldı.\" İngilizcede iki doğru çeviri var: hangisi ne zaman? 🤔\n✅ Günlük dil: I had hardly opened the booklet when the alarm went off.\n✅ Vurgulu / resmî (devrik): Hardly had I opened the booklet when the alarm went off.\n📌 Kalıp: Hardly / Scarcely + had + özne + fiilin 3. hâli … when …\n📌 No sooner had … than … (no sooner'ın bağlacı than)\n❌ Hardly I had opened… (hardly başa gelince had öznenin önüne geçer)\nVideonun sonundaki iki soruyu yorumlara yaz, kontrol edelim. ✍️\nYDT ve YDS'de devrik cümle soruları sık çıkar; bu kalıbı görünce hemen tanı.\n\ningilizcecim.com\n\n#YDT #YDS #YÖKDİL #İngilizce #ingilizcegramer #inversion #devrikcümle #ingilizcecim",
+  "film": "filmler/2026-12-29-hardly-had",
+  "mp4": "https://raw.githubusercontent.com/mtnylmz29-a11y/ingilizcecim-medya/e1cb3a50b1b769270de53dafb82c7c198e263483/gunler/2026-12-29/hardly_had.mp4",
+  "kareler": "https://github.com/mtnylmz29-a11y/ingilizcecim-medya/blob/e1cb3a50b1b769270de53dafb82c7c198e263483/gunler/2026-12-29/hardly_had_kareler.jpg",
+  "kapak": "https://raw.githubusercontent.com/mtnylmz29-a11y/ingilizcecim-medya/e1cb3a50b1b769270de53dafb82c7c198e263483/gunler/2026-12-29/hardly_had_kapak.jpg",
+  "sure_sn": 89.6,
+  "kaynaklar": [
+   "https://learnenglish.britishcouncil.org/free-resources/grammar/c1/inversion-after-negative-adverbials",
+   "https://www.oxfordlearnersdictionaries.com/definition/english/hardly",
+   "https://www.oxfordlearnersdictionaries.com/definition/english/scarcely"
+  ],
+  "senaryo": "veri/senaryolar/2026-12-29.md",
+  "onerilen_dilim": "20:30",
+  "durum": "denetimde",
+  "uretim_notu": "Stil sıradaki midcentury-toon (stiller[6], son 10'da yok); lemo demo motoru (toon.js/chars.js/icons.js) 1080x1920'ye uyarlandı: madalyon iris, renk bloğu silme, büyüteç çağrıları, ikilerde kayan ADIM başlıkları; Elif (hardal kazak) sınav salonunda (turkuaz) ve akşam masasında (hardal), görevli silüeti. Senaryonun 7 adımı var. Süre: tam metin Kore sesiyle 128 sn çıktı; 89,6 sn için s10, s12, s22 yalnızca ekranda (telefon/dizüstü 'normal sıra/devrik' etiketi, 'Hardly had she…' kartı, özet kartı), s06/s08/s09/s11/s14/s16/s18/s19/s23 kısaltıldı, tempo 1.15, donma beklemeleri 2.0 sn + geri sayım; s21 gerekçe seste. Whisper notları (dinleyerek kontrol edin): s08 'went off'u 'Uen tov', s18 'no sooner'ı 'ne o sunur', s09 'Kural'ı doğru duydu; s02/s05 'kitapçığı'nı 'kitapçıya/kitapçı' duydu. ses_kontrol temiz (20 satır), -13,9 LUFS, 20,8 MB, fon lofi -26 dB. Yazılar büyük (İngilizce satırlar 50–66 px, etiketler 32–44 px, altyazı 54 px). Bilgi British Council + Oxford ile doğrulandı (genelleme yok: 'had ile kurulur', 'no sooner hep than')."
  }
 ]

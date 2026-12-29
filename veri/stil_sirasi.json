@@ -22,7 +22,7 @@
   "crayon-book",
   "scratch-film"
  ],
- "sonraki": 6,
+ "sonraki": 7,
  "gecmis": [
   {
    "tarih": "2026-12-23",
@@ -58,6 +58,11 @@
    "tarih": "2026-12-28",
    "id": "2026-12-28-gonderi",
    "stil": "crayon-world"
+  },
+  {
+   "tarih": "2026-12-29",
+   "id": "2026-12-29-gonderi",
+   "stil": "midcentury-toon"
   }
  ]
 }
