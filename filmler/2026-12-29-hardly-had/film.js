@@ -654,6 +654,7 @@ function subtitle(ctx, t) {
 }
 
 export function frame(ctx, t, kapak) {
+  if (kapak) t = T1('s02') + 0.28;   // kapak: alarmın çaldığı an (en dolu kare), film.json'daki kapak_t'den bağımsız
   setClock(t);
   ctx.setTransform(1, 0, 0, 1, 0, 0);
   const s = secOf(t), i = SECS.indexOf(s), pv = SECS[i - 1];
