@@ -1,3 +1,5 @@
+> **📌 SIRADAKİ KONU HAZIR (Metin, 30 Aralık 2026):** veri/siradaki_konu.md dosyasında "durum: bekliyor" yazıyorsa bir sonraki senaryo ve video ODUR (Until mi, By mı?). Konu, akış ve seslendirme oradan alınır; konu haritası ve kelime döngüsü o video için atlanır. "kullanildi" ise bu notu yok say.
+
 # Dilbilgisi videosu ANLATIM ŞABLONU (Metin, 10 Aralık 2026 — zorunlu)
 ## ⚠️ KALİTE KURALI (Metin, 23 Aralık 2026) — senaryo, üretim ve denetimde ÖNCE bu uygulanır
 Metin: "Video tarzına dikkat et. Hedef 15+ yaş grubu. Hikâyelendirme yapılacaksa da kaliteli olsun. Salak salak söz yazma."
